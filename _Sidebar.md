@@ -6,4 +6,9 @@
         * [Setting up an Environment](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_Environment)
         * [Deployment Workflow](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_DeploymentWorkflow)
         * [Best Practices](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_BestPractices)
+        * Examples
+            * [Java Agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/java_agent/README.md)
+            * [Maven: Deploying dependencies](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/maven_dependency/deploy/README.md)
+            * [Maven: Using dependencies](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/maven_dependency/use/README.md)
 * [FAQ](https://github.com/cambridge-cares/TheWorldAvatar/wiki/FAQ)
+
