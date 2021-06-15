@@ -10,5 +10,6 @@
             * [Java Agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/java_agent/README.md)
             * [Maven: Deploying dependencies](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/maven_dependency/deploy/README.md)
             * [Maven: Using dependencies](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/maven_dependency/use/README.md)
+            * [Python Agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/python_agent/README.md)
 * [FAQ](https://github.com/cambridge-cares/TheWorldAvatar/wiki/FAQ)
 
