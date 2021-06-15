@@ -69,7 +69,7 @@ For example:
 FROM python:3.9.5-slim-buster
 WORKDIR /app
 COPY . .
-RUN pip install -r requirement.txt
+RUN pip install -r requirements.txt
 ENTRYPOINT["python","my_app.py"]
 ```
 
@@ -79,7 +79,7 @@ ENTRYPOINT["python","my_app.py"]
 FROM python:3.9.5-slim-buster
 WORKDIR /app
 COPY requirements.txt .
-RUN pip install -r requirement.txt
+RUN pip install -r requirements.txt
 COPY . .
 ENTRYPOINT["python","my_app.py"]
 ```
