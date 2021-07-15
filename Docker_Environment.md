@@ -52,9 +52,10 @@ Docker-compose can be installed by running a script in the World Avatar reposito
 
 # Windows
 
-The [recommended approach](https://www.docker.com/blog/docker-desktop-wsl-2-best-practices) to developing with Docker on Windows is to use Windows Subsystem for Linux (WSL).
+The [recommended approach](https://www.docker.com/blog/docker-desktop-wsl-2-best-practices) to developing with Docker on Windows is to use Windows Subsystem for Linux 2 (WSL2).
 This involves storing and running your code within a Linux environment, but can be set up in a way that minimises the pain for developers who are only used to Windows.
-The instructions below describe how to get Docker running with WSL.
+
+The instructions below describe how to get Docker running with WSL2. Note that **Windows 10 version 1903 (released 21/05/2019), or later, is required**.
 
 ## Install and Configure WSL
 * Follow the steps [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10#manual-installation-steps). When it comes to choosing a distribution, any should work with these instructions, but they were tested using Ubuntu-20.04. When the distro has finished downloading, be sure to click "Launch" to finish the installation and set a username and password. You can then close the WSL terminal.
