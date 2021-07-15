@@ -57,7 +57,7 @@ This involves storing and running your code within a Linux environment, but can 
 
 The instructions below describe how to get Docker running with WSL2. Note that **Windows 10 version 1903 (released 21/05/2019), or later, is required**.
 
-## Install and Configure WSL
+## Install and Configure WSL2
 * Follow the steps [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10#manual-installation-steps). When it comes to choosing a distribution, any should work with these instructions, but they were tested using Ubuntu-20.04. When the distro has finished downloading, be sure to click "Launch" to finish the installation and set a username and password. You can then close the WSL terminal.
 * Open a regular Windows cmd terminal and check that the distribution you just installed is set as the default:
 ```
