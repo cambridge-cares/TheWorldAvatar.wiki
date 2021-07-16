@@ -75,6 +75,18 @@ mkdir ~/code && cd ~/code
 git clone https://github.com/cambridge-cares/TheWorldAvatar.git -b develop
 ```
 
+One issue that seems fairly common is that, without additional configuration, WSL2 can consume a very large fraction of the system memory.
+To prevent this, create the file %UserProfile%\\.wslconfig and add the following to it:
+```
+[wsl2]
+memory={N}GB
+swap=0
+localhostForwarding=true
+```
+Choosing {N}=6 on a machine with 8GB RAM has worked well for others.
+To apply the changes, [restart the Windows service](https://kb.wisc.edu/helpdesk/page.php?id=36667) called 'LxssManager'.
+
+
 ## Install Docker Desktop
 * Follow the instructions [here](https://docs.docker.com/docker-for-windows/install/). Ensure "Install required Windows components for WSL2" is ticked in the installer.
 * Remember to start Docker Desktop after installing. Docker and docker-compose are now installed.
