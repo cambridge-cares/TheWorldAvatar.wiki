@@ -4,6 +4,7 @@
 * Developer Guidelines
     * Deployment with Docker
         * [Setting up an Environment](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_Environment)
+        * [Access to the Docker Image Registry](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_Registry)
         * [Deployment Workflow](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_DeploymentWorkflow)
         * [Best Practices](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_BestPractices)
         * Examples
