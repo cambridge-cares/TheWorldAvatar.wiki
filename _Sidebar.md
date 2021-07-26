@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/cambridge-cares/TheWorldAvatar/wiki)
 * Developer Guidelines
+    * [Packages](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Packages)
     * [Versioning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Versioning)
     * Deployment with Docker
         * [Setting up an Environment](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_Environment)
