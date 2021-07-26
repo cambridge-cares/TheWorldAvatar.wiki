@@ -10,7 +10,7 @@ To download or upload GitHub packages, you'll need to generate a GitHub [Persona
 
 # Downloading Packages with Maven
 
-Before packages can be downloaded, Maven need to know the location of the repository, and the credentials that should be used to access it. This is done using Maven's `settings.xml` and `settings-security.xml` files located in the `~/.m2` directory.
+Before packages can be downloaded, Maven needs to know the location of the repository, and the credentials that should be used to access it. This is done using Maven's `settings.xml` and `settings-security.xml` files located in the `~/.m2` directory.
 
 Maven requires users encrypt their credentials before adding them to these files, read the Maven guide on how to do this [here](https://maven.apache.org/guides/mini/guide-encryption.html).
 
