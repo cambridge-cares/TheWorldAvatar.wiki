@@ -18,7 +18,7 @@ For example, if your service retrieves data from the knowledge graph, derives ot
 ## Version control all dependencies
 If your image has dependencies (e.g. model binaries) that will be updated periodically, they should be under version control and readily accessible to WA developers.
 One way to achieve this is to use [Maven](https://maven.apache.org), which allows you to package dependencies into an *artifact* with metadata, including a version number.
-The artifact can then be deployed to the WA Maven repository (e.g. `https://maven.pkg.github.com/cambridge-cares/TheWorldAvatar/`), so that others can use it to build your service.
+The artifact can then be deployed to the WA Maven repository (`https://maven.pkg.github.com/cambridge-cares/TheWorldAvatar/`), so that others can use it to build your service.
 See the examples of [deploying](../tree/develop/Deploy/examples/maven_dependency/deploy/README.md) and [using](../tree/develop/Deploy/examples/maven_dependency/use/README.md) Maven dependencies for more details.
 
 # Creating a Docker service
