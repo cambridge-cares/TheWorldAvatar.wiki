@@ -2,7 +2,7 @@ One of the features that GitHub provides is a Package Repository. This allows de
 
 At the time of writing, we're using this Package Repository to house built Java artifacts (both JAR and WAR files). This should be especially useful for developers that use common libraries (e.g. developing Agents that use the JPS Base Library).
 
-It's recommended that developers try to installing existing software using these uploaded packages rather then building them from source. However, before this can be done, a little setup is needed. There are a number of ways to download GitHub packages, an explaination using [Maven](https://maven.apache.org/) is detailed below.
+It's recommended that developers try to install existing software using these uploaded packages rather then building them from source. However, before this can be done, a little setup is needed. There are a number of ways to download GitHub packages, an explaination using [Maven](https://maven.apache.org/) is detailed below.
 
 # Getting Credentials
 
