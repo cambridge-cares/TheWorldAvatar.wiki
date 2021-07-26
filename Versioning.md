@@ -14,15 +14,15 @@ The current version number for each software package should be listed in it's `v
 
 Versions consist of 3 integers and an optional qualifier (see below).
 
-	`X.Y.Z-QUALIFIER`
+	X.Y.Z-QUALIFIER
 	
 * The first integer (X) denotes the _major_ version number, this should be incremented when a major feature is added (or when this new version breaks compatibility with the previous version). When it is incremented, the Y and Z numbers should be reset to 0.
 * The second integer (Y) denotes the _minor_ version number, this should be incremented when a minor feature is added. When it is incremented, the Z number should be reset to 0.
 * The third integer (Z) denotes the _hotfix_ number, when a fix is made (without changing any other functionality), this number should be incremented.
 * The optional qualifier is a string used to denote special versions of the code. In standard use, only two types of qualifier should be used:
-** The 'SNAPSHOT' qualifier denotes a WIP/Development version. For example, version "1.0.0-SNAPSHOT" denotes the development version of 1.0.0 (i.e. what will eventually be released as 1.0.0). This qualifier should _only_ be used for codes on the **develop** branch.
-** The 'FEATURE' qualifier is a string that takes the name of the feature the developer is working on (i.e. '1.0.0-EmailAgent'), and should only be used on each developer's feature development branch. If the 'SNAPSHOT' qualifier were used on feature branches, it increases the risk of two developers, working on separate feature branches (targeted at the same release version), overriding each others packages.
-** Versions without the qualifier are taken to be the publically released version of the code (i.e. that taken from the master branch).
+  * The 'SNAPSHOT' qualifier denotes a WIP/Development version. For example, version "1.0.0-SNAPSHOT" denotes the development version of 1.0.0 (i.e. what will eventually be released as 1.0.0). This qualifier should _only_ be used for codes on the **develop** branch.
+  * The 'FEATURE' qualifier is a string that takes the name of the feature the developer is working on (i.e. '1.0.0-EmailAgent'), and should only be used on each developer's feature development branch. If the 'SNAPSHOT' qualifier were used on feature branches, it increases the risk of two developers, working on separate feature branches (targeted at the same release version), overriding each others packages.
+  * Versions without the qualifier are taken to be the publically released version of the code (i.e. that taken from the master branch).
 
 This means that to identify the latest production version of the tool, one only needs to look for the highest non-QUALIFIER version number. To identify the latest, stable in-development version (i.e. the cutting-edge), the highest 'SNAPSHOT' version should be used (which should give the latest version from the develop branch).
 
