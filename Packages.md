@@ -20,7 +20,7 @@ Once these files are setup, any dependencies listed in your Java project's `pom.
 
 # Uploading Packages with Maven
 
-As developers can list many repositories in their `settings.xml` file (to pull dependencies from many sources), a target repository needs to be set within your Java project before an upload can take place. To so this, open your project's `pom.xml` file and add the following XML node (within the `<project>` node). Note that the `id` needs to match the id of the server within your `settings.xml` file (otherwise Maven will be unable to determine the correct credentials to use).
+As developers can list many repositories in their `settings.xml` file (to pull dependencies from many sources), a target repository needs to be set within your Java project before an upload can take place. To do this, open your project's `pom.xml` file and add the following XML node (within the `<project>` node). Note that the `id` needs to match the id of the server within your `settings.xml` file (otherwise Maven will be unable to determine the correct credentials to use).
 
 ```
 <distributionManagement>
