@@ -59,7 +59,9 @@ The instructions below describe how to get Docker running with WSL2. Note that *
 
 ## Install and Configure WSL2
 * Follow the steps [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10#manual-installation-steps). When it comes to choosing a distribution, any should work with these instructions, but they were tested using Ubuntu-20.04. When the distro has finished downloading, be sure to click "Launch" to finish the installation and set a username and password. You can then close the WSL terminal.
-* Open a regular Windows cmd terminal and check that the distribution you just installed is set as the default:
+
+### Set the default WSL distribution
+You can check that the distribution you just installed is set as the default by running the following in a Windows cmd terminal:
 ```
   wsl --list
 ```
@@ -68,13 +70,15 @@ The instructions below describe how to get Docker running with WSL2. Note that *
   wsl -s <distro>
 ```
   (e.g. wsl -s Ubuntu-20.04)
+
+### Clone the WA repository
 * Open the app for your Linux distribution (it should appear under "Recently added" in the Windows start menu)
-* Clone the World Avatar repository to a location of your choice and checkout the develop branch:
+* Clone the World Avatar repository to a location of your choice and checkout the develop branch. e.g.:
 ```
 mkdir ~/code && cd ~/code
 git clone https://github.com/cambridge-cares/TheWorldAvatar.git -b develop
 ```
-
+### WSL configuration options
 One issue that seems fairly common is that, without additional configuration, WSL2 can consume a very large fraction of the system memory.
 To prevent this, create the file %UserProfile%\\.wslconfig and add the following to it:
 ```
@@ -90,6 +94,14 @@ To apply the changes, [restart the Windows service](https://kb.wisc.edu/helpdesk
 ## Install Docker Desktop
 * Follow the instructions [here](https://docs.docker.com/docker-for-windows/install/). Ensure "Install required Windows components for WSL2" is ticked in the installer.
 * Remember to start Docker Desktop after installing. Docker and docker-compose are now installed.
+
+### Troubleshooting
+* If issuing Docker commands inside WSL gives errors like
+```
+docker: Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?
+```
+open the Docker Desktop settings, choose 'Resources' then 'WSL INTEGRATION' and ensure integration is turned on for your distribution of choice.
+
 
 ## Install and Configure VS Code
 While it's possible to edit code using Linux editors and run Docker from the command line at this stage, we strongly recommend using VS Code instead.  It runs in Windows, but connects to your WSL distribution 'remotely' to allow you to develop code, manage git repositories and run Docker all from a single IDE. To install it:
