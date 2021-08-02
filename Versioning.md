@@ -43,7 +43,7 @@ Let's assume that developer Bob is about to start work on a new minor feature wi
 * Check the current version number in the JPS Base Library.
 * Update the version number on his branch (in the `POM.xml` file).
   * The version number _should_ have been incremented in anticipation of the next release already, but it's always advised to check it.
-  * **Example:** If the previous release of the library was `1.3.0`, and the new version on the develop branch is `1.4.0-SNAPSHOT` then this means that only minor features have been added since the last release. As Bob is working on a minor feature, he does not need to update the version to `1.5.0-BOB-SNAPSHOT`, he should simply add in his feature (i.e. `1.4.0-BOB-SNAPSHOT`). If Bob's feature is changed and now begins to resemble a major feature, he would change the version to `2.0.0-BOB-SNAPSHOT`.
+  * **Example:** If the previous release of the library was `1.3.0`, and the new version on the develop branch is `1.4.0-SNAPSHOT` then this means that only minor features have been added since the last release (it does not matter how many). As Bob is working on a minor feature, he does not need to update the version to `1.5.0-BOB-SNAPSHOT`, he should simply add in his feature (i.e. `1.4.0-BOB-SNAPSHOT`). If Bob's feature is changed and now begins to resemble a major feature, he would change the version to `2.0.0-BOB-SNAPSHOT`.
 * Complete his minor feature (code complete, documented, and tested).
 * Switch back to develop and pull any changes made since he first branched off.
 * Return to his feature branch and merge in from develop.
