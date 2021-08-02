@@ -10,7 +10,7 @@ To understand when version numbers should be changed, a solid understanding of o
 
 # Version Number Format
 
-The current version number for each software package should be listed in its `version` file; it is important that this number is correct and is updated appropriately upon release (i.e. just before branch merges). If this is version is incorrect, existing packages hosted on the GitHub repository could be overridden, compromising any other software that relies on that code.
+The current version number for each software package should be listed in its `version` file; it is important that this number is correct and is updated appropriately upon release (i.e. just before branch merges). If this version is incorrect, existing packages hosted on the GitHub repository could be overridden, compromising any other software that relies on that code.
 
 Versions consist of 3 integers and an optional qualifier (see below).
 
