@@ -55,3 +55,4 @@ Let's assume that developer Bob is about to start work on a new minor feature wi
 * Switch back to develop and merge in from his feature branch.
 * Delete the (no longer needed) dev-bob-feature branch.
 
+The question "How does Bob know if his feature is a major one or a minor one?" should be noted here. There's no strict technical definition to answer this, it needs to be discussed on a case-by-case basis. Note however that it's suggested that the difference be based on what an potential user will consider major vs. minor, rather than by some technical merit (like how many lines of code were changed).
