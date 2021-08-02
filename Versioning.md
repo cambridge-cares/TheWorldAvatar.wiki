@@ -16,12 +16,12 @@ Versions consist of 3 integers and an optional qualifier (see below).
 
 	X.Y.Z-QUALIFIER
 	
-* The first integer (X) denotes the _major_ version number, this should be incremented when a major feature is added (or when this new version breaks compatibility with the previous version). When it is incremented, the Y and Z numbers should be reset to 0.
-* The second integer (Y) denotes the _minor_ version number, this should be incremented when a minor feature is added. When it is incremented, the Z number should be reset to 0.
-* The third integer (Z) denotes the _hotfix_ number, when a fix is made (without changing any other functionality), this number should be incremented.
+* The first integer (X) denotes the _major_ version number, this should be incremented when any number of major features are added (or when this new version breaks compatibility with the previous version). When it is incremented, the Y and Z numbers should be reset to 0.
+* The second integer (Y) denotes the _minor_ version number, this should be incremented when any number of minor features are added. When it is incremented, the Z number should be reset to 0.
+* The third integer (Z) denotes the _hotfix_ number, when any numbr of fixes are made (without changing any other functionality), this number should be incremented.
 * The optional qualifier is a string used to denote special versions of the code. In standard use, only two types of qualifier should be used:
   * The 'SNAPSHOT' qualifier denotes a WIP/Development version. For example, version '1.0.0-SNAPSHOT' denotes the development version of 1.0.0 (i.e. what will eventually be released as 1.0.0). This qualifier should _only_ be used for codes on the **develop** branch.
-  * The 'FEATURE' qualifier is a string that takes the name of the feature the developer is working on (i.e. '1.0.0-EmailAgent'), and should _only_ be used on each developer's feature development branch. If the 'SNAPSHOT' qualifier were used on feature branches, it increases the risk of two developers, working on separate feature branches (targeted at the same release version), overriding each others packages.
+  * The 'FEATURE' qualifier is a string that takes the name of the feature the developer is working on (i.e. '1.0.0-EmailAgent-SNAPSHOT'), and should _only_ be used on each developer's feature development branch. The 'SNAPSHOT' qualifier should also be added here, as it is a special token that ensures remote repositories do no identify this as a release version.
   * Versions without the qualifier are taken to be the publicly released version of the code (i.e. that taken from the master branch).
 
 This means that, to identify the latest production version of the tool, one only needs to look for the highest non-QUALIFIER version number. To identify the latest, stable in-development version (i.e. the cutting-edge), the highest 'SNAPSHOT' version should be used (which should give the latest version from the develop branch).
@@ -29,4 +29,29 @@ This means that, to identify the latest production version of the tool, one only
 After a public release (i.e. a merge to master), it is best practice to immediately change the version number on the develop branch to the next SNAPSHOT version. This ensures that, if the development code is built again straight after the release, it will not override the released package. For example, if version '1.0.0' is released by merging to the master branch, straight afterwards the develop branch version should be updated to '1.1.0-SNAPSHOT'.
 
 For more details on the version number syntax and use, or to ask questions/provide suggestions, please contact the system administrators at CMCL.
+
+
+# A Working Example
+
+For more clarification, a working example (that should be relevant to all developers), is detailed below.
+
+Let's assume that developer Bob is about to start work on a new minor feature within the JPS Base Library. Here's the steps he should take to ensure he starts from the correct code state, and can merge back without breaking existing functionality.
+
+1. Ensure that he has an up-to-date version of the `develop` branch (by pulling).
+2. Create a feature branch off of the develop branch, named after his feature.
+..* For example, `dev-bob-feature`
+3. Check the current version number in the JPS Base Library.
+4. Update the version number on his branch (in the `POM.xml` file).
+..*The version number _should_ have been incremented in anticipation of the next release already, but it's always advised to check it.
+..***Example:** If the previous release of the library was `1.3.0`, and the new version on the develop branch is `1.4.0-SNAPSHOT` then this means that only minor features have been added since the last release. As Bob is working on a minor feature, he does not need to update the version to `1.5.0-BOB-SNAPSHOT`, he should simply add in his feature (i.e. `1.4.0-BOB-SNAPSHOT`). If Bob's feature is changed and now begins to resemble a major feature, he would change the version to `2.0.0-BOB-SNAPSHOT`.
+5. Complete his minor feature (code complete, documented, and tested).
+6. Switch back to develop and pull any changes made since he first branched off.
+7. Return to his feature branch and merge in from develop.
+..*This could cause conflicts that will need to be resolved, committed and tested on Bob's feature branch.
+8. At this point, any automated tests should be run (i.e. just before merging back to develop).
+9. The last commit on Bob's feature branch should be to update the version number back to the one on develop.
+..*If this is not done, then Bob's `1.4.0-BOB-SNAPSHOT` version will be pushed to develop incorrectly.
+..*If the version number on develop has changed since Bob branched off (i.e. someone added a major feature, and set the version to `2.0.0-SNAPSHOT`), then Bob should change his version number to reflect this.
+10. Switch back to develop and merge in from his feature branch.
+11. Delete the (no longer needed) dev-bob-feature branch.
 
