@@ -4,7 +4,7 @@ A parent `pom.xml` file for all Java-based World Avatar projects has been create
 
 The source copy of the parent `pom.xml` file can be found within the `./Agents/utils/parent-pom` directory. Java projects that wish to inherit from it can simply add the following XML snippet to their own project's `pom.xml` file.
 
-```
+```xml
 <parent>
     <groupId>uk.ac.cam.cares.jps</groupId>
     <artifactId>jps-parent-pom</artifactId>
