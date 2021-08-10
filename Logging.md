@@ -19,7 +19,7 @@ The configuration files for each environment are currently configured as such:
 | Minimum level: DEBUG | Minimum level: WARN  |
 
 ## Setting up new code bases
-If you're starting a new Java code base, it's highly suggested that you take a copy of the [example Java agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/java_agent). This has already been configured to include the required libraries, download the config files, and contain example logging statements. Comments are provided within the `pom.xml`, source code, and Docker configuration of this example agent; it's worth taking the time to read and understand what's going on before adding your own changes.
+If you're starting a new Java code base, it's highly suggested that you take a copy of the [example Java agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/java_agent). This has already been configured to include the required libraries, download the config files, and contains example logging statements. Comments are provided within the `pom.xml`, source code, and Docker configuration of this example agent; it's worth taking the time to read and understand what's going on before adding your own changes.
 
 ## Updating existing code bases
 If adding logging to (or updating logging in) an existing code base, simply follow the below steps.
