@@ -37,7 +37,7 @@ If adding (or updating) logging to an existing code base, simply follow the belo
 </dependency>
 ```
 
-4. Add the following plugins to your project's `pom.xml` file. If definitions of these plugins already exist in your project, their configuration _should_ be merged with the one declared in the parent pom. If this causes issues, please contact senior developers.
+4. Add the following plugins to your project's `pom.xml` file. If definitions of these plugins already exist in your project, their configuration _should_ automatically be merged with the one declared in the parent pom  (so you don't need to add these elements). If this causes issues, please contact senior developers.
 
 ```
 <!-- Used to build into a WAR file and ensures everything in ./WEB-INF
@@ -57,3 +57,33 @@ gets copied into the final WAR file's internal WEB-INF directory. -->
 	parent POM unless overridden here. -->
 </plugin>
 ```
+
+5. Add the following profiles to your project's `pom.xml` file. This will allow you to choose which logging configuration file (development or production) will be used in your project via a command line argument.
+
+```
+<!-- Profiles are used to switch between building for development and production 
+environments. Use "-P profile-id" within an mvn command to build with a profile -->
+<profiles>
+<!-- This profile should be used for development builds. -->
+<profile>
+	<id>dev-profile</id>
+	<activation>
+		<activeByDefault>true</activeByDefault>
+	</activation>
+	<properties>
+		<!-- Set property to download development logging config -->
+		<log.classifier>java-log-config-dev</log.classifier>
+	</properties>
+</profile>
+
+<!-- This profile should be used for production builds. -->
+<profile>
+	<id>prod-profile</id>
+	<properties>
+		<!-- Set property to download production logging config -->
+		<log.classifier>java-log-config-prod</log.classifier>
+	</properties>
+</profile>
+</profiles>
+```
+
