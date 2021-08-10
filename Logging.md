@@ -94,15 +94,13 @@ Once these steps are completed, you should be able to initialise and call Log4j2
 An example of a simple Java class using a Log4j2 logger is shown below.
 
 ```java
-package uk.ac.cam.cares.jps.agent.agent_eg;
+package uk.ac.cam.cares.jps.agent;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 /**
  * Example logging usage.
- *
- * @author Michael
  */
 public class LoggingExample {
 
@@ -121,6 +119,5 @@ public class LoggingExample {
         LOGGER.error("This is an error message.");
         LOGGER.fatal("This is a fatal message.");
     }
-
 }
 ```
