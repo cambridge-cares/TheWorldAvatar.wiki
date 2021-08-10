@@ -8,12 +8,10 @@ Logging within all Java projects should now be handled via the use of [Log4j2](h
 
 Log4j2 uses a configuration file to define the destination of logging statements, their format, and the minimum logging level. Two Log4j configuration files (one for development environments, one for production) have been created for use with TWA Java code bases and can be downloaded from the package repository using Maven. See the [Packages](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Packages) page of the Wiki for details on how to connect to the package repository.
 
-## Adding logging to your code
-
-### New codes
+## Setting up new code bases
 If you're starting a new Java code base, it's highly suggested that you take a copy of the [example Java agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/java_agent). This has already been configured to include the required libraries, download the config files, and contain example logging statements. Comments are provided within the `pom.xml`, source code, and Docker configuration of this example agent; it's worth taking the time to read and understand what's going on before adding your own changes.
 
-### Existing codes
+## Updating existing code bases
 If adding (or updating) logging to an existing code base, simply follow the below steps.
 
 1. Add the [parent pom](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Parent-POM) to your project.
