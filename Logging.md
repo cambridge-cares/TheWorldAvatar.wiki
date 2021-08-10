@@ -14,4 +14,46 @@ If you're starting a new Java code base, it's highly suggested that you take a c
 
 If adding (or updating) logging to an existing code base, simply follow the below steps.
 
-1. Add the parent pom to your project, this can be done by including the following snippet to your `pom.xml` file.
+1. Add the [parent pom](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Parent-POM) to your project.
+2. Ensure the below dependencies are added to your project (any other logging libraries can be removed).
+
+```
+<dependency>
+	<groupId>org.apache.logging.log4j</groupId>
+	<artifactId>log4j-api</artifactId>
+</dependency>
+<dependency>
+	<groupId>org.apache.logging.log4j</groupId>
+	<artifactId>log4j-core</artifactId>
+</dependency>
+```
+
+3. If using a Java project that builds as a WAR file (i.e. a Servlet), also include the following dependency.
+
+```
+<dependency>
+	<groupId>org.apache.logging.log4j</groupId>
+	<artifactId>log4j-web</artifactId>
+</dependency>
+```
+
+4. Add the following plugins to your project's `pom.xml` file. If definitions of these plugins already exist in your project, their configuration _should_ be merged with the one declared in the parent pom. If this causes issues, please contact senior developers.
+
+```
+<!-- Used to build into a WAR file and ensures everything in ./WEB-INF
+gets copied into the final WAR file's internal WEB-INF directory. -->
+<plugin>
+	<groupId>org.apache.maven.plugins</groupId>
+	<artifactId>maven-war-plugin</artifactId>
+	<!-- Version, configuration, and executions should be pulled from the 
+	parent POM unless overridden here. -->
+</plugin>
+
+<!-- Downloads and extracts ZIP archives from Maven repository -->
+<plugin>
+	<groupId>org.apache.maven.plugins</groupId>
+	<artifactId>maven-dependency-plugin</artifactId>
+	<!-- Version, configuration, and executions should be pulled from the 
+	parent POM unless overridden here. -->
+</plugin>
+```
