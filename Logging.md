@@ -2,7 +2,7 @@ All codes within The World Avatar project (TWA) should ensure they adequately us
 
 **Note:** A previous logging framework is present in some older code bases; previously, the `JPSBaseLogger` class within the JPS Base Library was created with the intention that all codes would log through this central location, and that logs were remotely sent to a Servlet running using the `JPS_BASE` project. Whilst this `JPSBaseLogger` class still exists, it is now deprecated and should be avoided wherever possible. The logging Servlet provided by the `JPS_BASE` project is also not currently in use and should be avoided.
 
-
+<br/>
 # Logging in Java projects
 
 Logging within all Java projects should now be handled via the use of [Log4j2](https://www.journaldev.com/7128/log4j2-example-tutorial-configuration-levels-appenders). Older versions of Log4j, and any use of SLF4J are now discouraged.
@@ -18,7 +18,7 @@ If adding (or updating) logging to an existing code base, simply follow the belo
 1. Add the [parent pom](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Parent-POM) to your project.
 2. Ensure the below dependencies are added to your project (any other logging libraries can be removed).
 
-```
+```xml
 <dependency>
 	<groupId>org.apache.logging.log4j</groupId>
 	<artifactId>log4j-api</artifactId>
