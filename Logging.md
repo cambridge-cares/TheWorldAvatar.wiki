@@ -41,7 +41,7 @@ If adding (or updating) logging to an existing code base, simply follow the belo
 
 4. Add the following plugins to your project's `pom.xml` file. If definitions of these plugins already exist in your project, their configuration _should_ automatically be merged with the one declared in the parent pom  (so you don't need to add these elements). If this causes issues, please contact senior developers.
 
-```
+```xml
 <!-- Used to build into a WAR file and ensures everything in ./WEB-INF
 gets copied into the final WAR file's internal WEB-INF directory. -->
 <plugin>
@@ -62,7 +62,7 @@ gets copied into the final WAR file's internal WEB-INF directory. -->
 
 5. Add the following profiles to your project's `pom.xml` file. This will allow you to choose which logging configuration file (development or production) will be used in your project via a command line argument.
 
-```
+```xml
 <!-- Profiles are used to switch between building for development and production 
 environments. Use "-P profile-id" within an mvn command to build with a profile -->
 <profiles>
