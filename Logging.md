@@ -6,7 +6,7 @@ All codes within The World Avatar project (TWA) should ensure they adequately us
 
 Logging within all Java projects should now be handled via the use of [Log4j2](https://www.journaldev.com/7128/log4j2-example-tutorial-configuration-levels-appenders). Older versions of Log4j, and any use of SLF4J are now discouraged.
 
-Log4j2 uses a configuration file to define the destination of logging statements, their format, and the minimum logging level. Two Log4j configuration files have been created for use with TWA Java code bases and can be downloaded from the package repository using Maven. See the [Packages](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Packages) page of the Wiki for details on how to connect to the package repository.
+Log4j2 uses a configuration file to define the destination of logging statements, their format, and the minimum logging level. Two Log4j configuration files (one for development environments, one for production) have been created for use with TWA Java code bases and can be downloaded from the package repository using Maven. See the [Packages](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Packages) page of the Wiki for details on how to connect to the package repository.
 
 ## Adding logging to your code
 
