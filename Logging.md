@@ -89,3 +89,38 @@ environments. Use "-P profile-id" within an mvn command to build with a profile 
 </profiles>
 ```
 
+Once these steps are completed, you should be able to initialise and call Log4j2 Logger objects directly within your classes. It's recommended that each class contains a `private static final` Logger instance with the input class/class name passed during construction.
+
+An example of a simple Java class using a Log4j2 logger is shown below.
+
+```java
+package uk.ac.cam.cares.jps.agent.agent_eg;
+
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
+/**
+ * Example logging usage.
+ *
+ * @author Michael
+ */
+public class LoggingExample {
+
+    /**
+     * Logger for reporting info/errors.
+     */
+    private static final Logger LOGGER = LogManager.getLogger(LoggingExample.class);
+
+    /**
+     * Test the logging.
+     */
+    public void logSomething() {
+        LOGGER.debug("This is a debug message.");
+        LOGGER.info("This is an info message.");
+        LOGGER.warn("This is a warn message.");
+        LOGGER.error("This is an error message.");
+        LOGGER.fatal("This is a fatal message.");
+    }
+
+}
+```
