@@ -32,7 +32,7 @@ If adding (or updating) logging to an existing code base, simply follow the belo
 
 3. If using a Java project that builds as a WAR file (i.e. a Servlet), also include the following dependency.
 
-```
+```xml
 <dependency>
 	<groupId>org.apache.logging.log4j</groupId>
 	<artifactId>log4j-web</artifactId>
