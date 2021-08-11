@@ -155,9 +155,9 @@ If you're starting a new Python code base, it's highly suggested that you take a
 If adding logging to (or updating logging in) an existing code base, simply follow the below steps.
 
 1. Install the `twautils` packge directly from the GitHub repository
-  * This can be done with the following command (or by adding the URL to your project's `requirements.txt` file).
-  * The branch the package is built from can also be changed by updating the URL.
-  * **Note:** this does create a temporary clone of the repository before building and installing the package, so may take up to 3 minutes.
+    * This can be done with the following command (or by adding the URL to your project's `requirements.txt` file).
+    * The branch the package is built from can also be changed by updating the URL.
+    * **Note:** this does create a temporary clone of the repository before building and installing the package, so may take up to 3 minutes.
 
 ```
 pip install git+https://github.com/cambridge-cares/TheWorldAvatar@develop#subdirectory=Agents/utils/python-utils
@@ -173,27 +173,27 @@ An example of a Python script using the logging is provided below.
 from twautils.log import twa_logging
 
 def demo():
-	"""
-		Demo the logging functionality.
-	"""
-	print("=== Development Logging ===")
-	dev_logger = twa_logging.get_logger("dev")
-	dev_logger.debug("This is a DEBUG statement")
-	dev_logger.info("This is an INFO statement")
-	dev_logger.warning("This is a WARNING statement.")
-	dev_logger.error("This is an ERROR statement.")
-	dev_logger.critical("This is a CRITICAL statement.")
+    """
+        Demo the logging functionality.
+    """
+    print("=== Development Logging ===")
+    dev_logger = twa_logging.get_logger("dev")
+    dev_logger.debug("This is a DEBUG statement")
+    dev_logger.info("This is an INFO statement")
+    dev_logger.warning("This is a WARNING statement.")
+    dev_logger.error("This is an ERROR statement.")
+    dev_logger.critical("This is a CRITICAL statement.")
 
-	print("=== Production Logging ===")
-	prod_logger = twa_logging.get_logger("prod")
-	prod_logger.debug("This is a DEBUG statement")
-	prod_logger.info("This is an INFO statement")
-	prod_logger.warning("This is a WARNING statement.")
-	prod_logger.error("This is an ERROR statement.")
-	prod_logger.critical("This is a CRITICAL statement.")
+    print("=== Production Logging ===")
+    prod_logger = twa_logging.get_logger("prod")
+    prod_logger.debug("This is a DEBUG statement")
+    prod_logger.info("This is an INFO statement")
+    prod_logger.warning("This is a WARNING statement.")
+    prod_logger.error("This is an ERROR statement.")
+    prod_logger.critical("This is a CRITICAL statement.")
 
-	print("=== System Stream ===")
-	print("This is a STANDARD OUT statement.")
+    print("=== System Stream ===")
+    print("This is a STANDARD OUT statement.")
 
 demo()
 ```
