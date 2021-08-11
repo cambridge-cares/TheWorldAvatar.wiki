@@ -154,7 +154,7 @@ If you're starting a new Python code base, it's highly suggested that you take a
 ## Updating existing code bases
 If adding logging to (or updating logging in) an existing code base, simply follow the below steps.
 
-1. Install the `twautils` packge directly from the GitHub repository
+1. Install the `twautils` package directly from the GitHub repository
     * This can be done with the following command (or by adding the URL to your project's `requirements.txt` file).
     * The branch the package is built from can also be changed by updating the URL.
     * **Note:** this does create a temporary clone of the repository before building and installing the package, so may take up to 3 minutes.
