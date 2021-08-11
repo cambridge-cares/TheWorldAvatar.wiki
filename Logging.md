@@ -18,7 +18,7 @@ The configuration files for each environment are currently configured as such:
 | Logs to Rolling File | Logs to Rolling File |
 | Minimum level: DEBUG | Minimum level: WARN  |
 
-Log files will be written to `~/.jps/logs`; if the JPSAgent class is initialised at any point (i.e. by referencing or inheriting from it), then the standard out and err streams will also be redirected to using the logging system, developers can call methods like, `System.out.println()` as normal and the contents should get redirected to the logger (and to the console and log file in turn).
+Log files will be written to `~/.jps/logs`; if the JPSAgent class is initialised at any point (i.e. by referencing or inheriting from it), then the standard out and err streams will also be redirected to the logging system, developers can call methods like, `System.out.println()` as normal and the contents should get redirected to the logger (and to the console and log file in turn).
 
 ## Setting up new code bases
 If you're starting a new Java code base, it's highly suggested that you take a copy of the [example Java agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/java_agent). This has already been configured to include the required libraries, download the config files, and contains example logging statements. Comments are provided within the `pom.xml`, source code, and Docker configuration of this example agent; it's worth taking the time to read and understand what's going on before adding your own changes.
@@ -136,7 +136,7 @@ public class LoggingExample {
 
 A Python package containing a variety of utilities can be found within the `Agents/utils/python-utils` directory. At the time of writing this only includes logging utilities.
 
-Via the `twa_logging` script within the `logs` submodule, developers can acquire a logger configured for development (dev) or production (prod) environments. Calls to this logger can then follow the standard Python [logging framework](https://docs.python.org/3/library/logging.html). After importing the module, initialisation of the logging library will automatically take place, so developers only need to import it then ues its loggers.
+Via the `twa_logging` script within the `logs` submodule, developers can acquire a logger configured for development (dev) or production (prod) environments. Calls to this logger can then follow the standard Python [logging framework](https://docs.python.org/3/library/logging.html). After importing the module, initialisation of the logging library will automatically take place, so developers only need to import it then uses its loggers.
 
 The configurations for each logger:
 
@@ -146,7 +146,7 @@ The configurations for each logger:
 | Logs to Rolling File | Logs to Rolling File |
 | Minimum level: DEBUG | Minimum level: WARN  |
 
-Log files will be written to `~/.jps/logs`; the standard out stream will also be redirected to using the logging system, developers can call the `print()` function as normal and the contents should get redirected to the logger (and to the console and log file in turn).
+Log files will be written to `~/.jps/logs`; the standard out stream will also be redirected to the logging system, developers can call the `print()` function as normal and the contents should get redirected to the logger (and to the console and log file in turn).
 
 ## Setting up new code bases
 If you're starting a new Python code base, it's highly suggested that you take a copy of the [example Python agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/python_agent). This has already been configured to include the `twautils` package, and contains example logging statements. Comments are provided within the source code, and Docker configuration of this example agent; it's worth taking the time to read and understand what's going on before adding your own changes.
@@ -155,9 +155,9 @@ If you're starting a new Python code base, it's highly suggested that you take a
 If adding logging to (or updating logging in) an existing code base, simply follow the below steps.
 
 1. Install the `twautils` packge directly from the GitHub repository
-..* This can be done with the following command (or by adding the URL to your project's `requirements.txt` file).
-..* The branch the package is built from can also be changed by updating the URL.
-..* **Note:** this does create a temporary clone of the repository before building and installing the package, so may take up to 3 minutes.
+  * This can be done with the following command (or by adding the URL to your project's `requirements.txt` file).
+  * The branch the package is built from can also be changed by updating the URL.
+  * **Note:** this does create a temporary clone of the repository before building and installing the package, so may take up to 3 minutes.
 
 ```
 pip install git+https://github.com/cambridge-cares/TheWorldAvatar@develop#subdirectory=Agents/utils/python-utils
