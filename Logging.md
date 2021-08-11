@@ -18,6 +18,8 @@ The configuration files for each environment are currently configured as such:
 | Logs to Rolling File | Logs to Rolling File |
 | Minimum level: DEBUG | Minimum level: WARN  |
 
+Log files will be written to `~/.jps/logs`; if the JPSAgent class is initialised at any point (i.e. by referencing or inheriting from it), then the standard out and err streams will also be redirected to using the logging system, developers can call methods like, `System.out.println()` as normal and the contents should get redirected to the logger (and to the console and log file in turn).
+
 ## Setting up new code bases
 If you're starting a new Java code base, it's highly suggested that you take a copy of the [example Java agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/java_agent). This has already been configured to include the required libraries, download the config files, and contains example logging statements. Comments are provided within the `pom.xml`, source code, and Docker configuration of this example agent; it's worth taking the time to read and understand what's going on before adding your own changes.
 
@@ -128,4 +130,70 @@ public class LoggingExample {
         LOGGER.fatal("This is a fatal message.");
     }
 }
+```
+
+# Logging in Python projects
+
+A Python package containing a variety of utilities can be found within the `Agents/utils/python-utils` directory. At the time of writing this only includes logging utilities.
+
+Via the `twa_logging` script within the `logs` submodule, developers can acquire a logger configured for development (dev) or production (prod) environments. Calls to this logger can then follow the standard Python [logging framework](https://docs.python.org/3/library/logging.html). After importing the module, initialisation of the logging library will automatically take place, so developers only need to import it then ues its loggers.
+
+The configurations for each logger:
+
+| **Development**      | **Production**       |
+| -------------------- | -------------------- |
+| Logs to Console      | Logs to Console      |
+| Logs to Rolling File | Logs to Rolling File |
+| Minimum level: DEBUG | Minimum level: WARN  |
+
+Log files will be written to `~/.jps/logs`; the standard out stream will also be redirected to using the logging system, developers can call the `print()` function as normal and the contents should get redirected to the logger (and to the console and log file in turn).
+
+## Setting up new code bases
+If you're starting a new Python code base, it's highly suggested that you take a copy of the [example Python agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/python_agent). This has already been configured to include the `twautils` package, and contains example logging statements. Comments are provided within the source code, and Docker configuration of this example agent; it's worth taking the time to read and understand what's going on before adding your own changes.
+
+## Updating existing code bases
+If adding logging to (or updating logging in) an existing code base, simply follow the below steps.
+
+1. Install the `twautils` packge directly from the GitHub repository
+..* This can be done with the following command (or by adding the URL to your project's `requirements.txt` file).
+..* The branch the package is built from can also be changed by updating the URL.
+..* **Note:** this does create a temporary clone of the repository before building and installing the package, so may take up to 3 minutes.
+
+```
+pip install git+https://github.com/cambridge-cares/TheWorldAvatar@develop#subdirectory=Agents/utils/python-utils
+```
+
+2. Import the `twa_logging` script with `from twautils.log import twa_logging`.
+3. Create a logger using the `twa_logging.get_logger()` function, passing either `dev` or `prod`.
+4. Log statements as usual.
+
+An example of a Python script using the logging is provided below.
+
+```python
+from twautils.log import twa_logging
+
+def demo():
+	"""
+		Demo the logging functionality.
+	"""
+	print("=== Development Logging ===")
+	dev_logger = twa_logging.get_logger("dev")
+	dev_logger.debug("This is a DEBUG statement")
+	dev_logger.info("This is an INFO statement")
+	dev_logger.warning("This is a WARNING statement.")
+	dev_logger.error("This is an ERROR statement.")
+	dev_logger.critical("This is a CRITICAL statement.")
+
+	print("=== Production Logging ===")
+	prod_logger = twa_logging.get_logger("prod")
+	prod_logger.debug("This is a DEBUG statement")
+	prod_logger.info("This is an INFO statement")
+	prod_logger.warning("This is a WARNING statement.")
+	prod_logger.error("This is an ERROR statement.")
+	prod_logger.critical("This is a CRITICAL statement.")
+
+	print("=== System Stream ===")
+	print("This is a STANDARD OUT statement.")
+
+demo()
 ```
