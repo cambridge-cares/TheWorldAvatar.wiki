@@ -84,7 +84,7 @@ environments. Use "-P profile-id" within an mvn command to build with a profile 
 		</activation>
 		<properties>
 			<!-- Set property to download development logging config -->
-			<log.classifier>java-log-config-dev</log.classifier>
+			<log.artifact>java-logging-dev</log.artifact>
 		</properties>
 	</profile>
 	
@@ -93,7 +93,7 @@ environments. Use "-P profile-id" within an mvn command to build with a profile 
 		<id>prod-profile</id>
 		<properties>
 			<!-- Set property to download production logging config -->
-			<log.classifier>java-log-config-prod</log.classifier>
+			<log.artifact>java-logging-prod</log.artifact>
 		</properties>
 	</profile>
 </profiles>
