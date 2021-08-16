@@ -12,11 +12,63 @@ To download or upload GitHub packages, you'll need to generate a GitHub [Persona
 
 Before packages can be downloaded, Maven needs to know the location of the repository, and the credentials that should be used to access it. This is done using Maven's `settings.xml` and `settings-security.xml` files located in the `~/.m2` directory.
 
-Maven requires that users encrypt their credentials before adding them to these files, read the Maven guide on how to do this [here](https://maven.apache.org/guides/mini/guide-encryption.html).
+**Note:** Adding repository details to the `settings.xml` file is not quite the same as adding them to your project's `pom.xml` file. Repositories listed within the `dependencyManagement` element of a project, refer to the target repository (i.e. where your project's JAR/WAR files will be uploaded). Those listed in the `settings.xml` file are used to find and download pre-built versions of dependencies; this means that you'll still need to setup the `settings.xml` file even if you've added a repository to your project itself.
 
-An example of these files is provided within the [Java Agent Example](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/java_agent/.m2) project. Simply add in your encrypted credentials.
+Maven requires that users encrypt their credentials before adding them to these files, read the Maven guide on how to do this [here](https://maven.apache.org/guides/mini/guide-encryption.html). An example of these files are provided within the [Java Agent Example](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/java_agent/.m2) project. Simply add in your encrypted credentials.
 
 Once these files are setup, any dependencies listed in your Java project's `pom.xml` file should automatically be downloaded at build time. To better understand the version number system, and determine which version of a dependency you should use, refer to the [Versioning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Versioning) page.
+
+A sample `settings.xml` file setup to access TheWorldAvatar's packages under the `repo` id.
+
+```xml
+<settings> 
+    <!-- The path to the local repository Maven will use to store artifacts -->
+    <localRepository>${user.home}/.m2/repository</localRepository>
+ 
+    <!-- Will Maven prompt you when it needs input? If false, Maven will use a sensible default -->
+    <interactiveMode>false</interactiveMode>
+ 
+    <!-- Should Maven use the plugin-registry.xml to manage plugin version? -->
+    <usePluginRegistry>false</usePluginRegistry>
+ 
+    <!-- Should Maven operate in offline mode? -->
+    <offline>false</offline>
+ 
+    <!-- Server credentials -->
+    <servers>
+        <server>
+            <id>repo</id>
+            <username>REPO_USERNAME</username>
+            <password>REPO_PASSWORD</password>
+        </server>
+    </servers>
+    
+    <profiles>
+        <profile>
+            <id>Default Profile</id>
+            <properties></properties>
+            <repositories>
+                <repository>
+                    <id>repo</id>
+                    <url>https://maven.pkg.github.com/cambridge-cares/TheWorldAvatar/</url>
+                    <layout>default</layout>
+                    <releases>
+                        <enabled>true</enabled>
+                    </releases>
+                    <snapshots>
+                        <enabled>true</enabled>
+                    </snapshots>                    
+                </repository>
+            </repositories>
+        </profile>
+    </profiles>
+
+    <!-- List of profiles that are active for all builds. -->
+    <activeProfiles>
+        <activeProfile>Default Profile</activeProfile>
+    </activeProfiles>	
+</settings>
+```
 
 # Uploading Packages with Maven
 
