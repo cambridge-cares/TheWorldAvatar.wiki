@@ -11,3 +11,5 @@ The source copy of the parent `pom.xml` file can be found within the `./Agents/u
     <version>1.0.0-SNAPSHOT</version>
 </parent>
 ```
+
+**Note:** it looks like, in some cases, Eclipse can report warnings when using a Parent POM. The Parent POM has its own `version` tag, and so should your project, but they are not related and do not inherit from each other (despite Eclipse's warning that they do).
