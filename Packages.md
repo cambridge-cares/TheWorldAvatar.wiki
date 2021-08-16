@@ -18,7 +18,7 @@ Maven requires that users encrypt their credentials before adding them to these 
 
 Once these files are setup, any dependencies listed in your Java project's `pom.xml` file should automatically be downloaded at build time. To better understand the version number system, and determine which version of a dependency you should use, refer to the [Versioning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Versioning) page.
 
-A sample `settings.xml` file setup to access TheWorldAvatar's packages under the `repo` id.
+A sample `settings.xml` file setup to access TheWorldAvatar's packages under the `repo` id:
 
 ```xml
 <settings> 
