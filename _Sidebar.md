@@ -7,10 +7,10 @@
     * [Logging](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Logging)
     * [Automated Testing](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Automated-Testing)
     * Deployment with Docker
-        * [Setting up an Environment](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_Environment)
-        * [Access to the Docker Image Registry](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_Registry)
-        * [Deployment Workflow](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_DeploymentWorkflow)
-        * [Best Practices](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_BestPractices)
+        * [Setting up an Environment](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Environment)
+        * [Access to the Docker Image Registry](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Image-registry)
+        * [Deployment Workflow](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-The-Deployment-workflow)
+        * [Best Practices](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Best-practices)
         * Examples
             * [Java Agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/java_agent/README.md)
             * [Maven: Deploying dependencies](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/maven_dependency/deploy/README.md)
