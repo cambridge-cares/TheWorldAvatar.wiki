@@ -5,6 +5,7 @@
     * [Packages](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Packages)
     * [Versioning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Versioning)
     * [Logging](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Logging)
+    * [Automated Testing](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Automated-Testing)
     * Deployment with Docker
         * [Setting up an Environment](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_Environment)
         * [Access to the Docker Image Registry](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_Registry)
