@@ -6,7 +6,7 @@ Note that, for now, developers only have pull access; if you want to push an ima
 ## Authentication
 Connecting to a registry will write your credentials to disk.
 If you have a credential store set up, the password will be stored there (Docker Desktop on Windows should handle this by default, for example).
-If you don't, we recommend you follow [these instructions](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_EncryptingCredentials) to install one **before** connecting to the registry, otherwise the password will be stored in your configuration file (~/.docker/config.json) in a form that is trivially decoded.
+If you don't, we recommend you follow [these instructions](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Encrypting-credentials) to install one **before** connecting to the registry, otherwise the password will be stored in your configuration file (~/.docker/config.json) in a form that is trivially decoded.
 
 ## Connecting to the registry
 On the command line (in your WSL2 distro, if you're using Windows), enter
@@ -22,6 +22,6 @@ To test that you're able to pull an image successfully, try
 docker pull docker.cmclinnovations.com/gas-grid-vis:1.0.0-SNAPSHOT-dev
 ```
 
-Note that the Docker stacks described on the [Deployment Workflow](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_DeploymentWorkflow) page are already set up to use docker.cmclinnovations.com.
+Note that the Docker stacks described on the [Deployment Workflow](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-The-Deployment-workflow) page are already set up to use docker.cmclinnovations.com.
 Once you've logged in, any images with tags that start **docker.cmclinnovations.com/** will be pulled from the registry automatically.
 
