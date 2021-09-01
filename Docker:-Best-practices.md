@@ -12,7 +12,7 @@ The recommendations below are intended to help developers apply these principles
 # Preparing your code
 ## Make it modular
 Writing modular code is always good practice, but in 'dockerizing' a service it becomes a necessity.
-You code should be written to perform exactly **one** of the [WA service types](./Docker_ServiceTypes).
+You code should be written to perform exactly **one** of the [WA service types](../Docker%3A-Service-types).
 For example, if your service retrieves data from the knowledge graph, derives other data from it and then plots them on a map, the visualisation component will need to be extracted, and deployed using a separate Dockerfile.
 
 ## Version control all dependencies
