@@ -30,7 +30,7 @@ The following pipeline details the expected process for developing new KG relate
   * Move your service configuration from your local docker-compose file into one of the pre-existing Stacks using the base 'docker-compose.yml' file.
     * Multiple compose files are combined to provide a configuration for each environment, the 'base' file (docker-compose.yml) should define configurations that do not change across environments.
     * Current stacks include: web (for non-intensive web content, visualisations, and APIs), agent (intensive processes, such as those that updating KGs, or anything that runs too slowly for live web demo), and db (databases/triple stores).
-  * Note that the stacks make use of a Docker image registry at **docker.cmclinnovations.com**.  To access the registry, please follow the instructions on [this page](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker_Registry).
+  * Note that the stacks make use of a Docker image registry at **docker.cmclinnovations.com**.  To access the registry, please follow the instructions on [this page](../Docker%3A-Image-registry).
   * Ensure the correct version of your Image is listed in the Stack and does not map to host ports used by other services within that Stack and environment configuration.
   * If different settings are required in different configurations, add these differences to the appropriate docker-compose files.
 * Test your software within the Stack.
