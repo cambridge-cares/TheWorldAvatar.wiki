@@ -1,6 +1,6 @@
 # The stack framework
 **Stacks** are collections of Docker containers which can be configured and run together.
-In principle, all WA services could be deployed in a single stack; in practice we set up one stack per [service type](../Docker:-Service-types) in order to manage resources and secure data more effectively.
+In principle, all WA services could be deployed in a single stack, but in practice we allocate services to a stack according to their [service type](../Docker:-Service-types), in order to manage resources better and secure data when deploying on the CMCL servers.
 
 Our approach uses [docker-compose](https://docs.docker.com/compose) to manage the build-time properties of images and run-time properties of containers in each stack.
 The configuration files (docker-compose.*.yml) can be be found in [Deploy/stacks](../../tree/develop/Deploy/stacks), along with some shell script wrappers that are designed to simplify some common tasks.
@@ -22,6 +22,8 @@ The shell scripts in [Deploy/stacks](../../tree/develop/Deploy/stacks) wrap arou
 2. **start** some or all of the containers in a stack (start-stack.sh),
 3. **stop** all of the containers in a stack that's currently running (stop-stack.sh)
 
+In the instructions below, **stack_name** can be ['agent', 'db' or 'web'](../../tree/develop/Deploy/stacks) and **mode** can be 'dev' or 'prod'. The latter allows, for example, additional services to be added to the stack on the production server, or for images to include debugging tools on the development server.
+
 ## Building images
 If you make changes to the source files or Dockerfile of an image in one of the stacks, that image can be rebuilt using build-stack.sh.
 **If you want to start a stack without making changes, this step isn't required - see the next section for instructions**.
@@ -32,7 +34,7 @@ To (re)build images, navigate to **Deploy/stacks** and run
 ./build-stack.sh [stack_name] [mode] <service_list> <--push>
 ```
 
-Options:
+Optional arguments and flags:
 ```
 <service_list> : A comma-separated list of the service names (not image tags) that you want to build.
                  If this isn't supplied, all images in the stack are built.
@@ -40,33 +42,33 @@ Options:
 ```
 
 Example: To build the website and reverse proxy images in 'dev' mode, run:
-```
+```sh
 ./build-stack.sh web dev website,reverse_proxy
 ```
 
 Points to note:
 * If you're updating an existing image, ensure the correct version is set - see the 'image' node in Deploy/stacks/[stack_name]/docker-compose.build.yml
-* Some services have separate development and production mode images; options are set in docker-compose.build.dev.yml and docker-compose.build.prod.yml and the images are distinguished by including 'dev' or 'prod' in the image tag.
+* Some services have separate development and production mode images; options are set in docker-compose.build.dev.yml and docker-compose.build.prod.yml and the images are distinguished by including '${MODE}' (dev or prod) in the image tag.
 * Please consult CMCL admins before changing any other properties in docker-compose.build*.yml.
 
 ## Starting a stack
 
 To spin-up one of the stacks, navigate to **Deploy/stacks** and run 
-```
+```sh
 ./start-stack.sh [stack_name] [mode] <--force-pull service_list> <--test> <additional_args>
 ```
 
-Options:
+Optional arguments and flags:
 ```
      --force-pull : Pull one or more images from the registry, overwriting them if they exist locally.
-                    Used when (e.g.) an image snapshot has been updated on the registry
+                    Used when (e.g.) you need to use an image snapshot that has been updated on the registry
            --test : An admin-only option that shouldn't be required in general use - contact CMCL admins for more details.
 <additional_args> : Arguments to pass to 'docker-compose up' when starting the stack.
                   : One use for this is to pass a space-separated list of service names, such that only those services are started and the rest of the stack is ignored.
 ```
 
 Example: To start the whole agent stack in 'prod' mode, run
-```
+```sh
 ./start-stack.sh agent prod
 ```
 
@@ -77,16 +79,16 @@ Points to note:
 
 ## Stopping a stack
 To stop a running stack, navigate to **Deploy/stacks** and run 
-```
+```sh
 ./stop-stack.sh [stack_name] [mode] <--test>
 ```
 
-Options:
+Optional arguments and flags:
 ```
   --test : An admin-only option that shouldn't be required in general use - contact CMCL admins for more details.
 ```
 
 Example: To stop the web stack when it's running in 'dev' mode:
-```
+```sh
   ./stop-stack.sh web dev
 ```
