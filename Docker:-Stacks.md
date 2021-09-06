@@ -92,3 +92,58 @@ Example: To stop the web stack when it's running in 'dev' mode:
 ```sh
   ./stop-stack.sh web dev
 ```
+
+# Examples
+
+## Connecting to a local triplestore
+
+### Scenario
+You're developing an agent that needs access to knowledge graph data, but you'd like to experiment with different data on your own machine before adding it to one of the triplestores at kg.cmclinnovations.com.
+
+### Solution
+Start a triplestore in the 'db' stack, upload some data to it, then connect your agent to the db stack.
+
+### Instructions
+1. **Start an instance of the db stack**, spinning up a container only for the 'blazegraph-geo' service:
+```
+./start-stack.sh db dev blazegraph-geo
+```
+2. **Add data to the triplestore** (using the browser interface at http://localhost:58083/blazegraph, for example).
+
+3. **Spin-up your agent and connect it to the same Docker network as the db stack**.  This can be achieved by creating a docker-compose.yml file for your agent and adding the db stack's network ('db-dev') as 'external':
+```Dockerfile
+version: "3.8"
+
+services:
+  my_agent:
+    image: my_agent:1.0.0-SNAPSHOT
+    container_name: my_agent
+    # Have the container join both the default network and the db_stack network, so that it can access blazegraph directly
+    networks:
+      - default
+      - db_stack
+    restart: unless-stopped
+
+# Set up a default network for this stack and declare 'db-dev' as an external network.
+# For this to work, you need to have already started the db stack in dev mode with './start-stack.sh db dev ...'
+networks:
+  default:
+    name: my_nw
+  db_stack:
+    name: db-dev
+    external: true
+```
+Then run 'docker-compose up' in the same directory as the '.yml' file, or right click on the file in VS Code and choose 'Compose Up'.
+
+4. **Connect to the 'blazegraph-geo' container from your agent container**.  The blazegraph container is accessible via its service name and **the port that it exposes (8080)**, rather than the port mapped on the host (58083), i.e **blazegraph-geo:8080**.
+
+The exact connection method will depend on what agent needs to do, but you can check that the connection is open by starting a shell inside your agent container with:
+```
+docker exec -it my_agent bash
+```
+or by right-clicking on the Docker container in VS Code and choosing "Attach Shell". The command below retrieves blazegraph namespaces properties in an RDF file, using curl:
+```sh
+curl http://blazegraph-geo:8080/blazegraph/namespace
+```
+
+Note that this example is easily adapted to connect to other stacks running locally; simply call **start-stack.sh [stack_name] [mode]**, then change the external network name from **db-dev** to **[stack_name]-[mode]**.
