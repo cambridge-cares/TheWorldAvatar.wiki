@@ -95,12 +95,12 @@ Example: To stop the web stack when it's running in 'dev' mode:
 
 # Examples
 
-## Connecting to a local triplestore
+## Example 1: Connecting to a local triplestore
 
 ### Scenario
 You're developing an agent that needs access to knowledge graph data, but you'd like to experiment with different data on your own machine before adding it to one of the triplestores at kg.cmclinnovations.com.
 
-### Solution
+### Objective
 Start a triplestore in the 'db' stack, upload some data to it, then connect your agent to the db stack.
 
 ### Instructions
@@ -147,3 +147,91 @@ curl http://blazegraph-geo:8080/blazegraph/namespace
 ```
 
 Note that this example is easily adapted to connect to other stacks running locally; simply call **start-stack.sh [stack_name] [mode]**, then change the external network name from **db-dev** to **[stack_name]-[mode]**.
+
+## Example 2: Adding a new service to the agent stack
+
+### Scenario
+You have developed and tested a new agent locally and are ready to add it to the agent stack for server deployment.
+
+### Objective
+Add settings for your service to the docker-compose*.yml files in Deploy/stacks/agent.
+
+### Instructions
+As described on the [deployment workflow page](../Docker%3A-The-Deployment-workflow), before adding your service to one of the main stacks, you should already have tested it in it's own, separate, docker-compose.yml. If you're not sure how to do this, the .yml file shown in Example 1 should be useful as a template. Once this is done, you can transplant your configuration into the agent stack. It's important to note that **our framework separates build and deploy configuration options into different .yml files**.  This makes it significantly easier to control which images in a stack are pulled from the registry and which are built locally.
+
+The following steps describe how to build and deploy your service in the agent stack, then test the result.  
+
+1. **Add your build configuration to the 'services' node in Deploy/stacks/agent/docker-compose.build.yml**.
+```dockerfile
+services:
+
+  [other services]
+
+  # Set a service name here, avoiding underscores. e.g. "my-agent:"
+  <service name>:
+    # Set an image tag, using an initial version number of "1.0.0-SNAPSHOT"
+    image: docker.cmclinnovations.com/<service name>:1.0.0-SNAPSHOT
+    # Specify the location of your Dockerfile and source files in the WA repo, relative to Deploy/stacks/agent, e.g. ../../../Agents/MyAgent
+    build: <path to agent dir>
+    # Set some standard labels that we assign to all of our images
+    # The values of ${BUILDER} and ${HASH} are set automatically in the wrapper script.
+    labels:
+      authors: <your_email>
+      builder: "${BUILDER}"
+      # A brief (one sentence) description of what the agent does
+      description: <description string>
+      hash: "${HASH}"
+```
+
+2. **Add your deployment configuration to the 'services' node in Deploy/stacks/agent/docker-compose.deploy.yml**.
+```dockerfile
+services:
+
+  [other services]
+
+  # Service name must match the one you used in the build configuration"
+  <service name>:
+    # Image tag must match the one you used in the build configuration, unless you want to deploy an older version.
+    # e.g. you could set the build version to 1.1.0-SNAPSHOT, but keep the deploy version as 1.0.0
+    image: docker.cmclinnovations.com/<service name>:1.0.0-SNAPSHOT
+    # Set a container name. The value of ${CONTAINER_NAME_SUFFIX} is set automatically in the wrapper script.
+    container_name: "<service name>${CONTAINER_NAME_SUFFIX}"
+    # The pull policy must be set to this value to avoid overwriting locally-built images
+    pull_policy: if_not_present
+    restart: unless-stopped
+```
+
+3. **Choose a host port for your service**. Unless your agent will only be accessed from within the agent stack, you'll need to set one or more host ports so that it can be reached from external locations. To avoid conflicts with other software and our own services, we use the following strategy to choose ports:
+```
+i) Add 50000 to the port number used by the service inside its container (e.g. 8080 + 50000 = 58080)
+ii) Add 1 to the value until you find a port that isn't occupied by one of our services. (i.e. if 58080 to 58085 are occupied, choose 58086)
+You can check the occupied ports by running ./Deploy/scripts/list_used_ports.sh 
+```
+
+4. **Set the default ('live') host port**. Add the following to Deploy/stacks/agent/docker-compose.deploy.live.yml:
+```
+services:
+
+  [other services]
+
+  <service name>:
+    ports:
+      - 58086:8080
+```
+5. **Set the 'test' port**. To allow the stack to be tested on the servers alongside the live version, we set different ports when running with the '--test' flag.  Add 1000 to the default ('live') port number and set it in Deploy/stacks/agent/docker-compose.deploy.test.yml:
+```
+services:
+
+  [other services]
+
+  <service name>:
+    ports:
+      - 59086:8080
+```
+6. **Modify the reverse proxy in the web stack to forward requests to your agent.** The configuration will depend on the requirements of your service; contact admins at CMCL before attempting this.
+
+7. **Test that your agent starts correctly when you spin up the stack.**  Navigate to **Deploy/stacks** and run 
+```sh
+./start-stack.sh agent dev
+```
+This may take some time, as images for the other services in the stack have to be pulled from the registry if they don't exist locally.  If your service starts correctly, you can notify CMCL admins that it is ready to deploy.
