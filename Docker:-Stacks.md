@@ -230,8 +230,8 @@ services:
 ```
 6. **Modify the reverse proxy in the web stack to forward requests to your agent.** The configuration will depend on the requirements of your service; contact admins at CMCL before attempting this.
 
-7. **Test that your agent starts correctly when you spin up the stack.**  Navigate to **Deploy/stacks** and run 
+7. **Test that your agent starts correctly when run via the start-stack wrapper script.**  Navigate to **Deploy/stacks** and run 
 ```sh
-./start-stack.sh agent dev
+./start-stack.sh agent dev <service name>
 ```
-This may take some time, as images for the other services in the stack have to be pulled from the registry if they don't exist locally.  If your service starts correctly, you can notify CMCL admins that it is ready to deploy.
+If your service starts correctly, you can notify CMCL admins that it is ready to deploy.
