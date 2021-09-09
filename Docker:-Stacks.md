@@ -108,7 +108,7 @@ Start a triplestore in the 'db' stack, upload some data to it, then connect your
 ```
 ./start-stack.sh db dev blazegraph-geo
 ```
-2. **Add data to the triplestore** (using the browser interface at http://localhost:58083/blazegraph, for example).
+2. **Add data to the triplestore** (using the browser interface at http://localhost:48083/blazegraph, for example).
 
 3. **Spin-up your agent and connect it to the same Docker network as the db stack**.  This can be achieved by creating a docker-compose.yml file for your agent and adding the db stack's network ('db-dev') as 'external':
 ```Dockerfile
@@ -135,7 +135,7 @@ networks:
 ```
 Then run 'docker-compose up' in the same directory as the '.yml' file, or right click on the file in VS Code and choose 'Compose Up'.
 
-4. **Connect to the 'blazegraph-geo' container from your agent container**.  The blazegraph container is accessible via its service name and **the port that it exposes (8080)**, rather than the port mapped on the host (58083), i.e **blazegraph-geo:8080**.
+4. **Connect to the 'blazegraph-geo' container from your agent container**.  The blazegraph container is accessible via its service name and **the port that it exposes (8080)**, rather than the port mapped on the host (48083), i.e **blazegraph-geo:8080**.
 
 The exact connection method will depend on what agent needs to do, but you can check that the connection is open by starting a shell inside your agent container with:
 ```
