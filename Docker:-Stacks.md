@@ -1,9 +1,9 @@
 # The stack framework
 **Stacks** are collections of Docker containers which can be configured and run together.
-In principle, all WA services could be deployed in a single stack, but in practice we allocate services to a stack according to their [service type](../Docker:-Service-types), in order to manage resources better and secure data when deploying on the CMCL servers.
+In principle, all WA services could be deployed in a single stack, but in practice we allocate services to a stack according to their [service type](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker:-Service-types), in order to manage resources better and secure data when deploying on the CMCL servers.
 
 Our approach uses [docker-compose](https://docs.docker.com/compose) to manage the build-time properties of images and run-time properties of containers in each stack.
-The configuration files (docker-compose.*.yml) can be be found in [Deploy/stacks](../../tree/develop/Deploy/stacks), along with some shell script wrappers that are designed to simplify some common tasks.
+The configuration files (docker-compose.*.yml) can be be found in [Deploy/stacks](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/stacks), along with some shell script wrappers that are designed to simplify some common tasks.
 
 # When to use the stacks
 
@@ -17,12 +17,12 @@ Scenarios in which it makes sense for developers to run stacks locally include:
   * when a new service is ready to be deployed in a stack and the configuration is being tested locally before changes are pushed to the git repository. (This often involves extra configuration, like directing traffic to the service through our reverse proxy; please contact system administrators at CMCL before attempting this)
 
 # Using the wrapper scripts
-The shell scripts in [Deploy/stacks](../../tree/develop/Deploy/stacks) wrap around docker-compose commands to 
+The shell scripts in [Deploy/stacks](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/stacks) wrap around docker-compose commands to 
 1. **build** some or all of the images in a stack locally (build-stack.sh),
 2. **start** some or all of the containers in a stack (start-stack.sh),
 3. **stop** all of the containers in a stack that's currently running (stop-stack.sh)
 
-In the instructions below, **stack_name** can be ['agent', 'db' or 'web'](../../tree/develop/Deploy/stacks) and **mode** can be 'dev' or 'prod'. The latter allows, for example, additional services to be added to the stack on the production server, or for images to include debugging tools on the development server.
+In the instructions below, **stack_name** can be ['agent', 'db' or 'web'](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker:-Service-types) and **mode** can be 'dev' or 'prod'. The latter allows, for example, additional services to be added to the stack on the production server, or for images to include debugging tools on the development server.
 
 ## Building images
 If you make changes to the source files or Dockerfile of an image in one of the stacks, that image can be rebuilt using build-stack.sh.
@@ -73,7 +73,7 @@ Example: To start the whole agent stack in 'prod' mode, run
 ```
 
 Points to note:
-* start-stack.sh pulls images from the [registry](../Docker%3A-Image-registry) if they don't exist locally.
+* start-stack.sh pulls images from the [registry](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Image-registry) if they don't exist locally.
 * The 'prod' version of the 'web' stack can only be started on CMCL's servers and won't work locally, since it depends on an SSL certificate registered to kg.cmclinnovations.com.
 
 
@@ -157,7 +157,7 @@ You have developed and tested a new agent locally and are ready to add it to the
 Add settings for your service to the docker-compose*.yml files in Deploy/stacks/agent.
 
 ### Instructions
-As described on the [deployment workflow page](../Docker%3A-The-Deployment-workflow), before adding your service to one of the main stacks, you should already have tested it in it's own, separate, docker-compose.yml. If you're not sure how to do this, the .yml file shown in Example 1 should be useful as a template. Once this is done, you can transplant your configuration into the agent stack. It's important to note that **our framework separates build and deploy configuration options into different .yml files**.  This makes it significantly easier to control which images in a stack are pulled from the registry and which are built locally.
+As described on the [deployment workflow page](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-The-Deployment-workflow), before adding your service to one of the main stacks, you should already have tested it in it's own, separate, docker-compose.yml. If you're not sure how to do this, the .yml file shown in Example 1 should be useful as a template. Once this is done, you can transplant your configuration into the agent stack. It's important to note that **our framework separates build and deploy configuration options into different .yml files**.  This makes it significantly easier to control which images in a stack are pulled from the registry and which are built locally.
 
 The following steps describe how to build and deploy your service in the agent stack, then test the result.  
 
