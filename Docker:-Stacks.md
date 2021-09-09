@@ -203,8 +203,8 @@ services:
 
 3. **Choose a host port for your service**. Unless your agent will only be accessed from within the agent stack, you'll need to set one or more host ports so that it can be reached from external locations. To avoid conflicts with other software and our own services, we use the following strategy to choose ports:
 ```
-i) Add 50000 to the port number used by the service inside its container (e.g. 8080 + 50000 = 58080)
-ii) Add 1 to the value until you find a port that isn't occupied by one of our services. (i.e. if 58080 to 58085 are occupied, choose 58086)
+i) Add 40000 to the port number used by the service inside its container (e.g. 8080 + 40000 = 48080)
+ii) Add 1 to the value until you find a port that isn't occupied by one of our services. (i.e. if 48080 to 48085 are occupied, choose 48086)
 You can check the occupied ports by running ./Deploy/scripts/list_used_ports.sh 
 ```
 
@@ -216,7 +216,7 @@ services:
 
   <service name>:
     ports:
-      - 58086:8080
+      - 48086:8080
 ```
 5. **Set the 'test' port**. To allow the stack to be tested on the servers alongside the live version, we set different ports when running with the '--test' flag.  Add 1000 to the default ('live') port number and set it in Deploy/stacks/agent/docker-compose.deploy.test.yml:
 ```
@@ -226,7 +226,7 @@ services:
 
   <service name>:
     ports:
-      - 59086:8080
+      - 49086:8080
 ```
 6. **Modify the reverse proxy in the web stack to forward requests to your agent.** The configuration will depend on the requirements of your service; contact admins at CMCL before attempting this.
 
