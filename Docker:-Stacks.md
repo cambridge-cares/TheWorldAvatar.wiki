@@ -201,7 +201,7 @@ services:
     restart: unless-stopped
 ```
 
-3. **Choose a host port for your service**. Unless your agent will only be accessed from within the agent stack, you'll need to set one or more host ports so that it can be reached from external locations. To avoid conflicts with other software and our own services, we use the following strategy to choose ports:
+3. **Choose a host port for your service**. Unless your agent will only be accessed from within the agent stack, you'll need to set one or more host ports so that it can be reached from external locations. We use the following strategy to choose ports <sup>[1](#footnote1):
 ```
 i) Add 40000 to the port number used by the service inside its container (e.g. 8080 + 40000 = 48080)
 ii) Add 1 to the value until you find a port that isn't occupied by one of our services. (i.e. if 48080 to 48085 are occupied, choose 48086)
@@ -236,3 +236,8 @@ services:
 ./start-stack.sh agent dev <service name>
 ```
 If your service starts correctly, you can notify CMCL admins that it is ready to deploy.
+
+
+
+#### Footnotes
+<a name="footnote1">[1]</a>: This strategy aims to avoid conflicts with other software and our own services. 50000 would be a more natural choice for the offset, because it shifts values into the [dynamic port range](https://www.sciencedirect.com/topics/computer-science/registered-port#:~:text=Registered%20ports%20are%20in%20the,for%20their%20own%20server%20applications.), but unfortunately, this overlaps with a range that is reserved on Windows when Docker is installed.
