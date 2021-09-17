@@ -238,6 +238,7 @@ services:
 If your service starts correctly, you can notify CMCL admins that it is ready to deploy.
 
 
+---
 
 #### Footnotes
 <a name="footnote1">[1]</a>: This strategy aims to avoid conflicts with other software and our own services. 50000 would be a more natural choice for the offset, because it shifts values into the [dynamic port range](https://www.sciencedirect.com/topics/computer-science/registered-port#:~:text=Registered%20ports%20are%20in%20the,for%20their%20own%20server%20applications.), but unfortunately, this overlaps with a range that is reserved on Windows when Docker is installed.
