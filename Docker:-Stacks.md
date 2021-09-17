@@ -171,16 +171,17 @@ services:
   <service name>:
     # Set an image tag, using an initial version number of "1.0.0-SNAPSHOT"
     image: docker.cmclinnovations.com/<service name>:1.0.0-SNAPSHOT
-    # Specify the location of your Dockerfile and source files in the WA repo, relative to Deploy/stacks/agent, e.g. ../../../Agents/MyAgent
-    build: <path to agent dir>
-    # Set some standard labels that we assign to all of our images
-    # The values of ${BUILDER} and ${HASH} are set automatically in the wrapper script.
-    labels:
-      authors: <your_email>
-      builder: "${BUILDER}"
-      # A brief (one sentence) description of what the agent does
-      description: <description string>
-      hash: "${HASH}"
+    build:
+      # Specify the location of your Dockerfile and source files in the WA repo, relative to Deploy/stacks/agent, e.g. ../../../Agents/MyAgent
+      context: <path to agent dir>
+      # Set some standard labels that we assign to all of our images
+      labels:
+        authors: <your_email>
+        # The values of ${BUILDER} and ${HASH} are set automatically in the wrapper script.
+        builder: "${BUILDER}"
+        # A brief (one sentence) description of what the agent does
+        description: <description string>
+        hash: "${HASH}"
 ```
 
 2. **Add your deployment configuration to the 'services' node in Deploy/stacks/agent/docker-compose.deploy.yml**.
