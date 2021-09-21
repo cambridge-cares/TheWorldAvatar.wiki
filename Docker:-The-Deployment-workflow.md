@@ -26,18 +26,19 @@ The following pipeline details the expected process for developing new KG relate
   * Local testing of your software within the Docker Container generated from your Image.
   * Ensure there are no bugs, credentials, or dependency issues in your environment.
   * You should test that at least one other developer can pull your changes, run your docker-compose file, and use the service successfully.
-* Add Image to a Docker Stack.
-  * Move your service configuration from your local docker-compose file into one of the pre-existing Stacks using the base 'docker-compose.yml' file.
-    * Multiple compose files are combined to provide a configuration for each environment, the 'base' file (docker-compose.yml) should define configurations that do not change across environments.
-    * Current stacks include: web (for non-intensive web content, visualisations, and APIs), agent (intensive processes, such as those that updating KGs, or anything that runs too slowly for live web demo), and db (databases/triple stores).
+  * If your software needs to interact with an existing agent or triplestore (to test reading or writing knowledge graph data, for example), [this example](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker:-Stacks#example-1-connecting-to-a-local-triplestore) explains how to spin up your own, local, version.
+* Add the Image to a Docker Stack (see also [this example](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker:-Stacks#example-2-adding-a-new-service-to-the-agent-stack)).
+  * Move 'build' and 'deploy' options from your local docker-compose file to the 'docker-compose.build.yml' and 'docker-compose.deploy.yml' files in one of the existing stacks.  See the comments at the top of each file for more detailed instructions.
+  * Current stacks include: web (for non-intensive web content, visualisations, and APIs), agent (intensive processes, such as those that updating KGs, or anything that runs too slowly for live web demo), and db (databases/triple stores).
+  * If your service requires different build/run-time options for (e.g.) development mode, these can be set in docker-compose.build.dev.yml and docker-compose.deploy.dev.yml. (If those files don't exist, you can create them, and the wrapper scripts will apply them automatically.) The corresponding files for options specific to the production mode are *.prod.yml.
   * Note that the stacks make use of a Docker image registry at **docker.cmclinnovations.com**.  To access the registry, please follow the instructions on [this page](../Docker%3A-Image-registry).
-  * Ensure the correct version of your Image is listed in the Stack and does not map to host ports used by other services within that Stack and environment configuration.
-  * If different settings are required in different configurations, add these differences to the appropriate docker-compose files.
+  * Ensure the correct image version is listed in both the 'build' and 'deploy' configurations
+  * If your service needs to map a host port, use the instructions in [this example](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker:-Stacks#example-2-adding-a-new-service-to-the-agent-stack) to choose the port number.
 * Test your software within the Stack.
   * Ensure your software works and integrates with other software as required.
-* Push Image to registry.
+* Ask Admins to Push the Image to the Registry.
   * Once all your changes are committed, alert the system administrators at CMCL that your Image is ready to be pushed to the registry.
-  * At the time of writing, system administrators will handle all pushes to the registry. Once a long term solution (perhaps automated) is in place, developers will be able to complete this step themselves. 
+  * In future we plan to implement a solution (perhaps automated) that allows developers to complete this step themselves. 
 * Deploy Image to development environment.
   * Alert system administrators at CMCL that your Image is ready for deployment on the development server.
   * CMCL will reload the development stack and provide you with details on how to access your service.
@@ -81,4 +82,3 @@ This means that to identify the latest production version of the tool, one only 
 After a release (i.e. a merge to master), it is best practice to immediately change the version number on the develop branch to the next SNAPSHOT version. This ensures that if the development code is built again after the release, it will not override the released Image. For example, if version "1.0.0" is release by merging to the master branch, straight afterwards the develop branch version should be updated to "2.0.0-SNAPSHOT" or "1.1.0-SNAPSHOT".
 
 For more details on the version number syntax and use, please contact the system administrators at CMCL.
-
