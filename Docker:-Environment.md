@@ -5,12 +5,17 @@ The instructions below describe how to set up an environment for developing [WA]
 To start developing on Linux, you'll need to pull the World Avatar repository, install Docker, and install docker-compose.
 The process differs slightly between distributions; the instructions below apply to CentOS 7 and CentOS 8.
 
-## Clone the World Avatar repository
+## Clone the World Avatar repository and configure git
 * Git is preinstalled on most Linux distributions; if it isn't, install it using your package manager
 * Clone the repository to a location of your choice, e.g.
 ```bash
 mkdir ~/code && cd ~/code
 git clone https://github.com/cambridge-cares/TheWorldAvatar.git
+```
+* Set your username and email in the global git configuration
+```
+git config --global user.name "FIRST_NAME LAST_NAME"
+git config --global user.email "MY_NAME@example.com"
 ```
 
 ## Install Docker
@@ -71,13 +76,19 @@ You can check that the distribution you just installed is set as the default by 
 ```
   (e.g. wsl -s Ubuntu-20.04)
 
-### Clone the WA repository
+### Clone the WA repository and configure git
 * Open the app for your Linux distribution (it should appear under "Recently added" in the Windows start menu)
 * Clone the World Avatar repository to a location of your choice and checkout the develop branch. e.g.:
 ```
 mkdir ~/code && cd ~/code
 git clone https://github.com/cambridge-cares/TheWorldAvatar.git -b develop
 ```
+* Set your username and email in the global git configuration
+```
+git config --global user.name "FIRST_NAME LAST_NAME"
+git config --global user.email "MY_NAME@example.com"
+```
+
 ### WSL configuration options
 One issue that seems fairly common is that, without additional configuration, WSL2 can consume a very large fraction of the system memory.
 To prevent this, create the file %UserProfile%\\.wslconfig and add the following to it:
