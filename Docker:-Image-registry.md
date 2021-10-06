@@ -19,7 +19,7 @@ You should only need to do this once; Docker will reconnect to the registry auto
 ## Pulling images
 To test that you're able to pull an image successfully, try
 ```
-docker pull docker.cmclinnovations.com/gas-grid-vis:1.0.0-SNAPSHOT-dev
+docker pull docker.cmclinnovations.com/gas-grid-vis-dev:1.0.0-SNAPSHOT
 ```
 
 Note that the Docker stacks described on the [Deployment Workflow](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-The-Deployment-workflow) page are already set up to use docker.cmclinnovations.com.
