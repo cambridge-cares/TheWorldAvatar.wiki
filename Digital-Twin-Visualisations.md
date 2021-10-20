@@ -146,3 +146,5 @@ Timeseries files provide data for a particular asset/location/feature that has b
 To create a new visualisation using the DTVF, developers first need to ensure that the data they intend to visualisation meets the above format. If it does not, then the developer will not be able to use the framework.
 
 Once the data is in the correct format, a visualisation can be created by writing a simple "index.html" or "index.php" file that includes then starts the DTVF. An example of this is provided in the [example-dt-vis](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-combined-vis/web/UKDigitalTwin/example-dt-vis) directory; it's recommended that developers use this example to understand the DVTF, then copy and edit it to start their own visualisation.
+
+**This page is under development, more details will be added soon.**
