@@ -11,3 +11,5 @@ The DTVF data structure is split into two types of data, Fixed and Additional.
 * **Fixed Data:** This is data that is static, it does not change any of its values for the entire lifecycle of the visualisation. For example, if creating a visualisation of the UK's highest mountains, the locations of these points will likely not change (i.e. is Fixed).
 
 * **Additional Data:** This is data that, whilst still static, is grouped and changes values across said groups. These groupings can be hierarchal and are fully customisable by the visualisation developer. Using the example above, these groups could represent data from different years, in which the "Number of visitors" or "Rainfall [mm]" values would change depending on which group was selected.
+
+Currently, the DTVF expected a single Fixed Data directory, and zero (or more) Additional Data directories (which can be nested as required). Within each of these directories, sets of data are specified that define locations along with their (optional) metadata and timeseries data. 
