@@ -46,4 +46,6 @@ Each asset/location/feature may have metadata that is fixed (should be store in 
 
 These metadata files should also be split in a similar format to the fixed GeoJSON files they correspond to (i.e. "assets-1.geojson" and "assets-2.geojson" would have separate metadata files). Additionally, for the DTVF to be able to link metadata to the specific asset/location/feature it corresponds to, the same "id" field as mentioned above should be listed in the metadata files.
 
-## A note on
+## A note on Timeseries files
+
+Timeseries files provide data for a particular asset/location/feature that has been measured against Time. These files need to be in a specific format (again utilising the "id" field to link to the feature); to that end, the TimeSeriesClient class within the JPS Base Library should be used to output these files.
