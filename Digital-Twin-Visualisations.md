@@ -42,10 +42,10 @@ layer-tree.json
 
 The "overall-meta.json" file lists details that affect the entirety of the visualisation, include the API key for the MapBox mapping library, and the default position/zoom of the map. Note that as Javascript cannot easily scan a directory structure, the location of each fixed and additional directories must also be listed within this file.
 
-```
+```json
 {
     "name": "Example Visualisation",
-    "description": "This is an example visualisation to detail the expected data structure for all visualisations using the central framework.",
+    "description": "Some descriptive text would go here.",
     "apiKey": "MAPBOX-API-KEY",
     "defaultCenter": [0.3976, 52.7543],
     "defaultZoom": 8,
