@@ -17,6 +17,7 @@ Currently, the DTVF expected a single Fixed Data directory, and zero (or more) A
 An example of the expected data structure is shown below:
 ```
 overall-meta.json
+layer-tree.json
 /fixed
     - meta.json
     - assets-1.geojson
@@ -34,3 +35,15 @@ overall-meta.json
     - /group-2
     ...
 ```
+
+## A note on GeoJSON files
+
+GeoJSON files are expected to follow the standard [GeoJSON format](https://geojson.org/) with a small addition; each feature (i.e. location) within a GeoJSON file should have a numerical "id" field that is unique across all features within that file. That "id" field should also be nested within the feature node, but not within the "properties" group (this format is required by some of our mapping library's additional features).
+
+## A note on Metadata files
+
+Each asset/location/feature may have metadata that is fixed (should be store in the Fixed Data group), or changes value depending on the currently selected group (should be stored in an Additional Data group). It is important to state that any properties listed in the metadata for Additional Data groups, should be new properties and not overwrite default values within the Fixed Data group.
+
+These metadata files should also be split in a similar format to the fixed GeoJSON files they correspond to (i.e. "assets-1.geojson" and "assets-2.geojson" would have separate metadata files). Additionally, for the DTVF to be able to link metadata to the specific asset/location/feature it corresponds to, the same "id" field as mentioned above should be listed in the metadata files.
+
+## A note on
