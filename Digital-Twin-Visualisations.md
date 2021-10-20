@@ -4,7 +4,7 @@ Please note that the DTVF will only automatically detect and plot data that is p
 
 # Expected Data Format
 
-The DTVF can detect and plot data automatically provided that the data meets a set format. This format is detailed below; please note however that, for brevity's sake, concrete examples of these files are not presented here; an example visualisation that uses the DTVF has been created along with mock data and can be see in the [example-dt-vis](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-combined-vis/web/UKDigitalTwin/example-dt-vis) directory.
+The DTVF can detect and plot data automatically provided that the data meets a set format. This format is detailed below; please note however that, for brevity's sake, the examples provided here are shortened; an example visualisation that uses the DTVF has been created along with mock data and can be seen in the [example-dt-vis](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-combined-vis/web/UKDigitalTwin/example-dt-vis) directory.
 
 The DTVF data structure is split into two types of data, Fixed and Additional. 
 
@@ -40,7 +40,7 @@ layer-tree.json
     ...
 ```
 
-The "overall-meta.json" file lists details that affect the entirety of the visualisation, include the API key for the MapBox mapping library, and the default position/zoom of the map. Note that as Javascript cannot easily scan a directory structure, the location of each fixed and additional directories must also be listed within this file.
+The `overall-meta.json` file lists details that affect the entirety of the visualisation, include the API key for the MapBox mapping library, and the default position/zoom of the map. Note that as Javascript cannot easily scan a directory structure, the location of each fixed and additional directories must also be listed within this file.
 
 ```json
 {
@@ -58,11 +58,51 @@ The "overall-meta.json" file lists details that affect the entirety of the visua
         ...
     ]
 }
-
 ```
 
-The "meta.json" files within each directory simply describe the group's location/boundary (if present) and define the linkings between data set files
-## A note on GeoJSON files. Note that the "name" field in this meta file is the name that is used for the MapBox source and layer when added to the map (this will matter when writing the "layer-tree.json" file later).
+The `layer-tree.json` file allows developers to deifne the structure that the layer tree component will use (letting the user show and hide layers). This file exists as the layer tree stucture does not have to match the structure of the data itself, groupings can be added to make the structure clearer to the user. Note that this file defines a user facing layer name (i.e. the one in the tree) and links it to one (or more) MapBox layers. The names of the MapBox layer that each tree entry will show/hide must match the names of the data sets you specify in your `meta.json` files.
+
+It's also worth noting that when the layer tree is built, any entry that does not have any MapBox layers that are actually present on the map (even if hidden), will be skipped. This means that you can add entries for every single Additional Data group, but the tree will only show the ones that have been added to the map.
+
+Developers can also specify if multiple layers within a group can be shown at the same time; changing the `controlType` field (which is `checkbox` if not present) to `radio` will use radiobutton controls so that only a single layer within that group can be active at once.
+
+```json
+[
+    {
+        "groupName": "All Assets",
+        "layers": [               
+            {
+                "layerName": "Assets #1",
+                "defaultState": "visible",
+                "layerIDs": ["assets-1"]
+            },
+            {
+                "layerName": "Assets #2",
+                "defaultState": "visible",
+                "layerIDs": ["assets-2"]
+            }
+        ]
+    },
+    {
+        "groupName": "Sampling Areas",
+        "controlType": "checkbox",
+        "layers": [
+            {
+                "layerName": "Sampling Area 1",
+                "defaultState": "visible",
+                "layerIDs":  ["sampling-area-1"]
+            },
+            {
+                "layerName": "Sampling Area 2",
+                "defaultState": "visible",
+                "layerIDs":  ["sampling-area-2"]
+            }
+        ]
+    }
+]
+```
+
+The `meta.json` files within each directory simply describe the group's location/boundary (if present) and define the linkings between data set files. Note that the "name" field in this meta file is the name that is used for the MapBox source and layer when added to the map (this will matter when writing the `layer-tree.json` file).
 
 ```json
 {
@@ -86,6 +126,8 @@ The "meta.json" files within each directory simply describe the group's location
     ]
 }
 ```
+
+## A note on GeoJSON files.
 
 GeoJSON files are expected to follow the standard [GeoJSON format](https://geojson.org/) with a small addition; each feature (i.e. location) within a GeoJSON file should have a numerical "id" field that is unique across all features within that file. That "id" field should also be nested within the feature node, but not within the "properties" group (this format is required by some of our mapping library's additional features).
 
