@@ -40,7 +40,52 @@ layer-tree.json
     ...
 ```
 
-## A note on GeoJSON files
+The "overall-meta.json" file lists details that affect the entirety of the visualisation, include the API key for the MapBox mapping library, and the default position/zoom of the map. Note that as Javascript cannot easily scan a directory structure, the location of each fixed and additional directories must also be listed within this file.
+
+```
+{
+    "name": "Example Visualisation",
+    "description": "This is an example visualisation to detail the expected data structure for all visualisations using the central framework.",
+    "apiKey": "MAPBOX-API-KEY",
+    "defaultCenter": [0.3976, 52.7543],
+    "defaultZoom": 8,
+    "fixedDirectory": "fixed",
+    "additionalDirectory": "additional",
+    "additionalSubdirectories": [
+        "group-1/sub-group-1",
+        "group-1/sub-group-2",
+        "group-2/sub-group-1",
+        ...
+    ]
+}
+
+```
+
+The "meta.json" files within each directory simply describe the group's location/boundary (if present) and define the linkings between data set files
+## A note on GeoJSON files. Note that the "name" field in this meta file is the name that is used for the MapBox source and layer when added to the map (this will matter when writing the "layer-tree.json" file later).
+
+```json
+{
+    "group": {
+        "name": "sampling-area-1",
+        "locationType": "polygon",
+        "locationFile": "boundary.geojson",
+        "metaFiles": ["boundary-meta.json"]
+    },
+    "dataSets": [
+        {
+            "name": "assets-1",
+            "metaFiles": ["assets-1-meta.json"],
+            "timeseriesFiles": ["assets-1-timeseries.json"]
+        },
+        {
+            "name": "assets-2",
+            "metaFiles": ["assets-2-meta.json"],
+            "timeseriesFiles": ["assets-2-timeseries.json"]
+        }
+    ]
+}
+```
 
 GeoJSON files are expected to follow the standard [GeoJSON format](https://geojson.org/) with a small addition; each feature (i.e. location) within a GeoJSON file should have a numerical "id" field that is unique across all features within that file. That "id" field should also be nested within the feature node, but not within the "properties" group (this format is required by some of our mapping library's additional features).
 
@@ -53,3 +98,9 @@ These metadata files should also be split in a similar format to the fixed GeoJS
 ## A note on Timeseries files
 
 Timeseries files provide data for a particular asset/location/feature that has been measured against Time. These files need to be in a specific format (again utilising the "id" field to link to the feature); to that end, the TimeSeriesClient class within the JPS Base Library should be used to output these files.
+
+# Creating a new visualisation
+
+To create a new visualisation using the DTVF, developers first need to ensure that the data they intend to visualisation meets the above format. If it does not, then the developer will not be able to use the framework.
+
+Once the data is in the correct format, a visualisation can be created by writing a simple "index.html" or "index.php" file that includes then starts the DTVF. An example of this is provided in the [example-dt-vis](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-combined-vis/web/UKDigitalTwin/example-dt-vis) directory; it's recommended that developers use this example to understand the DVTF, then copy and edit it to start their own visualisation.
