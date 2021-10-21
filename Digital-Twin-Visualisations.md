@@ -1,6 +1,6 @@
 A central framework for Digital Twin Visualisations (the Digital Twin Visualisation Framework, or DTVF) has been created so that in most cases, the process of creating a new visualisation to display pre-generated data is as simple as possible. The goal is that a developer that is inexperienced with Javascript (or the Javascript libraries we're using) can get a reasonable visualisation of the data by simply ensuring the data meets a set format and providing some basic metadata files.
 
-Please note that the DTVF will only automatically detect and plot data that is provided in the accepted format (more on this below), and only produces a basic visualisation. Developers that want to display non-standard data, or create more complex map interactions are free to use the DVTF as a base, but will likely need to handle these additions themselves.
+Please note that the DTVF will only automatically detect and plot data that is provided in the accepted format (more on this below), and only produces a basic visualisation. Developers that want to display non-standard data, or create more complex map interactions are free to use the DTVF as a base, but will likely need to handle these additions themselves.
 
 # Expected Data Format
 
@@ -143,8 +143,8 @@ Timeseries files provide data for a particular asset/location/feature that has b
 
 # Creating a new visualisation
 
-To create a new visualisation using the DTVF, developers first need to ensure that the data they intend to visualisation meets the above format. If it does not, then the developer will not be able to use the framework.
+To create a new visualisation using the DTVF, developers first need to ensure that the data they intend to visualise meets the above format. If it does not, then the developer will not be able to use the framework.
 
-Once the data is in the correct format, a visualisation can be created by writing a simple "index.html" or "index.php" file that includes then starts the DTVF. An example of this is provided in the [example-dt-vis](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-combined-vis/web/UKDigitalTwin/example-dt-vis) directory; it's recommended that developers use this example to understand the DVTF, then copy and edit it to start their own visualisation.
+Once the data is in the correct format, a visualisation can be created by writing a simple "index.html" or "index.php" file that includes then starts the DTVF. An example of this is provided in the [example-dt-vis](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-combined-vis/web/UKDigitalTwin/example-dt-vis) directory; it's recommended that developers use this example to understand the DTVF, then copy and edit it to start their own visualisation.
 
 **This page is under development, more details will be added soon.**
