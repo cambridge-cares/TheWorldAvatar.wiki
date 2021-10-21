@@ -12,7 +12,7 @@ The DTVF data structure is split into two types of data, Fixed and Additional.
 
 * **Additional Data:** This is data that, whilst still static, is grouped and changes values across said groups. These groupings can be hierarchal and are fully customisable by the visualisation developer. Each of these groups may also have their own GeoJSON file if the group defines a particular sampling/target area or scenario. Using the example above, these groups could represent data from different years, in which the "Number of visitors" or "Rainfall [mm]" values would change depending on which group was selected.
 
-Currently, the DTVF expected a single Fixed Data directory, and zero (or more) Additional Data directories (which can be nested as required). Within each of these directories, sets of data are specified that define locations along with their (optional) metadata and timeseries data. The definition of which files make up each set within a directory, and the name of that set, is specified within the directory's `meta.json` file (more on this later).
+Currently, the DTVF expects a single Fixed Data directory, and zero (or more) Additional Data directories (which can be nested as required). Within each of these directories, sets of data are specified that define locations along with their (optional) metadata and timeseries data. The definition of which files make up each set within a directory, and the name of that set, is specified within the directory's `meta.json` file (more on this later).
 
 An example of the expected data structure is shown below:
 ```
