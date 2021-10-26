@@ -127,11 +127,7 @@ The `meta.json` files within each directory simply describe the locations of sub
 
 ## A note on GeoJSON files.
 
-GeoJSON files are expected to follow the standard [GeoJSON format](https://geojson.org/) with a few small additions. Each feature (i.e. location) within a GeoJSON file should have:
-
-* A numerical `id` field that is unique across all features within that file. That `id` field should also be nested within the feature node, but not within the `properties` group (this format is required by some of our mapping library's additional features).
-* A `displayName` property. This is the field that the visualisation will use for the user facing name of the location.
-* An optional `description` property can also be provided; by default, the `displayName` and `description` field (if present) will be displayed when the user hovers their mouse over a point location.
+GeoJSON files are used to provide the framework with the locations of the feature you wish to plot. For full compatability with the framework, a number of factors should be considered when producing GeoJSON files. For more information, read the [GeoJSON](https://github.com/cambridge-cares/TheWorldAvatar/wiki/GeoJSON) page.
 
 ## A note on Metadata files
 
