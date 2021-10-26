@@ -6,7 +6,7 @@ GeoJSON files for use with the  are expected to follow the standard [GeoJSON for
 * A `displayName` property. This is the field that the visualisation will use for the user facing name of the location.
 * An optional `description` property can also be provided; by default, the `displayName` and `description` field (if present) will be displayed when the user hovers their mouse over a point location.
 
-A number of visualisation properties are also required to style the data. Note that it is currently the responsibility of the GeoJSON producer to add visualisation properties to their data, the DTVF will not attempt to automatically style the data set if the properties are missing. If these properties cannot be added to the GeoJSON, or more complicated logic is required (e.g. coloring based on some other property), then the visualisation developer will need to handle this outside of the central framework.
+A number of visualisation properties are also required to style the data. If these properties require more complicated logic is required (e.g. coloring based on some other property), then the visualisation developer will need to handle this outside of the central framework.
 
 MapBox provides a large number of [visualisation properties](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/), but these cannot be pulled dynamically from the GeoJSON file. A key must be agreed upon and used in the GeoJSON's properties, then piped through to the MapBox API upon layer creation.
 
@@ -19,11 +19,11 @@ At the time of writing, supported visualisation properties only apply to Point a
   "properties": {
     "displayName": "Asset 1",
     "description": "This is a sample description field for Asset 1",
-    "circle-radius": "5",
+    "circle-radius": 5,
     "circle-color": "#FF0000",
-    "circle-stroke-width": "1",
+    "circle-stroke-width": 1,
     "circle-stroke-color": "#00FF00",
-    "circle-opacity": "0.5"
+    "circle-opacity": 0.5
   },
   "geometry": {
     "type": "Point",
@@ -38,7 +38,7 @@ At the time of writing, supported visualisation properties only apply to Point a
     "description": "This is a sample description field for Region 1",	
     "fill-color": "#FF0000",
     "fill-outline-color": "#00FF00",
-    "fill-opacity": "0.5",
+    "fill-opacity": 0.33,
   },
   "geometry": {
     "type": "Polygon",
