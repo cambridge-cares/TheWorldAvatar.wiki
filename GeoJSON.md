@@ -14,41 +14,39 @@ At the time of writing, supported visualisation properties only apply to Point a
 
 ```json
 {
-    "type": "Feature",
-	"id": 1,
-	"properties": {
-		"displayName": "Asset 1",
-		"description": "This is a sample description field for Asset 1",
-		
-		"circle-radius": "5",
-		"circle-color": "#FF0000",
-		"circle-stroke-width": "1",
-		"circle-stroke-color": "#00FF00",
-		"circle-opacity": "0.5"
-	},
-	"geometry": {
-	  "type": "Point",
-	  "coordinates": [0.39516448974609375, 52.76995465467092]
-	}
+  "type": "Feature",
+  "id": 1,
+  "properties": {
+    "displayName": "Asset 1",
+    "description": "This is a sample description field for Asset 1",
+    "circle-radius": "5",
+    "circle-color": "#FF0000",
+    "circle-stroke-width": "1",
+    "circle-stroke-color": "#00FF00",
+    "circle-opacity": "0.5"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [0.39516448974609375, 52.76995465467092]
+  }
 },
 {
-    "type": "Feature",
-	"id": 2,
-	"properties": {
-		"displayName": "Region 1",
-		"description": "This is a sample description field for Region 1",
-		
-		"fill-color": "#FF0000",
-		"fill-outline-color": "#00FF00",
-		"fill-opacity": "0.5",
-	},
-	"geometry": {
-	  "type": "Polygon",
-	  "coordinates": [
-			[0.19516448974609375, 51.76995465467092],
-			[0.29516448974609375, 52.76995465467092],
-			[0.39516448974609375, 53.76995465467092]
-		]
-	}
+  "type": "Feature",
+  "id": 2,
+  "properties": {
+    "displayName": "Region 1",
+    "description": "This is a sample description field for Region 1",	
+    "fill-color": "#FF0000",
+    "fill-outline-color": "#00FF00",
+    "fill-opacity": "0.5",
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [0.19516448974609375, 51.76995465467092],
+      [0.29516448974609375, 52.76995465467092],
+      [0.39516448974609375, 53.76995465467092]
+    ]
+  }
 },
 ```
