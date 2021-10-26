@@ -7,6 +7,7 @@
     * [Logging](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Logging)
     * [Automated Testing](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Automated-Testing)
     * [Digital Twin Visualisations](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Digital-Twin-Visualisations)
+        * [GeoJSON](https://github.com/cambridge-cares/TheWorldAvatar/wiki/GeoJSON)
     * Deployment with Docker
         * [Setting up an Environment](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Environment)
         * [Access to the Docker Image Registry](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Image-registry)
