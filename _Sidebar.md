@@ -1,6 +1,8 @@
 ### Contents
 
 * [Home](https://github.com/cambridge-cares/TheWorldAvatar/wiki)
+* Background
+    * [SPARQL tips](https://github.com/cambridge-cares/TheWorldAvatar/wiki/SPARQL-tips-and-tricks)
 * Developer Guidelines
     * [Packages](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Packages)
     * [Versioning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Versioning)
