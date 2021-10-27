@@ -21,5 +21,6 @@
             * [Python Agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/python_agent/README.md)
 * Data guides
     * [Elevation data](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Elevation%20data)
+    * [Reasoning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Reasoning)
 * [FAQ](https://github.com/cambridge-cares/TheWorldAvatar/wiki/FAQ)
 
