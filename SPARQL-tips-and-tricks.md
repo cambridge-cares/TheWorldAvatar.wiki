@@ -52,7 +52,7 @@ WHERE {
 which will return results as:
   | res_time | unit |
   | ----- | ------ |
-  | 8.1 | <http://www.ontology-of-units-of-measure.org/resource/om-2/minute-Time> |
+  | 8.1 | `<http://www.ontology-of-units-of-measure.org/resource/om-2/minute-Time>` |
 
 The same results can be retrieved by writing compact queries using `/`, i.e.
 ```
@@ -127,17 +127,17 @@ WHERE {
 giving results:
   | asset |
   | ----- |
-  | <http://www.example.com/abox/Bus_101> |
-  | <http://www.example.com/abox/ChemicalPlant_101> |
-  | <http://www.example.com/abox/JurongIslandPark> |
-  | <http://www.example.com/abox/Flight_101> |
-  | <http://www.example.com/abox/IntangibleAsset_101> |
-  | <http://www.example.com/abox/FilledPatent_101> |
-  | <http://www.example.com/abox/Patent_1> |
-  | <http://www.example.com/abox/Patent_2> |
-  | <http://www.example.com/abox/Properties_101> |
-  | <http://www.example.com/abox/TangibleAsset_101> |
-  | <http://www.example.com/abox/TransportVehicle_101> |
+  | `<http://www.example.com/abox/Bus_101>` |
+  | `<http://www.example.com/abox/ChemicalPlant_101>` |
+  | `<http://www.example.com/abox/JurongIslandPark>` |
+  | `<http://www.example.com/abox/Flight_101>` |
+  | `<http://www.example.com/abox/IntangibleAsset_101>` |
+  | `<http://www.example.com/abox/FilledPatent_101>` |
+  | `<http://www.example.com/abox/Patent_1>` |
+  | `<http://www.example.com/abox/Patent_2>` |
+  | `<http://www.example.com/abox/Properties_101>` |
+  | `<http://www.example.com/abox/TangibleAsset_101>` |
+  | `<http://www.example.com/abox/TransportVehicle_101>` |
 
 ### Object property and subproperty
 A similar query can be done to query the hierarchy of object properties, for example, if we have a set of object properties declared as:
@@ -180,12 +180,12 @@ WHERE {
 giving results:
   | properties |
   | ----- |
-  | <http://www.example.com/tbox#hasBrand> |
-  | <http://www.example.com/tbox#hasDimension> |
-  | <http://www.example.com/tbox#hasName> |
-  | <http://www.example.com/tbox#hasLength> |
-  | <http://www.example.com/tbox#hasFullName> |
-  | <http://www.example.com/tbox#hasFirstName> |
-  | <http://www.example.com/tbox#hasLastName> |
-  | <http://www.example.com/tbox#hasLengthInInches> |
-  | <http://www.example.com/tbox#hasLengthInMeters> |
+  | `<http://www.example.com/tbox#hasBrand>` |
+  | `<http://www.example.com/tbox#hasDimension>` |
+  | `<http://www.example.com/tbox#hasName>` |
+  | `<http://www.example.com/tbox#hasLength>` |
+  | `<http://www.example.com/tbox#hasFullName>` |
+  | `<http://www.example.com/tbox#hasFirstName>` |
+  | `<http://www.example.com/tbox#hasLastName>` |
+  | `<http://www.example.com/tbox#hasLengthInInches>` |
+  | `<http://www.example.com/tbox#hasLengthInMeters>` |
