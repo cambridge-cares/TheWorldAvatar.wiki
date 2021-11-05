@@ -6,12 +6,13 @@ GeoJSON files for use with the  are expected to follow the standard [GeoJSON for
 * A `displayName` property. This is the field that the visualisation will use for the user facing name of the location.
 * An optional `description` property can also be provided; by default, the `displayName` and `description` field (if present) will be displayed when the user hovers their mouse over a point location.
 
-A number of visualisation properties are also required to style the data. If these properties require more complicated logic is required (e.g. coloring based on some other property), then the visualisation developer will need to handle this outside of the central framework.
+A number of visualisation properties can also be set to style the data. If these properties require more complicated logic is required (e.g. coloring based on some other property), then the visualisation developer will need to handle this outside of the central framework. If these properties are omitted, the framework will assign default ones.
 
-MapBox provides a large number of [visualisation properties](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/), but these cannot be pulled dynamically from the GeoJSON file. A key must be agreed upon and used in the GeoJSON's properties, then piped through to the MapBox API upon layer creation.
+For the framework to detect the type of data for visualisation and select the correct default style options, your `meta.json` files should also use the `locationType` option to set one of the currently supported types: `point|line|fill|fill-extrusion`.
 
-At the time of writing, supported visualisation properties only apply to Point and Polygon features and are used to create Circles and Fills respectively. An example of the supported properties is shown below.
+MapBox provides a large number of [visualisation properties](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/), but these cannot be pulled automatically from the GeoJSON file. A key must be agreed upon and used in the GeoJSON's properties, then piped through to the MapBox API upon layer creation. An example of the supported properties is shown below.
 
+**Point properties:**
 ```json
 {
   "type": "Feature",
@@ -21,23 +22,50 @@ At the time of writing, supported visualisation properties only apply to Point a
     "description": "This is a sample description field for Asset 1",
     "circle-radius": 5,
     "circle-color": "#FF0000",
+    "circle-opacity": 0.5,
     "circle-stroke-width": 1,
     "circle-stroke-color": "#00FF00",
-    "circle-opacity": 0.5
+    "circle-stroke-opacity": 0.5
   },
   "geometry": {
     "type": "Point",
     "coordinates": [0.39516448974609375, 52.76995465467092]
   }
-},
+}
+```
+
+**Line properties:**
+```json
 {
   "type": "Feature",
-  "id": 2,
+  "id": 1,
+  "properties": {
+    "displayName": "Connection 1",
+    "description": "This is a sample description field for Connection  1",	
+    "line-color": "#FF0000",
+    "line-width": 5,
+    "line-opacity": 0.33,
+  },
+  "geometry": {
+    "type": "LineString",
+    "coordinates": [
+      [0.19516448974609375, 51.76995465467092],
+      [0.29516448974609375, 52.76995465467092],
+      [0.39516448974609375, 53.76995465467092]
+    ]
+  }
+}
+```
+
+**Fill properties:**
+```json
+{
+  "type": "Feature",
+  "id": 1,
   "properties": {
     "displayName": "Region 1",
     "description": "This is a sample description field for Region 1",	
     "fill-color": "#FF0000",
-    "fill-outline-color": "#00FF00",
     "fill-opacity": 0.33,
   },
   "geometry": {
@@ -48,5 +76,30 @@ At the time of writing, supported visualisation properties only apply to Point a
       [0.39516448974609375, 53.76995465467092]
     ]
   }
-},
+}
+```
+
+
+**Fill extrusion properties:**
+```json
+{
+  "type": "Feature",
+  "id": 1,
+  "properties": {
+    "displayName": "Building 1",
+    "description": "This is a sample description field for Building 1",	
+    "fill-extrusion-color": "#FF0000",
+    "fill-extrusion-opacity": 0.33,
+    "fill-extrusion-base": 0,
+    "fill-extrusion-height": 25 
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [0.19516448974609375, 51.76995465467092],
+      [0.29516448974609375, 52.76995465467092],
+      [0.39516448974609375, 53.76995465467092]
+    ]
+  }
+}
 ```
