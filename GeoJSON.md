@@ -8,7 +8,7 @@ GeoJSON files for use with the  are expected to follow the standard [GeoJSON for
 
 A number of visualisation properties can also be set to style the data. If these properties require more complicated logic is required (e.g. coloring based on some other property), then the visualisation developer will need to handle this outside of the central framework. If these properties are omitted, the framework will assign default ones.
 
-For the framework to detect the type of data for visualisation and select the correct default style options, your `meta.json` files should also use the `locationType` option to set one of the currently supported types: `point|line|fill|fill-extrusion`.
+For the framework to detect the type of data for visualisation and select the correct default style options, your `meta.json` files should also use the `locationType` option to set one of the currently supported types: `point|line|fill|fill-extrusion|symbol`.
 
 MapBox provides a large number of [visualisation properties](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/), but these cannot be pulled automatically from the GeoJSON file. A key must be agreed upon and used in the GeoJSON's properties, then piped through to the MapBox API upon layer creation. An example of the supported properties is shown below.
 
