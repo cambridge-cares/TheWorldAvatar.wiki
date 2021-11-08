@@ -103,3 +103,24 @@ MapBox provides a large number of [visualisation properties](https://docs.mapbox
   }
 }
 ```
+
+
+**Symbol properties:**
+```json
+{
+  "type": "Feature",
+  "id": 1,
+  "properties": {
+    "displayName": "Symbol 1",
+    "description": "This is a sample description field for Symbol 1",	
+    "icon-image": "warning",
+    "icon-size": 0.75
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      [0.19516448974609375, 51.76995465467092]
+    ]
+  }
+}
+```
