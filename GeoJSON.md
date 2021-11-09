@@ -66,14 +66,17 @@ MapBox provides a large number of [visualisation properties](https://docs.mapbox
     "displayName": "Region 1",
     "description": "This is a sample description field for Region 1",	
     "fill-color": "#FF0000",
-    "fill-opacity": 0.33,
+    "fill-opacity": 0.33
   },
   "geometry": {
     "type": "Polygon",
     "coordinates": [
+      [
       [0.19516448974609375, 51.76995465467092],
-      [0.29516448974609375, 52.76995465467092],
-      [0.39516448974609375, 53.76995465467092]
+      [0.35516448974609375, 51.96995465467092],
+      [0.29516448974609375, 52.16995465467092],
+      [0.19516448974609375, 51.76995465467092]
+      ]
     ]
   }
 }
@@ -96,9 +99,12 @@ MapBox provides a large number of [visualisation properties](https://docs.mapbox
   "geometry": {
     "type": "Polygon",
     "coordinates": [
+      [
       [0.19516448974609375, 51.76995465467092],
-      [0.29516448974609375, 52.76995465467092],
-      [0.39516448974609375, 53.76995465467092]
+      [0.35516448974609375, 51.96995465467092],
+      [0.29516448974609375, 52.16995465467092],
+      [0.19516448974609375, 51.76995465467092]
+      ]
     ]
   }
 }
