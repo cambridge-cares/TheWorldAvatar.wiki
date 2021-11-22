@@ -9,8 +9,10 @@
     * [Logging](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Logging)
     * [Automated Testing](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Automated-Testing)
     * [Digital Twin Visualisations](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Digital-Twin-Visualisations)
-        * [GeoJSON](https://github.com/cambridge-cares/TheWorldAvatar/wiki/GeoJSON)
-        * [Symbol Layers](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Symbol-Layers)
+        * [Expected Data Structure](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Data-Structure)
+        * [Layer Tree](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Layer-Tree)
+        * [GeoJSON Files](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-GeoJSON)
+        * [Using Symbols](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Symbols)
     * Deployment with Docker
         * [Setting up an Environment](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Environment)
         * [Access to the Docker Image Registry](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Image-registry)
