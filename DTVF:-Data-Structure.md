@@ -107,6 +107,16 @@ The following options are available for the `locationType` property:
 * `fill` or `polygon`: Only available for fata sources that define polygons/regions. This option will render a colored, polygonal shape in each vertex 
 corresponds to a coordinate listed in the data source.
 
-* `extrusion` of `building`: Only available for fata sources that define polygons/regions. This option will use the additional `fill-extrusion-base` and `fill-extrusion-height` properties of each location to render a 3d extruded polygon for each location.
+* `extrusion` of `building`: Only available for data sources that define polygons/regions. This option will use the additional `fill-extrusion-base` and `fill-extrusion-height` properties of each location to render a 3d extruded polygon for each location.
 
 * `line`: Will generate colored lines following the set of coordinates listed for each location.
+
+Note that a single data set uses a single `locationType`, this means that all locations with the set will be treated the same. If the developer has a single data source in which they want some locations to be circles, and some to be symbols, they will need to split this source into multiple data sets.
+
+## Clustering
+
+The MapBox library also supports location clustering, improving the visibility of data at high zoom levels. This options can be enabled and configured for each data set individually.
+
+To enable and configure clustering for a data set, a few additional properties must be set for that set in the `meta.json` file. These are listed below:
+
+* [`cluster`](google.com): this boolean property enables/disables the clustering feature for that data source.
