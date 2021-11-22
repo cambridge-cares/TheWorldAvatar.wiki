@@ -6,7 +6,9 @@ Please note that the DTVF will only automatically detect and plot data that is p
 
 # Expected Data Format
 
-The DTVF can detect and plot data automatically provided that the data meets a set format. This format is detailed below; please note however that, for brevity's sake, the examples provided here are shortened; an example visualisation that uses the DTVF has been created along with mock data and can be seen in the [example-dt-vis](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-combined-vis/web/UKDigitalTwin/example-dt-vis) directory.
+The DTVF can detect and plot data automatically provided that the data meets a set structure. Read the [Data Structure](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Data-Structure) page for a breakdown of the supported data structure.
+
+Note that the examples provided in the above page are shortened; an example visualisation that uses the DTVF has been created along with mock data and can be seen in the [example-dt-vis](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-combined-vis/web/UKDigitalTwin/example-dt-vis) directory.
 
 
 ```
