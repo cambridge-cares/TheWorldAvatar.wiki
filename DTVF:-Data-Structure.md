@@ -19,11 +19,11 @@ Without this file, or the proper contents within it, the framework will not be a
             "name": "My Subgroup #1",
             "directory": "sub-group-1"
         },
-  {
+        {
             "name": "My Subgroup #2",
             "directory": "sub-group-2"
         },
-  {
+        {
             "name": "My Subgroup #3",
             "directory": "sub-group-3"
         }
@@ -33,8 +33,27 @@ Without this file, or the proper contents within it, the framework will not be a
 
 # Root Directory
 
-The root directory for your data structure will require some additional metadata in the form of a `tree.json` file and an additional `global` node within its `meta.json` file.
+The root directory for your data structure is essentially a branch directory, but will require some additional metadata in the form of a `tree.json` file and an additional `global` node within its `meta.json` file. Note that if you're plotting data with no grouping (i.e. the data files are just within the root directory), the above conditions are still applicable.
 
-Note that if you're plotting data with no grouping (i.e. the data files are just within the root directory), the above conditions are still applicable.
+The `meta.json` file of the root directory will be the same as those seen in the branching directory, however that content will be nested within a `local` JSON node, and an additional `global` node is added to specify global visualisation options.
 
+```json
+{
+    "global": {
+        "defaultCenter": [0.39713859558105463, 52.75354199742786],
+        "defaultZoom": 15,
+        "defaultBearing": -30,
+        "defaultPitch": 65
+    },
+    "local": {
+        "label": "My Group #1",
+        "groups": [
+            {
+                "name": "My Subgroup #1",
+                "directory": "sub-group-1"
+            }
+        ]
+    }
+}
+```
 # Leaf Directory
