@@ -35,6 +35,7 @@ Without this file, or the proper contents within it, the framework will not be a
 
 The root directory for your data structure is essentially a branch directory, but will require some additional metadata in the form of a `tree.json` file and an additional `global` node within its `meta.json` file. Note that if you're plotting data with no grouping (i.e. the data files are just within the root directory), the above conditions are still applicable.
 
+The `tree.json` file defines the structure of the Layer Tree that is shown to the user; this control allows them to hide/show different layers of data on the visualisation. Details about this file and its use can be see on the [Layer Tree](google.com) page.
 The `meta.json` file of the root directory will be the same as those seen in the branching directory, however that content will be nested within a `local` JSON node, and an additional `global` node is added to specify global visualisation options.
 
 ```json
