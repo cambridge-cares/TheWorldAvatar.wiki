@@ -101,7 +101,12 @@ Each data set specifies a `locationType` property; this property defines the typ
 The following options are available for the `locationType` property:
 
 * `circle` or `point`: Only available for data sources that define point locations. This option will render colored circles around each location. If the `locationType` field is missing, this option will be assumed.
+
 * `symbol`: Only available for data sources that define point locations. This option will render pre-defined icons at each location.
-* `fill` or `polygon`: Only available for fata sources that define polygons/regions. This option will render a colored, polygonal shape in each vertex corresponds to a coordinate listed in the data source.
+
+* `fill` or `polygon`: Only available for fata sources that define polygons/regions. This option will render a colored, polygonal shape in each vertex 
+corresponds to a coordinate listed in the data source.
+
 * `extrusion` of `building`: Only available for fata sources that define polygons/regions. This option will use the additional `fill-extrusion-base` and `fill-extrusion-height` properties of each location to render a 3d extruded polygon for each location.
+
 * `line`: Will generate colored lines following the set of coordinates listed for each location.
