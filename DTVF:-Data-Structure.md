@@ -100,18 +100,20 @@ Each data set specifies a `locationType` property; this property defines the typ
 
 The following options are available for the `locationType` property:
 
-* `circle` or `point`: Only available for data sources that define point locations. This option will render colored circles around each location. If the `locationType` field is missing, this option will be assumed.
+* [`circle`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#circle) or `point`: Only available for data sources that define point locations. This option will render colored circles around each location. If the `locationType` field is missing, this option will be assumed.
 
-* `symbol`: Only available for data sources that define point locations. This option will render pre-defined icons at each location.
+* [`symbol`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#symbol): Only available for data sources that define point locations. This option will render pre-defined icons at each location.
 
-* `fill` or `polygon`: Only available for fata sources that define polygons/regions. This option will render a colored, polygonal shape in each vertex 
+* [`fill`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#fill) or `polygon`: Only available for fata sources that define polygons/regions. This option will render a colored, polygonal shape in each vertex 
 corresponds to a coordinate listed in the data source.
 
-* `extrusion` of `building`: Only available for data sources that define polygons/regions. This option will use the additional `fill-extrusion-base` and `fill-extrusion-height` properties of each location to render a 3d extruded polygon for each location.
+* [`extrusion`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#fill-extrusion) of `building`: Only available for data sources that define polygons/regions. This option will use the additional `fill-extrusion-base` and `fill-extrusion-height` properties of each location to render a 3d extruded polygon for each location.
 
-* `line`: Will generate colored lines following the set of coordinates listed for each location.
+* [`line`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#line): Will generate colored lines following the set of coordinates listed for each location.
 
 Note that a single data set uses a single `locationType`, this means that all locations with the set will be treated the same. If the developer has a single data source in which they want some locations to be circles, and some to be symbols, they will need to split this source into multiple data sets.
+
+Each of these location types comes with its own set of visual properties for each location that are set in the GeoJSON file. A list of the supported properties (as not all properties MapBox offers are supported by the framework) are listed on the [GeoJSON](https://github.com/cambridge-cares/TheWorldAvatar/wiki/GeoJSON) page.
 
 ## Clustering
 
