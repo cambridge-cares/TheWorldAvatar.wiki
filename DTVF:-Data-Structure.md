@@ -119,4 +119,8 @@ The MapBox library also supports location clustering, improving the visibility o
 
 To enable and configure clustering for a data set, a few additional properties must be set for that set in the `meta.json` file. These are listed below:
 
-* [`cluster`](google.com): this boolean property enables/disables the clustering feature for that data source.
+* [`cluster`](https://docs.mapbox.com/mapbox-gl-js/style-spec/sources/#geojson-cluster): this boolean property enables/disables the clustering feature for that data source.
+
+* [`clusterRadius`](https://docs.mapbox.com/mapbox-gl-js/style-spec/sources/#geojson-clusterRadius): defines the distance between locations when clustering will occur. A value of 512 represents an entire map tile, defaults to 50.
+
+* [`clusterProperties`](https://docs.mapbox.com/mapbox-gl-js/style-spec/sources/#geojson-clusterProperties): When locations are clustered, a new location on the map is added. By default this new location does not contain any of the metadata from its consistuent locations. When can however define expressions within this properties node to aggregate/sum/etc the properties from each location and set them as properties for the clustered location.
