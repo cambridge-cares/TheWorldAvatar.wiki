@@ -126,3 +126,15 @@ To enable and configure clustering for a data set, a few additional properties m
 * [`clusterRadius`](https://docs.mapbox.com/mapbox-gl-js/style-spec/sources/#geojson-clusterRadius): defines the distance between locations when clustering will occur. A value of 512 represents an entire map tile, defaults to 50.
 
 * [`clusterProperties`](https://docs.mapbox.com/mapbox-gl-js/style-spec/sources/#geojson-clusterProperties): When locations are clustered, a new location on the map is added. By default this new location does not contain any of the metadata from its consistuent locations. When can however define expressions within this properties node to aggregate/sum/etc the properties from each location and set them as properties for the clustered location.
+
+## Metadata and Timeseries
+
+Each data set can be linked to one or more metadata and timeseries JSON files. 
+
+### Metadata
+
+Each metadata file should define non-visualisation properties for each location specified within that data set's GeoJSON file. The `id` field used to indentify each location in the GeoJSON (see the [GeoJSON](https://github.com/cambridge-cares/TheWorldAvatar/wiki/GeoJSON) page for more on this), should be used within the metadata file to specify which location each node belongs to. When a location is selected, the corresponding node from each linked metadata file will be found and added to a single in-memory JSON structure for display in the visualisation's side panel.
+
+### Timeseries
+
+Timeseries files provide data for a particular location that has been measured against Time. These files need to be in a specific format (again utilising the `id` field to link to the location); to that end, the TimeSeriesClient class within the JPS Base Library should be used to output these files; this is the format of JSON file the framework expects.
