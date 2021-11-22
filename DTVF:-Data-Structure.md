@@ -66,3 +66,30 @@ A leaf directory is the lowest level within a group and contains the actual data
 The `meta.json` file here will contain a `dataSets` JSON array, within which each object defines a single data set to be plotted. Each data set will be added to the visualisation as a single source, and will be displayed via a single layer (caveat: additional layers may actually be added to define interaction areas, clustering, labels etc).
 
 Each of these datasets will comprise of a single GeoJSON file (read more about their expected contents on the [GeoJSON](https://github.com/cambridge-cares/TheWorldAvatar/wiki/GeoJSON) page), one or more metadata files (in which each location's non-geographic data is added), and one or more timeseries files (in which temporal data series are defined).
+
+An example leaf directory's `meta.json` file is shown below:
+
+```json
+{
+    "dataSets": [
+        {
+            "name": "assets-1",
+            "dataLocation": "assets-1.geojson",
+            "locationType": "point",
+            "metaFiles": ["assets-1-meta.json"],
+            "timeseriesFiles": ["assets-1-timeseries.json"]
+        },
+        {
+            "name": "assets-2",
+            "dataLocation": "assets-2.geojson",
+            "locationType": "point",
+            "metaFiles": ["assets-2-meta.json"]
+        },
+        {
+            "name": "assets-3",
+            "dataLocation": "assets-3.geojson",
+            "locationType": "point"
+        }
+    ]
+}
+```
