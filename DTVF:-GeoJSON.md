@@ -19,8 +19,8 @@ A breakdown of the visualisation properties that the DTVF supports, for each loc
 
 Supported visualisation properties for `point` or `circle` location types are:
 
-* `[circle-color](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-circle-circle-color)`: color hexstring, defaults to a random color.
-* `[circle-opacity](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-circle-circle-opacity)`: opacity value (0.0 to 1.0), defaults to 1.0.
-* `[circle-stroke-color](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-circle-circle-stroke-color)`: color hexstring, defaults to a random color.
-* `[circle-stroke-opacity](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-circle-circle-stroke-opacity)`: opacity value (0.0 to 1.0), defaults to 1.0.
-* `[circle-stroke-width](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-circle-circle-stroke-width)`: outline thickness, defaults to 1
+* [`circle-color`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-circle-circle-color): color hexstring, defaults to a random color.
+* [`circle-opacity`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-circle-circle-opacity): opacity value (0.0 to 1.0), defaults to 1.0.
+* [`circle-stroke-color`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-circle-circle-stroke-color): color hexstring, defaults to a random color.
+* [`circle-stroke-opacity`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-circle-circle-stroke-opacity): opacity value (0.0 to 1.0), defaults to 1.0.
+* [`circle-stroke-width`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-circle-circle-stroke-width): outline thickness, defaults to 1
