@@ -129,7 +129,7 @@ To enable and configure clustering for a data set, a few additional properties m
 
 ## Metadata and Timeseries
 
-Each data set can be linked to one or more metadata and timeseries JSON files. 
+Each data set can be linked to one or more metadata and timeseries JSON files. For examples of each, see the mock data supplied with the example implementation in the [example-dt-vis](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-combined-vis/web/UKDigitalTwin/example-dt-vis) directory.
 
 ### Metadata
 
