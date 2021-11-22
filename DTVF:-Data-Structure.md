@@ -1,5 +1,3 @@
-# Structure
-
 The DTVF data structure consists of an arbitrary hierarchy of directories, with each leaf (i.e. lowest level) directory containing a complete, self-contained, set of files for visualisation. This hierachy allows developers to effectively provide grouping to their data. Each level in the tree contains a `meta.json` file detailing the name of that group and the user-facing names/locations of its sub-groups. Each leaf directory, should contain a complete set of data for visualisation.
 
 Controls within the visualisation will be generated allowing the user to select an option for each group level, ultimately selecting a single leaf directory; the contents of this leaf directory will then be plotted. There is now no sytem to combine data from multiple direcotories; whilst this may promote data duplication, these visualisation data files are normally quite small, and the simplicity of the expected data format should help new users get up and running much quicker.
@@ -7,7 +5,7 @@ Controls within the visualisation will be generated allowing the user to select 
 **Update:** If wholly different data sets are needed (perhaps with different default map options), the DTVF now supports the ability to use multiple
 root directories, each containing a separate hierarchal structure (as outlined above).
 
-## Branch Directory
+# Branch Directory
 
 A branch directory is a directory in which no visualisation data exists; the directory only exists to act as a group for its sub-directories. Within such a directory, the `meta.json` files is used to provide a user-facing group name, and details for each of the sub-directories (that will become sub-groups within the framework).
 
@@ -33,10 +31,10 @@ Without this file, or the proper contents within it, the framework will not be a
 }
 ```
 
-## Root Directory
+# Root Directory
 
 The root directory for your data structure will require some additional metadata in the form of a `tree.json` file and an additional `global` node within its `meta.json` file.
 
 Note that if you're plotting data with no grouping (i.e. the data files are just within the root directory), the above conditions are still applicable.
 
-## Leaf Directory
+# Leaf Directory
