@@ -10,20 +10,6 @@ The DTVF can detect and plot data automatically provided that the data meets a s
 
 Note that the examples provided in the above page are shortened; an example visualisation that uses the DTVF has been created along with mock data and can be seen in the [example-dt-vis](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-combined-vis/web/UKDigitalTwin/example-dt-vis) directory.
 
-## A note on GeoJSON files.
-
-GeoJSON files are used to provide the framework with the locations of the feature you wish to plot. For full compatability with the framework, a number of factors should be considered when producing GeoJSON files. For more information, read the [GeoJSON](https://github.com/cambridge-cares/TheWorldAvatar/wiki/GeoJSON) page.
-
-## A note on Metadata files
-
-Each asset/location/feature may have metadata that is fixed (should be store in the Fixed Data group), or changes value depending on the currently selected group (should be stored in an Additional Data group). It is important to state that any properties listed in the metadata for Additional Data groups, should be new properties and not overwrite default values within the Fixed Data group.
-
-These metadata files should also be split in a similar format to the fixed GeoJSON files they correspond to (i.e. `assets-1.geojson` and `assets-2.geojson` would have separate metadata files). Additionally, for the DTVF to be able to link metadata to the specific asset/location/feature it corresponds to, the same `id` field as mentioned above should be listed in the metadata files.
-
-## A note on Timeseries files
-
-Timeseries files provide data for a particular asset/location/feature that has been measured against Time. These files need to be in a specific format (again utilising the `id` field to link to the feature); to that end, the TimeSeriesClient class within the JPS Base Library should be used to output these files.
-
 # Creating a new visualisation
 
 To create a new visualisation using the DTVF, developers first need to ensure that the data they intend to visualise meets the above format. If it does not, then the developer will not be able to use the framework.
