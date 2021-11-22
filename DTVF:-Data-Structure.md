@@ -1,6 +1,6 @@
 The DTVF data structure consists of an arbitrary hierarchy of directories, with each leaf (i.e. lowest level) directory containing a complete, self-contained, set of files for visualisation. This hierachy allows developers to effectively provide grouping to their data. Each level in the tree contains a `meta.json` file detailing the name of that group and the user-facing names/locations of its sub-groups. Each leaf directory, should contain a complete set of data for visualisation.
 
-Controls within the visualisation will be generated allowing the user to select an option for each group level, ultimately selecting a single leaf directory; the contents of this leaf directory will then be plotted. There is now no sytem to combine data from multiple direcotories; whilst this may promote data duplication, these visualisation data files are normally quite small, and the simplicity of the expected data format should help new users get up and running much quicker.
+Controls within the visualisation will be generated allowing the user to select an option for each group level, ultimately selecting a single leaf directory; the contents of this leaf directory will then be plotted. There is now no sytem to combine data from multiple directories; whilst this may promote data duplication, these visualisation data files are normally quite small, and the simplicity of the expected data format should help new users get up and running much quicker.
 
 **Update:** If wholly different data sets are needed (perhaps with different default map options), the DTVF now supports the ability to use multiple
 root directories, each containing a separate hierarchal structure (as outlined above).
@@ -35,7 +35,7 @@ Without this file, or the proper contents within it, the framework will not be a
 
 The root directory for your data structure is essentially a branch directory, but will require some additional metadata in the form of a `tree.json` file and an additional `global` node within its `meta.json` file. Note that if you're plotting data with no grouping (i.e. the data files are just within the root directory), the above conditions are still applicable.
 
-The `tree.json` file defines the structure of the Layer Tree that is shown to the user; this control allows them to hide/show different layers of data on the visualisation. Details about this file and its use can be see on the [Layer Tree](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Layer-Tree) page.
+The `tree.json` file defines the structure of the Layer Tree that is shown to the user; this control allows them to hide/show different layers of data on the visualisation. Details about this file and its use can be seen on the [Layer Tree](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Layer-Tree) page.
 
 The `meta.json` file of the root directory will be the same as those seen in the branching directory, however that content will be nested within a `local` JSON node, and an additional `global` node is added to specify global visualisation options.
 
@@ -104,8 +104,7 @@ The following options are available for the `locationType` property:
 
 * [`symbol`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#symbol): Only available for data sources that define point locations. This option will render pre-defined icons at each location.
 
-* [`fill`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#fill) or `polygon`: Only available for fata sources that define polygons/regions. This option will render a colored, polygonal shape in each vertex 
-corresponds to a coordinate listed in the data source.
+* [`fill`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#fill) or `polygon`: Only available for data sources that define polygons/regions. This option will render a colored, polygonal shape in which each vertex corresponds to a coordinate listed in the data source.
 
 * [`extrusion`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#fill-extrusion) of `building`: Only available for data sources that define polygons/regions. This option will use the additional `fill-extrusion-base` and `fill-extrusion-height` properties of each location to render a 3d extruded polygon for each location.
 
@@ -125,7 +124,7 @@ To enable and configure clustering for a data set, a few additional properties m
 
 * [`clusterRadius`](https://docs.mapbox.com/mapbox-gl-js/style-spec/sources/#geojson-clusterRadius): defines the distance between locations when clustering will occur. A value of 512 represents an entire map tile, defaults to 50.
 
-* [`clusterProperties`](https://docs.mapbox.com/mapbox-gl-js/style-spec/sources/#geojson-clusterProperties): When locations are clustered, a new location on the map is added. By default this new location does not contain any of the metadata from its consistuent locations. When can however define expressions within this properties node to aggregate/sum/etc the properties from each location and set them as properties for the clustered location.
+* [`clusterProperties`](https://docs.mapbox.com/mapbox-gl-js/style-spec/sources/#geojson-clusterProperties): When locations are clustered, a new location on the map is added. By default this new location does not contain any of the metadata from its constituent locations. One can however define expressions within this properties node to aggregate/sum/etc the properties from each location and set them as properties for the clustered location.
 
 ## Metadata and Timeseries
 
