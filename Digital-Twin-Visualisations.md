@@ -12,10 +12,10 @@ Note that the examples provided in the above page are shortened; an example visu
 
 # Creating a new visualisation
 
-To create a new visualisation using the DTVF, developers first need to ensure that the data they intend to visualise meets the above format. If it does not, then the developer will not be able to use the framework.
+To create a new visualisation using the DTVF, developers first need to ensure that the data they intend to visualise meets the correct format. If it does not, then the developer will not be able to use the framework.
 
-Once the data is in the correct format, a visualisation can be created by writing a simple `index.html` or `index.php` file that includes then starts the DTVF. An example of this is provided in the [example-dt-vis](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-combined-vis/web/UKDigitalTwin/example-dt-vis) directory; it's recommended that developers use this example to understand the DTVF, then copy and edit it to start their own visualisation.
+Once the data is in the correct structure, a visualisation can be created by writing a simple `index.html` or `index.php` file that includes then starts the DTVF. This `index` file will also need to include a [MapBox API token](https://docs.mapbox.com/help/getting-started/access-tokens/). This token will be visible by inspecting the source code for your visualisation, so we haven't gone to any lengths to protect it here. If you're a developer using a premium API token, you may want to restrict it's access to certain source domains via the options on the MapBox website.
+
+An example of an `index.html` file is provided in the [example-dt-vis](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-combined-vis/web/UKDigitalTwin/example-dt-vis) directory; it's recommended that developers use this example to understand the DTVF, then copy and edit it to start their own visualisation.
 
 **Note:** At the time of writing, the JS and CSS files comprising the framework are stored within the example visualisation (in the [example-dt-vis](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-combined-vis/web/UKDigitalTwin/example-dt-vis) directory). In the future, these files will be separated from the example, hosted remotely (perhaps on the kg.cmclinnovations.com site), then imported as remote resources in any visualisation. Until that happens, developers creating a new visualisation can take a copy of the entire `example-dt-vis` and use that as a base.
-
-**This page is under development, more details will be added soon.**
