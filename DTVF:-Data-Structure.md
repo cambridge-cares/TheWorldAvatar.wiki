@@ -65,7 +65,7 @@ A leaf directory is the lowest level within a group and contains the actual data
 
 The `meta.json` file here will contain a `dataSets` JSON array, within which each object defines a single data set to be plotted. Each data set will be added to the visualisation as a single source, and will be displayed via a single layer (caveat: additional layers may actually be added to define interaction areas, clustering, labels etc).
 
-Each of these datasets will comprise of a single GeoJSON file (read more about their expected contents on the [GeoJSON](https://github.com/cambridge-cares/TheWorldAvatar/wiki/GeoJSON) page), one or more metadata files (in which each location's non-geographic data is added), and one or more timeseries files (in which temporal data series are defined).
+Each of these datasets will comprise of a single GeoJSON file (read more about their expected contents on the [GeoJSON](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-GeoJSON) page), one or more metadata files (in which each location's non-geographic data is added), and one or more timeseries files (in which temporal data series are defined).
 
 An example leaf directory's `meta.json` file is shown below:
 
@@ -113,7 +113,7 @@ corresponds to a coordinate listed in the data source.
 
 Note that a single data set uses a single `locationType`, this means that all locations with the set will be treated the same. If the developer has a single data source in which they want some locations to be circles, and some to be symbols, they will need to split this source into multiple data sets.
 
-Each of these location types comes with its own set of visual properties for each location that are set in the GeoJSON file. A list of the supported properties (as not all properties MapBox offers are supported by the framework) are listed on the [GeoJSON](https://github.com/cambridge-cares/TheWorldAvatar/wiki/GeoJSON) page.
+Each of these location types comes with its own set of visual properties for each location that are set in the GeoJSON file. A list of the supported properties (as not all properties MapBox offers are supported by the framework) are listed on the [GeoJSON](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-GeoJSON) page.
 
 ## Clustering
 
@@ -133,7 +133,7 @@ Each data set can be linked to one or more metadata and timeseries JSON files. F
 
 ### Metadata
 
-Each metadata file should define non-visualisation properties for each location specified within that data set's GeoJSON file. The `id` field used to indentify each location in the GeoJSON (see the [GeoJSON](https://github.com/cambridge-cares/TheWorldAvatar/wiki/GeoJSON) page for more on this), should be used within the metadata file to specify which location each node belongs to. When a location is selected, the corresponding node from each linked metadata file will be found and added to a single in-memory JSON structure for display in the visualisation's side panel.
+Each metadata file should define non-visualisation properties for each location specified within that data set's GeoJSON file. The `id` field used to indentify each location in the GeoJSON (see the [GeoJSON](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-GeoJSON) page for more on this), should be used within the metadata file to specify which location each node belongs to. When a location is selected, the corresponding node from each linked metadata file will be found and added to a single in-memory JSON structure for display in the visualisation's side panel.
 
 ### Timeseries
 
