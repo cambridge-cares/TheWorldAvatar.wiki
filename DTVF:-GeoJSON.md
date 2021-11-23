@@ -35,7 +35,7 @@ Supported visualisation properties for `fill` or `polygon` location types are:
 
 ## Extrusion properties
 
-Supported visualisation properties for `extusion` or `building` location types are:
+Supported visualisation properties for `extrusion` or `building` location types are:
 
 * [`fill-extrusion-base`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-fill-extrusion-fill-extrusion-base): the height of the building's base in metres, defaults to 0.
 * [`fill-extrusion-color`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-fill-extrusion-fill-extrusion-color): color hexstring, defaults to #60959F.
