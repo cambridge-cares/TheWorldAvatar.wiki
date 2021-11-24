@@ -37,9 +37,11 @@ Supported visualisation properties for `fill` or `polygon` location types are:
 
 Supported visualisation properties for `extrusion` or `building` location types are:
 
-* [`fill-extrusion-base`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-fill-extrusion-fill-extrusion-base): the height of the building's base in metres, defaults to 0.
+* [`fill-extrusion-base`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-fill-extrusion-fill-extrusion-base): the height of the building's base in metres, defaults to 0. Must be less than or equal to `fill-extrusion-height`
 * [`fill-extrusion-color`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-fill-extrusion-fill-extrusion-color): color hexstring, defaults to #60959F.
-* [`fill-extrusion-height`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-fill-extrusion-fill-extrusion-height): the height of the building in metres relative to the base, defaults to 25.
+* [`fill-extrusion-height`](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#paint-fill-extrusion-fill-extrusion-height): the height of the building's top in metres, defaults to 25. The actual (relative) building height is the difference of `fill-extrusion-height` and `fill-extrusion-base`
+
+Example: A 10m tall building at 20m base elevation has `fill-extrusion-base`: 20 and `fill-extrusion-height`: 30
 
 ## Line properties
 
