@@ -37,7 +37,7 @@ The root directory for your data structure is essentially a branch directory, bu
 
 The `tree.json` file defines the structure of the Layer Tree that is shown to the user; this control allows them to hide/show different layers of data on the visualisation. Details about this file and its use can be seen on the [Layer Tree](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Layer-Tree) page.
 
-The `meta.json` file of the root directory will be the same as those seen in the branching directory, however that content will be nested within a `local` JSON node, and an additional `global` node is added to specify global visualisation options.
+The `meta.json` file of the root directory will be the same as those seen in the branching directory, however that content will be nested within a `local` JSON node, and an additional `global` node is added to specify global visualisation options. An array of hyperlinks can be specified within the `linkedFiles` property, these will be added to the side panel automatically (this is intended for developers which to include reports, logs, further instructions etc).
 
 ```json
 {
@@ -45,7 +45,17 @@ The `meta.json` file of the root directory will be the same as those seen in the
         "defaultCenter": [0.39713859558105463, 52.75354199742786],
         "defaultZoom": 15,
         "defaultBearing": -30,
-        "defaultPitch": 65
+        "defaultPitch": 65,
+        "linkedFiles": [
+            {
+                "text": "Local Test File",
+                "url": "linked-files/test-file-1.txt"
+            },
+            {
+                "text": "External Location",
+                "url": "http://google.com"
+            }
+        ]
     },
     "local": {
         "label": "My Group #1",
