@@ -101,4 +101,4 @@ The second stage discards everything from the first stage other than the WAR fil
 * **Name all volumes, even if they're not used** - this helps tell other developers what the volume should contain, particularly when running multiple containers.
 * **Remove debugging statements to reduce the layer count** - layers like 'RUN echo "Build complete"' don't usually add much, since the build will report the execution of each Docker directive anyway.
 * **Set up basic startup tests (Specifications TBD)** - being able to run tests to check that a container has started and is providing basic functionality is extremely useful when deploying large systems/stacks of containers.
-* **Add "ENV DISPLAY=host.docker.internal:0.0" to the Dockerfile if you need to run a graphical app e.g. showing a plot. It should be noted that this solution will only work on Windows with Docker Desktop, and currently there is no universal solution.
+* Add "ENV DISPLAY=host.docker.internal:0.0" to the Dockerfile if you need to run a graphical app e.g. showing a plot. It should be noted that this solution will only work on Windows with Docker Desktop, and currently there is no universal solution.
