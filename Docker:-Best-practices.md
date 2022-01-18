@@ -43,7 +43,7 @@ the following directory structure is recommended for any services that need to b
 
 * **Use official images** - Well-establised tools and services (e.g. Python, Tomcat, Maven) have official images on [Docker Hub](https://hub.docker.com/) which are usually well maintained and supported - these should be preferred over unofficial versions or forks wherever possible.
 
-* **Use lightweight image versions** - Official images very often have lightweight versions (tags) that are as compact as possible but include all of the core functionality - these should be preferred unless there's a good reason not to. For example, if you're building a Python agent, use something like python:3.8-slim-buster rather than python:3.8 . Better still, use images based on the super-lightweight [Alpine](https://alpinelinux.org/) linux distribution. This cuts image size even further at the cost of being slightly less convenient to work with.
+* **Use lightweight image versions** - Official images very often have lightweight versions (tags) that are as compact as possible but include all of the core functionality - these should be preferred unless there's a good reason not to. For example, if you're building a Python agent, use something like python:3.8-slim-buster rather than python:3.8 . You can also use images based on the super-lightweight [Alpine](https://alpinelinux.org/) linux distribution. This cuts image size even further, but there are some [complications to be aware of](https://pythonspeed.com/articles/alpine-docker-python/).
 
   <figcaption>Comparison of official Python images sizes:</figcaption>
 
