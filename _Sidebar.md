@@ -13,6 +13,7 @@
         * [Layer Tree](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Layer-Tree)
         * [GeoJSON Files](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-GeoJSON)
         * [Using Symbols](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Symbols)
+    * [Access Agent](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Access-Agent)
     * Deployment with Docker
         * [Setting up an Environment](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Environment)
         * [Access to the Docker Image Registry](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Image-registry)
