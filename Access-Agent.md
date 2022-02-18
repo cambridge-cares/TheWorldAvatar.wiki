@@ -23,7 +23,7 @@ E.g. routing information for the **ontokin** namespace:
 
 ## Calling the Access Agent
 
-If you are developing a Java agent within the JPSAgent framework (by extending the class uk.ac.cam.cares.jps.base.agent.JPSAgent), the Access Agent can be called using the query and update methods inherited from JPSAgent. In the case you are not extending JPSAgent, these methods can also be found in the class uk.ac.cam.cares.jps.base.query.AccessAgentCaller. 
+If you are developing a Java agent within the JPSAgent framework (by extending the class uk.ac.cam.cares.jps.base.agent.JPSAgent), the Access Agent can be called using the queryStore and updateStore methods inherited from JPSAgent. In the case you are not extending JPSAgent, these methods can also be found in the class uk.ac.cam.cares.jps.base.query.AccessAgentCaller. 
 
 The target resource ID and SPARQL query/update string are provided as arguments:
 ```
