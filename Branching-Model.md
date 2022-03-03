@@ -10,11 +10,22 @@ TheWorldAvatar follows a [**GitHub Flow**](https://githubflow.github.io/) branch
 
 # Regular development workflow
 
-If the feature requires multiple days of coding it is good to merge from master regularly, and before opening a pull request. 
+<img src="https://github.com/cambridge-cares/TheWorldAvatar/blob/dev-GitHub-flow/GitHubFlowBranchingModel.png" width="350">
 
-Open a pull request when:
-- release ready
-- unit tests pass 
+1. Before writing any code:
+    * <ins>**pull**</ins>.
+    * <ins>**create**</ins> a `feature` branch named after the Trello card [(see naming conventions)](#feature-branch-naming). The feature branch is branched off the `master` branch.
+2.  Develop the feature:
+    * <ins>**commit and push**</ins> all required code into the `feature` branch. 
+    * If the feature requires multiple days of coding, commit and push your code on a daily basis in order to avoid loss of work due to unpredictable circumstances (e.g. local computer hardware failures, etc...).
+    * It is also good practice to regularly merge from `master` into your `feature` branch to keep your branch up to date.
+    * <ins>**test**</ins> your code. When the feature is completed and requires external help with testing, please perform such testing on your feature branch before proceeding any further. There are times, when it is not enough to simply state 'Oh, it's all fine, it works on mine'.
+    * Write unit tests for your feature.
+3.  When your feature is complete, tested and ready for release:
+    * <ins>**merge**</ins> from `master` into the `feature` branch.
+    * Verify that **all** unit tests pass.
+    * Update version numbers.
+    * Open a **pull request** to merge your `feature` branch into `master`.
 
 # Conventions
 
@@ -27,4 +38,4 @@ For instance, the branch `_73-dev-implement-input-validation-for-interpolation-a
 The current convention for naming Trello cards is: prefix with 'dev-' for issue branches (new feature, bugfix) or 'hotfix-' for the hotfix branches.
 
 ## Commit messages
-A commit message begins with the branch name
+A commit message should begin with the branch name e.g.
