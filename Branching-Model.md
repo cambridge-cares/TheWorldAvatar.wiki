@@ -1,11 +1,11 @@
 # Introduction 
 
-TheWorldAvatar follows a [**GitHub Flow**](https://githubflow.github.io/) branching model . Key features of GitHub Flow are: 
-- Anything in the master branch is deployable.
-- To work on something new, create a feature branch off of `master`.
+TheWorldAvatar follows a [**GitHub Flow**](https://githubflow.github.io/) branching model. Key features of GitHub Flow are: 
+- Anything in the `main` branch is deployable.
+- To work on something new, create a feature branch off of `main`.
 - Commit to your feature branch locally and regularly push your work to the remote repository.
-- When your feature is ready to release, open a pull request to merge into the `master` branch.
-- After the pull request has been reviewed and signed off, the branch can be merged into `master`.
+- When your feature is ready to release, open a pull request to merge into the `main` branch.
+- After the pull request has been reviewed and signed off, the branch can be merged into `main`.
 - Once it is merged, you can and should deploy immediately.
 
 # Regular development workflow
@@ -13,20 +13,20 @@ TheWorldAvatar follows a [**GitHub Flow**](https://githubflow.github.io/) branch
 <img src="https://github.com/cambridge-cares/TheWorldAvatar/blob/dev-GitHub-flow/GitHubFlowBranchingModel.png" width="350">
 
 1. Before writing any code:
-    * <ins>Pull</ins>.
-    * <ins>Create a feature branch</ins> named after the Trello card [(see naming conventions)](#feature-branch-naming). The feature branch is branched off the `master` branch.
+    * <ins>Pull</ins> latest changes on `main`.
+    * <ins>Create a feature branch</ins> named after the Trello card [(see naming conventions)](#feature-branch-naming). The feature branch is branched off the `main` branch.
 2.  Developing the feature:
     * <ins>Commit and push</ins> all required code into the feature branch. 
     * Commit and push your code on a daily basis in order to avoid loss of work due to unpredictable circumstances (e.g. local computer hardware failures, etc.).
-    * If the feature requires multiple weeks of development, it is good practice to regularly merge from `master` into your feature branch to incorporate changes and keep your branch up to date.
+    * If the feature requires multiple weeks of development, it is good practice to regularly merge from `main` into your feature branch to incorporate changes and keep your branch up to date.
     * <ins>Test your code.</ins> When the feature is completed and requires external help with testing, please perform such testing on your feature branch before proceeding any further. There are times, when it is not enough to simply state 'Oh, it's all fine, it works on mine'.
     * Make sure to <ins>write unit tests</ins> for your feature.
 3.  When your feature is complete, tested and ready for release:
-    * <ins>Merge</ins> from `master` into the feature branch.
+    * <ins>Merge</ins> from `main` into the feature branch.
     * <ins>Verify</ins> that **all** unit tests pass.
-    * <ins>Update</ins> [version numbers](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Versioning) of impacted projects to the next **release version** removing any "SNAPSHOT" or other qualifiers.
-    * <ins>Open a **pull request**</ins> to merge the feature branch into the `master` branch.
-    * Once the pull request has been reviewed and approved, the feature branch can then be <ins>merged</ins> into `master` and <ins>deleted</ins>. At this stage it is worth verifying that version numbers are correct in case other feature branches were merged around the same time. 
+    * <ins>Update</ins> [version numbers](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Versioning) of new or modified projects to the next **release version**, removing any "SNAPSHOT" or other qualifiers.
+    * <ins>Open a **pull request**</ins> to merge the feature branch into the `main` branch.
+    * Once the pull request has been reviewed and approved, the feature branch can then be <ins>merged</ins> into `main` and <ins>deleted</ins>. At this stage it is worth verifying that version numbers are correct in case other feature branches were merged around the same time. 
 
 # Conventions
 
