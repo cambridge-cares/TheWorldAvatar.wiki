@@ -14,18 +14,19 @@ TheWorldAvatar follows a [**GitHub Flow**](https://githubflow.github.io/) branch
 
 1. Before writing any code:
     * <ins>Pull</ins> latest changes on `main`.
-    * <ins>Create a feature branch</ins> [(see naming conventions)](#branch-naming). The feature branch is branched off the `main` branch.
+    * <ins>Create</ins> a feature branch [(see naming conventions)](#branch-naming). The feature branch is branched off the `main` branch.
 2.  Developing the feature:
     * <ins>Commit and push</ins> all required code into the feature branch. 
     * Commit and push your code on a daily basis in order to avoid loss of work due to unpredictable circumstances (e.g. local computer hardware failures, etc.).
-    * If the feature requires multiple weeks of development, it is good practice to regularly merge from `main` into your feature branch to incorporate changes and keep your branch up to date.
-    * <ins>Test</ins> your code and make sure to <ins>write unit tests</ins> for your feature.
+    * If the feature requires multiple weeks of development, it is good practice to periodically merge from `main` into your feature branch to keep your branch up to date and avoid having to resolve a large number of merge conflicts later on.
+    * <ins>Test</ins> your code and remember to <ins>write unit tests</ins> for your feature.
 3.  When your feature is complete, tested and ready for release:
     * <ins>Merge</ins> from `main` into the feature branch.
     * <ins>Verify</ins> that **all** unit tests pass.
     * <ins>Update</ins> [version numbers](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Versioning) of new or modified projects to the next **release version**, removing any "SNAPSHOT" or other qualifiers.
     * <ins>Open a **pull request**</ins> to merge the feature branch into the `main` branch.
-    * Once the pull request has been reviewed and approved, the feature branch can then be <ins>merged</ins> into `main` and <ins>deleted</ins>. At this stage it is worth verifying that version numbers are correct in case other feature branches were merged around the same time. 
+    * Once the pull request has been reviewed and approved, the feature branch can then be <ins>merged</ins> into `main`. At this stage it is worth checking that version numbers are correct, in case other feature branches were merged around the same time. 
+    * Once merged, the feature branch can be <ins>deleted</ins>.
     * <ins>Tag</ins> the merge commit [(see tagging)](#tagging).
     * <ins>Deploy</ins> the feature.
 
