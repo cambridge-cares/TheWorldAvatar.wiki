@@ -27,7 +27,6 @@ TheWorldAvatar follows a [**GitHub Flow**](https://githubflow.github.io/) branch
     * <ins>Open a **pull request**</ins> to merge the feature branch into the `main` branch.
     * Once the pull request has been reviewed and approved, the feature branch can then be <ins>merged</ins> into `main`. At this stage it is worth checking that version numbers are correct, in case other feature branches were merged around the same time. 
     * Once merged, the feature branch can be <ins>deleted</ins>.
-    * <ins>Tag</ins> the merge commit [(see tagging)](#tagging).
     * <ins>Deploy</ins> the feature.
 
 # Conventions
@@ -48,12 +47,3 @@ For instance, the branch `_73-dev-implement-input-validation-for-interpolation-a
 A commit message should begin with the branch name e.g.
 
 <img src="https://github.com/cambridge-cares/TheWorldAvatar/blob/dev-GitHub-flow/ExampleCommitMessage.PNG" width="1000">
-
-## Tagging
-
-Once a feature branch has been merged into `main`, creating a new version of a package or project, it is useful to tag the merge commit with the package or project name and the version number: 
-```
-package-name-X.Y.Z
-```
-
-For example, if jps-base-lib was updated to version 1.5.0 when merging a new feature, then the merge commit would be tagged `jps-base-lib-1.5.0`.
