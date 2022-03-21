@@ -4,6 +4,7 @@
 * Background
     * [SPARQL tips and tricks](https://github.com/cambridge-cares/TheWorldAvatar/wiki/SPARQL-tips-and-tricks)
 * Developer Guidelines
+    * [Branching Model](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Branching-Model)
     * [Packages](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Packages)
     * [Versioning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Versioning)
     * [Logging](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Logging)
