@@ -10,7 +10,7 @@ TheWorldAvatar follows a [**GitHub Flow**](https://githubflow.github.io/) branch
 
 # Regular development workflow
 
-<img src="https://github.com/cambridge-cares/TheWorldAvatar/blob/dev-GitHub-flow/GitHubFlowBranchingModel.png" width="350">
+<img src="https://github.com/cambridge-cares/TheWorldAvatar/blob/main/GitHubFlowBranchingModel.png" width="350">
 
 1. Before writing any code:
     * <ins>Pull</ins> latest changes on `main`.
@@ -46,4 +46,4 @@ For instance, the branch `_73-dev-implement-input-validation-for-interpolation-a
 
 A commit message should begin with the branch name e.g.
 
-<img src="https://github.com/cambridge-cares/TheWorldAvatar/blob/dev-GitHub-flow/ExampleCommitMessage.PNG" width="1000">
+<img src="https://github.com/cambridge-cares/TheWorldAvatar/blob/main/ExampleCommitMessage.PNG" width="1000">
