@@ -6,7 +6,7 @@ Any developers working with software that uses a versioned piece of software as 
 
 It is also important that, where possible, developers of core libraries (like the JPS Base Library), _try_ not to introduce compatability issues with the code that uses their library. Unfortunately, there are likely to be times when a library has changed significantly enough that calls to it from other services will need to be re-written; we would however like to avoid this via the use of public interfaces wherever possible.
 
-To understand when version numbers should be changed, a solid understanding of our [Git Branching Model](https://github.com/cambridge-cares/TheWorldAvatar/blob/master/GitBranchingModel.pdf) is required. This is something we expect of all developers, so please ensure you understand it fully.
+To understand when version numbers should be changed, a solid understanding of our [Git Branching Model](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Branching-Model) is required. This is something we expect of all developers, so please ensure you understand it fully.
 
 # Version Number Format
 
