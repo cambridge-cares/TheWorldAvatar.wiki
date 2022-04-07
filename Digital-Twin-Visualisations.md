@@ -4,6 +4,8 @@ A central framework for Digital Twin Visualisations (the Digital Twin Visualisat
 
 Please note that the DTVF will only automatically detect and plot data that is provided in the accepted format (more on this below), and only produces a basic visualisation. Developers that want to display non-standard data, or create more complex map interactions are free to use the DTVF as a base, but will likely need to handle these additions themselves.
 
+Note that at the time of writing, the DTVF only supports creating visualisations using the [MapBox](https://www.mapbox.com/) library.
+
 # Expected Data Format
 
 The DTVF can detect and plot data automatically provided that the data meets a set structure. Read the [Data Structure](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Data-Structure) page for a breakdown of the supported data structure.
