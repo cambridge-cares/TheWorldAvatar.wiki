@@ -1,6 +1,6 @@
 # Deployment Workflow
 
-<img src="https://github.com/cambridge-cares/TheWorldAvatar/blob/master/Deploy/docker-pipeline.jpg" width="350" align="right">
+<img src="https://github.com/cambridge-cares/TheWorldAvatar/blob/main/Deploy/docker-pipeline.jpg" width="350" align="right">
 
 The public KG services hosted at [kg.cmclinnovations.com](https://kg.cmclinnovations.com) each run in a separate Docker Container and are grouped into 'Stacks' using the 'docker-compose' tool. There are currently 3 Stacks, separated by their purpose (web, agent, and database), each with the potential for development, production, and test configurations. Using these Stacks means that system administrators can refresh/move/manage sets of Containers with single commands, rather than having to deal with each individual Container; as such, the process of updating a single service will entail updating the Stack's compose file (to update the version of the Image used), then reloading the entire Stack.
 
