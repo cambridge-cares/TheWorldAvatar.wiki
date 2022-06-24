@@ -160,7 +160,7 @@ If adding logging to (or updating logging in) an existing code base, simply foll
     * **Note:** this does create a temporary clone of the repository before building and installing the package, so may take up to 3 minutes.
 
 ```
-pip install git+https://github.com/cambridge-cares/TheWorldAvatar@develop#subdirectory=Agents/utils/python-utils
+pip install git+https://github.com/cambridge-cares/TheWorldAvatar@main#subdirectory=Agents/utils/python-utils
 ```
 
 2. Import the `agentlogging` module with `import agentlogging`.
