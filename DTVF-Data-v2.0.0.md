@@ -4,7 +4,7 @@ _This page is a work in progress._
 
 In addition to the actual data (whether it's being provided in local files or via a remote endpoint), the visualisation requires a number of configuration files to function. These files need to be hosted relative to the base URL of the stack (or base directory of local files) and have the exact names detailed below.
 
-**visualisation.json:**
+## visualisation.json:
 This file is **required** and lists the definitions of grouped data sources and map layers to show on the visualisation. Each group within this JSON file defines a list of `sources` and `layers` to make up what the visualisation plots; these sources and layers are defined using the format provided by the MapBox API ([sources](https://docs.mapbox.com/mapbox-gl-js/style-spec/sources/), [layers](https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/)). However, a few additional properties are required:
 
 - `id`: Sources & Layers. This property is the unique back-end name for the source/layer.
