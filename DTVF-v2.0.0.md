@@ -1,10 +1,15 @@
-<span style="color:red">_This page is a work in progress._</span>
+_This page is a work in progress._
 
 # Introduction
 
 A central framework for Digital Twin Visualisations (the Digital Twin Visualisation Framework, or DTVF) has been created so that in most cases, the process of creating a new visualisation to display pre-generated data is as simple as possible. The goal is that a developer that is inexperienced with Typescript (or the Javascript libraries we're using) can get a reasonable visualisation of the data by simply ensuring the data meets a set format and providing some basic metadata files.
 
 This directory houses the Typescript, CSS, and HTML files that make up the framework along with some configuration files to make them available for deployment/hosting. When creating visualisations, the hosted version of this framework should be used; files from this directory should not be copied into/directly linked to visualisation implementations.
+
+The most recent, hosted version of the framework is located at the following URLs:
+
+    https://kg.cmclinnovations.com/cdn/dtvf/2.0.0/dtvf.min.js
+    https://kg.cmclinnovations.com/cdn/dtvf/2.0.0/dtvf.min.css
 
 For an example implementation of the framework, see the [example-visualisation](https://github.com/cambridge-cares/TheWorldAvatar/tree/main/web/digital-twin-vis-framework/example-visualisation) directory of the repository.
 
