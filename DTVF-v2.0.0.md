@@ -48,8 +48,6 @@ To make the DTVF ready for deployment...
 
 To create a new visualisation using the DTVF, developers first need to ensure that the data they intend to visualise meets the correct format. If it does not, then the developer will not be able to use the framework.
 
-An example of an `index.html` file is provided in the [example-visualisation](https://github.com/cambridge-cares/TheWorldAvatar/tree/main/web/digital-twin-vis-framework/example-visualisation) directory. A copy of this file (and it's docker configuration) can be taken to produce the basis for a new visualisation.
-
-The template `index.html` is also commented to show the exact areas in which customisation options can be changed. Adjusting any of the HTML or JavaScript code outside of these commented areas is unadvised.
+An example of an `index.html` file is provided in the [example-visualisation](https://github.com/cambridge-cares/TheWorldAvatar/tree/main/web/digital-twin-vis-framework/example-visualisation) directory. A copy of this file (and it's docker configuration) can be taken to produce the basis for a new visualisation. The template `index.html` is also commented to show the exact areas in which customisation options can be changed. Adjusting any of the HTML or JavaScript code outside of these commented areas is unadvised.
 
 The base endpoint of data stacks will need to be specified within the `index.html` file before any data can be visualised. If local data is being used rather than a remote stack, then the directory containing the data and configuration files will need to be hosted within the visualisation container and the endpoints updated to its location relative to localhost.
