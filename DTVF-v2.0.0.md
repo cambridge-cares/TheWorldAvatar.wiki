@@ -1,4 +1,4 @@
-_This page is a work in progress._
+<span style="color:red">_This page is a work in progress._</span>
 
 # Introduction
 
