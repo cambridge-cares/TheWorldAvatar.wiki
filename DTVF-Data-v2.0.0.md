@@ -14,13 +14,13 @@ This file is **required** and lists the definitions of grouped data sources and 
 
 For a working example of a visualisations.json file, view the [example-visualisation](https://github.com/cambridge-cares/TheWorldAvatar/tree/main/web/digital-twin-vis-framework/example-visualisation).
 
-###icons.json:
+### icons.json:
 
 This optional JSON file stores a key-value mapping of any icons that need to be loaded into the map for display. It should consist of a single JSON array in which the keys are icon names (that can then be used as a feature-level property to change icons for different locations), and the value a URL of the image to load.
 
 For a working example of a icons.json file, view the [example-visualisation](https://github.com/cambridge-cares/TheWorldAvatar/tree/main/web/digital-twin-vis-framework/example-visualisation).
 
-###links.json:
+### links.json:
 
 This optional JSON file defines links to any additional resources that the viewer of the visualisation should be aware of. An `intro` field can be set to provide some context, then a `links` array should contain objects with `text` and `url` fields that will be used to construct a list of hyperlinks.
 
