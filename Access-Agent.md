@@ -8,7 +8,7 @@ The Access Agent works by receiving a HTTP request from the calling agent to exe
 
 ## Local development environment
 
-Details on deploying the AccessAgent dev stack can be found in the [AccessAgent README](https://github.com/cambridge-cares/TheWorldAvatar/tree/main/JPS_ACCESS_AGENT#readme)
+Details on deploying the Access Agent dev stack can be found in the [Access Agent README](https://github.com/cambridge-cares/TheWorldAvatar/tree/main/JPS_ACCESS_AGENT#readme)
 
 ## Production environment
 
