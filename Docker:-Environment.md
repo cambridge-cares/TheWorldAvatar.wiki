@@ -78,10 +78,10 @@ You can check that the distribution you just installed is set as the default by 
 
 ### Clone the WA repository and configure git
 * Open the app for your Linux distribution (it should appear under "Recently added" in the Windows start menu)
-* Clone the World Avatar repository to a location of your choice and checkout the develop branch. e.g.:
+* Clone the World Avatar repository to a location of your choice and checkout the main branch. e.g.:
 ```
 mkdir ~/code && cd ~/code
-git clone https://github.com/cambridge-cares/TheWorldAvatar.git -b develop
+git clone https://github.com/cambridge-cares/TheWorldAvatar.git -b main
 ```
 * Set your username and email in the global git configuration
 ```
