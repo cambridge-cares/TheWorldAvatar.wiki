@@ -11,8 +11,8 @@ The current, working version of the DTVF is v3.0.0
 # Technical Overview
 _todo_
 
-# Visualisation Examples
+# Developing the DTVF
 _todo_
 
-# Developing the DTVF
+# Visualisation Examples
 _todo_
