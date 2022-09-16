@@ -26,10 +26,14 @@ Display of meta and timeseries data is also a feature offered by the DTVF (regar
 
 A brief list of these requirements is shown below, but as the current implementation is considered deprecated, it is not advised that developers use it.
 
+* A stack instance needs to be running (at some location, can be remote), containing:
+  * A blazegraph instance holding metadata on the visualised features.
+  * An instance of the [FeatureInfoAgent](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-feature-info-agent/Agents/FeatureInfoAgent) with a mapping of the possible feature classes to pre-written SPARQL queries.
+  * If applicable, a PostgreSQL instance containing timeseries data for the visualisation features.
 * Geospatial data needs to contain `name`, `iri`, and `endpoint` fields for each feature (regardless of how the data is served, i.e. locally or via WMS).
   * The `name` field needs to contain the human readable name of the feature.
   * The `iri` field needs to contain the full IRI of the feature as represented in the Knowledge Graph.
-  * The `endpoint` field needs to contain the URL of the Blazegraph namespace containing data on the feature. Note that this can be absolute or relative to the [FeatureInfoAgent](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-feature-info-agent/Agents/FeatureInfoAgent)'s location.
+  * The `endpoint` field needs to contain the URL of the Blazegraph namespace containing data on the feature. Note that this can be absolute or relative to the FeatureInfoAgent's location.
 
 # Developing the DTVF
 
