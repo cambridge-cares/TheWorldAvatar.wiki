@@ -22,6 +22,15 @@ To use the DTVF, developers just need to provide a `index.html` file that import
 
 On startup, the DTVF reads a number of configuration files (all expected to be local to the visualisation, i.e. next to the `index.html` file), constructs internal, hierarchal representations of data sources and layers, then calls provider specific classes to handle adding those sources and layers to the map for visualisation.
 
+Display of meta and timeseries data is also a feature offered by the DTVF (regardless of the chosen mapping provider), however this functionality is still under development and requires data to be hosted within a [stack instance](https://github.com/cambridge-cares/TheWorldAvatar/tree/main/Deploy/stacks/dynamic/stack-manager), with a specific agent running, and the geospatial data to meet certain standards. If these conditions are not met, any metadata baked into the geospatial data files is shown instead; it's recommended to use this approach for now.
+
+A brief list of these requirements is shown below, but as the current implementation is considered deprecated, it is not advised that developers use it.
+
+* Geospatial data needs to contain `name`, `iri`, and `endpoint` fields for each feature (regardless of how the data is served, i.e. locally or via WMS).
+  * The `name` field needs to contain the human readable name of the feature.
+  * The `iri` field needs to contain the full IRI of the feature as represented in the Knowledge Graph.
+  * The `endpoint` field needs to contain the URL of the Blazegraph namespace containing data on the feature. Note that this can be absolute or relative to the [FeatureInfoAgent](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-feature-info-agent/Agents/FeatureInfoAgent)'s location.
+
 # Developing the DTVF
 
 Changes to the DTVF can be made by adjusting the TypeScript class files within the [library](https://github.com/cambridge-cares/TheWorldAvatar/tree/main/web/digital-twin-vis-framework/library) directory. These updated TypeScript classes can then be compiled into JavaScript and minified using the provided Docker containers. For other developers to use, the final JS and CSS file will then need to be uploaded to the CMCL server, ready for remote import.
