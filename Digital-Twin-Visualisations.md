@@ -48,7 +48,3 @@ Before attempting to create their own visualisations, developers should try runn
 # Support
 
 For support on using the visualisations, or to discuss any potential changes to the DTVF, please contact the technical team at [CMCL Innovations](https://cmclinnovations.com/).
-
-
-
-
