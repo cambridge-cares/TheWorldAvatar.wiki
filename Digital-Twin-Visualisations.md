@@ -52,7 +52,7 @@ This section offers some explanations/solutions for common issues when using the
 | Issue       | Solution    |
 | ----------- | ----------- |
 | Visualisation not updating after changes | Try clearing ([or disabling](https://www.webinstinct.com/faq/how-to-disable-browser-cache#:~:text=When%20you're%20in%20Google,close%20out%20of%20Developer%20Tools.)) your browser cache before reloading the page |
-| Paragraph   | Text        |
+| Visualisation not updating after changes | If running the visualisation within a Docker container, you may need to rebuild the Docker image and run a new container to see recent file changes |
 
 # Support
 
