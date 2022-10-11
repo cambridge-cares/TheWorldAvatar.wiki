@@ -45,15 +45,15 @@ To act as an example of how to use the DTVF, as well as a template upon which ne
 
 Before attempting to create their own visualisations, developers should try running the appropriate example visualisation and read its associated README. These examples can be found within the [DTVF](https://github.com/cambridge-cares/TheWorldAvatar/tree/main/web/digital-twin-vis-framework) directory.
 
-# Support
-
-For support on using the visualisations, or to discuss any potential changes to the DTVF, please contact the technical team at [CMCL Innovations](https://cmclinnovations.com/).
-
 # Troubleshooting
 
 This section offers some explanations/solutions for common issues when using the DTVF. These are listed on this wiki page, rather than in the committed READMEs, as they may pertain to multiple versions of the framework.
 
 | Issue       | Solution    |
 | ----------- | ----------- |
-| Header      | Title       |
+| Visualisation not updating after changes | Try clearing ([or disabling](https://www.webinstinct.com/faq/how-to-disable-browser-cache#:~:text=When%20you're%20in%20Google,close%20out%20of%20Developer%20Tools.)) your browser cache before reloading the page |
 | Paragraph   | Text        |
+
+# Support
+
+For support on using the visualisations, or to discuss any potential changes to the DTVF, please contact the technical team at [CMCL Innovations](https://cmclinnovations.com/).
