@@ -53,6 +53,7 @@ This section offers some explanations/solutions for common issues when using the
 | ----------- | ----------- |
 | Visualisation not updating after changes | Try clearing ([or disabling](https://www.webinstinct.com/faq/how-to-disable-browser-cache#:~:text=When%20you're%20in%20Google,close%20out%20of%20Developer%20Tools.)) your browser cache before reloading the page |
 | Visualisation not updating after changes | If running the visualisation within a Docker container, you may need to rebuild the Docker image and run a new container to see recent file changes |
+| No data is shown | If no data is shown <ins>and</ins> no layer tree is built then this suggests that one (or more) of the user defined JSON files is invalid. Please use an external validator tool (or website) to ensure that the JSON is valid |
 
 # Support
 
