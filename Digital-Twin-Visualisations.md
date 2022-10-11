@@ -48,3 +48,12 @@ Before attempting to create their own visualisations, developers should try runn
 # Support
 
 For support on using the visualisations, or to discuss any potential changes to the DTVF, please contact the technical team at [CMCL Innovations](https://cmclinnovations.com/).
+
+# Troubleshooting
+
+This section offers some explanations/solutions for common issues when using the DTVF. These are listed on this wiki page, rather than in the committed READMEs, as they may pertain to multiple versions of the framework.
+
+| Issue       | Solution    |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
