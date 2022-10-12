@@ -45,7 +45,7 @@ To act as an example of how to use the DTVF, as well as a template upon which ne
 
 Before attempting to create their own visualisations, developers should try running the appropriate example visualisation and read its associated README. These examples can be found within the [DTVF](https://github.com/cambridge-cares/TheWorldAvatar/tree/main/web/digital-twin-vis-framework) directory.
 
-# Troubleshooting
+# Troubleshooting/FAQs
 
 This section offers some explanations/solutions for common issues when using the DTVF. These are listed on this wiki page, rather than in the committed READMEs, as they may pertain to multiple versions of the framework.
 
