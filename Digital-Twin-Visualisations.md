@@ -47,14 +47,7 @@ Before attempting to create their own visualisations, developers should try runn
 
 # Troubleshooting/FAQs
 
-This section offers some explanations/solutions for common issues when using the DTVF. Potential issues/questions relating to all uses of the framework, regardless of map provider, are listed here. Solutions that only pertain to individual map providers are listed in the READMEs on seperate wiki pages (MapBox, Cesium JS).
-
-| Issue       | Solution    |
-| ----------- | ----------- |
-| Visualisation not updating after changes | Try clearing ([or disabling](https://www.webinstinct.com/faq/how-to-disable-browser-cache#:~:text=When%20you're%20in%20Google,close%20out%20of%20Developer%20Tools.)) your browser cache before reloading the page. |
-| Visualisation not updating after changes | If running the visualisation within a Docker container, you may need to rebuild the Docker image and run a new container to see recent file changes. |
-| No data is shown | If no data is shown <ins>and</ins> no layer tree is built then this suggests that one (or more) of the user defined JSON files is invalid. Please use an external validator tool (or website) to ensure that the JSON is valid. |
-| Hovering over a feature does nothing | The framework supports mouse hovering effects if the input data contains certain metadata fields. To show a small description box the geospatial data needs to contain a `name` and `description` field. |
+Solutions to common issues, and answers to common questions, relating to the DTVF can be found on the [Troubleshooting](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Troubleshooting) page.
 
 # Support
 
