@@ -47,7 +47,7 @@ Before attempting to create their own visualisations, developers should try runn
 
 # Troubleshooting/FAQs
 
-This section offers some explanations/solutions for common issues when using the DTVF. These are listed on this wiki page, rather than in the committed READMEs, as they may pertain to multiple versions of the framework.
+This section offers some explanations/solutions for common issues when using the DTVF. Potential issues/questions relating to all uses of the framework, regardless of map provider, are listed here. Solutions that only pertain to individual map providers are listed in the READMEs on seperate wiki pages (MapBox, Cesium JS).
 
 | Issue       | Solution    |
 | ----------- | ----------- |
