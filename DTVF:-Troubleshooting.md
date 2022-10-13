@@ -16,3 +16,9 @@ This section is relevant to all uses of the DTVF, regardless of the selected map
 # Mapbox
 
 # Cesium JS
+
+This section is relevant to issues/questions that only arise when developing Cesium JS visualisation with the framework.
+
+| Issue/Question       | Solution/Answer    |
+| ----------- | ----------- |
+| Do my data files have to be hosted online? | Cesium requires a valid URL to load data files, this does mean that they have to be accessible online. However, data files can be included within the visualisation container (which uses Apache to host a web server) so that they can be accessed via a `http://localhost/...` URL. |
