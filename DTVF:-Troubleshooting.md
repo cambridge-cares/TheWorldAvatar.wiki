@@ -22,3 +22,4 @@ This section is relevant to issues/questions that only arise when developing Ces
 | Issue/Question       | Solution/Answer    |
 | ----------- | ----------- |
 | Do my data files have to be hosted online? | Cesium requires a valid URL to load data files, this does mean that they have to be accessible online. However, data files can be included within the visualisation container (which uses Apache to host a web server) so that they can be accessed via a `http://localhost/...` URL. |
+| Getting an 401 (Unauthorized) error | If the URL causing the error is an attempt to use a Cesium API key, then this is expected, The desire here is that we <ins>want</ins> to ensure that we're not using a Cesium Ion key. |
