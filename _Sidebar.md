@@ -27,6 +27,7 @@
     * [Reasoning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Reasoning)
 * Visualisations
     * [Digital Twin Visualisation Framework](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Digital-Twin-Visualisations)
+    * [Advanced Features](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Settings)
     * [Troubleshooting](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Troubleshooting)
 * [FAQ](https://github.com/cambridge-cares/TheWorldAvatar/wiki/FAQ)
 
