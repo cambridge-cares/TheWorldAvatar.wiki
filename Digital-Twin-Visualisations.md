@@ -8,7 +8,7 @@ The current, working version of the DTVF is **3.0.0**.
 
 # Technical Overview
 
-The DTVF is written in [TypeScript](https://www.typescriptlang.org/) and compiled into a single minified JS file (and a single minified CSS file). These files are then hosted on a CMCL server that allows remote imports. A number of abstract base classes exist within the DTVF library, with concrete implementations for each Mapping Provider.
+The DTVF is written in [TypeScript](https://www.typescriptlang.org/) and compiled into a single minified JS file (and a single minified CSS file). These files are then hosted on a CMCL server that allows remote imports. These are then included within each visualisation's `index.html` file as client-side libraries. A number of abstract base classes exist within the DTVF library, with concrete implementations for each Mapping Provider.
 
 At the time of writing the available mapping providers are [Mapbox](https://www.mapbox.com/) and [CesiumJS](https://cesium.com/platform/cesiumjs/). The core differences between providers is as follows.
 
