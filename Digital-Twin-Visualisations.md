@@ -16,21 +16,21 @@ At the time of writing the available mapping providers are [Mapbox](https://www.
 
 * CesiumJS can handle 2D raster data as well as 3D data. 2D data must be provided via a WMS endpoint and can only be styled on the server hosting it (rather than the client-side styling Mapbox provides); at the time of writing we have not implemented functionality to support 2D vector data. This provider also has a large performance overhead, a decent GPU is required for a smooth visualisation; we recommend only using it if 3D data is required.
 
-To use the DTVF, developers just need to provide a `index.html` file that imports the remote DTVF library, adds some required HTML elements, then calls the startup routine. Template HTML files can be found within the visualisation examples (listed below).
+To use the DTVF, developers just need to provide some JSON configuration files and a `index.html` file that imports the remote DTVF library (along with other dependencies), adds some required HTML elements, then calls the startup routine. Template HTML files can be found within the visualisation examples (listed below).
 
-On startup, the DTVF reads a number of configuration files (all expected to be local to the visualisation, i.e. next to the `index.html` file), constructs internal, hierarchal representations of data sources and layers, then calls provider specific classes to handle adding those sources and layers to the map for visualisation.
+On startup, the DTVF reads a number of those JSON configuration files (all expected to be local to the visualisation, i.e. next to the `index.html` file), constructs internal, hierarchal representations of data sources and layers, then calls provider specific classes to handle adding those sources and layers to the map for visualisation.
 
-Display of meta and timeseries data is also a feature offered by the DTVF (regardless of the chosen mapping provider), however this functionality is still under development and requires data to be hosted within a [stack instance](https://github.com/cambridge-cares/TheWorldAvatar/tree/main/Deploy/stacks/dynamic/stack-manager), with a specific agent running, and the geospatial data to meet certain standards. If these conditions are not met, any metadata baked into the geospatial data files is shown instead; it's recommended to use this approach for now.
+Display of meta and timeseries data is also a feature offered by the DTVF (regardless of the chosen mapping provider), however this functionality is still under development and requires data to be hosted within a [stack instance](https://github.com/cambridge-cares/TheWorldAvatar/tree/main/Deploy/stacks/dynamic/stack-manager), with a specific agent running, and the geospatial data to meet certain standards. If these conditions are not met, any metadata baked directly into the geospatial data is shown instead; it's recommended to use this approach for now.
 
-A brief list of these requirements is shown below, but as the current implementation is considered deprecated, it is not advised that developers use it.
+A brief list of these requirements is shown below, but as the current implementation is considered deprecated, it is not advised that developers use it. If absolutely required, more information can be found within the README of the FeatureInfoAgent.
 
 * A stack instance needs to be running (at some location, can be remote), containing:
   * A blazegraph instance holding metadata on the visualised features.
-  * An instance of the [FeatureInfoAgent](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-feature-info-agent/Agents/FeatureInfoAgent) with a mapping of the possible feature classes to pre-written SPARQL queries. These queries must return data in a specific tabular format.
+  * An instance of the [FeatureInfoAgent](https://github.com/cambridge-cares/TheWorldAvatar/tree/dev-feature-info-agent/Agents/FeatureInfoAgent) with a mapping of the possible feature classes to pre-written SPARQL queries. These queries must return data in a specific tabular format (i.e. columns of data titled "label", "value", and optionally, "unit").
   * If applicable, a PostgreSQL instance containing timeseries data for the visualisation features.
 * Geospatial data needs to contain `name`, `iri`, and `endpoint` fields for each feature (regardless of how the data is served, i.e. locally or via WMS).
   * The `name` field needs to contain the human readable name of the feature.
-  * The `iri` field needs to contain the full IRI of the feature as represented in the Knowledge Graph.
+  * The `iri` field needs to contain the full IRI of the feature as represented in the knowledge graph.
   * The `endpoint` field needs to contain the URL of the Blazegraph namespace containing data on the feature. Note that this can be absolute or relative to the FeatureInfoAgent's location.
 
 # Developing the DTVF
@@ -41,7 +41,7 @@ For more information on the DTVF library, see the associated README file within 
 
 # Visualisation Examples
 
-To act as an example of how to use the DTVF, as well as a template upon which new visualisations can be based, two visualisations have been produced. One to show the Mapbox implementation, and one to show CesiumJS.
+To act as an example of how to use the DTVF, as well as a template upon which new visualisations can be based, two example visualisations have been produced. One to show the Mapbox implementation, and one to show CesiumJS.
 
 Before attempting to create their own visualisations, developers should try running the appropriate example visualisation and read its associated README. These examples can be found within the [DTVF](https://github.com/cambridge-cares/TheWorldAvatar/tree/main/web/digital-twin-vis-framework) directory.
 
