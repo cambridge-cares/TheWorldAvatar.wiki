@@ -25,7 +25,7 @@
 * Data guides
     * [Elevation data](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Elevation%20data)
     * [Reasoning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Reasoning)
-* <summary>Visualisations</summary>
+* Visualisations
     * [Digital Twin Visualisation Framework](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Digital-Twin-Visualisations)
     * [Troubleshooting](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Troubleshooting)
 * [FAQ](https://github.com/cambridge-cares/TheWorldAvatar/wiki/FAQ)
