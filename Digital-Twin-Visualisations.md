@@ -12,9 +12,9 @@ The DTVF is written in [TypeScript](https://www.typescriptlang.org/) and compile
 
 At the time of writing the available mapping providers are [Mapbox](https://www.mapbox.com/) and [CesiumJS](https://cesium.com/platform/cesiumjs/). The core differences between providers is as follows.
 
-* Mapbox can only handle 2D data (with the option to extrude 2D polygons into basic 3D polyhedrons) from local files or from [WMS endpoints](https://en.wikipedia.org/wiki/Web_Map_Service). It is however more customisable and has less of a performance overhead; unless plotting 3D building data, it's advised to use this mapping provider.
+* Mapbox can only handle 2D data (with the option to extrude 2D polygons into basic 3D polyhedrons) from local files or from [WMS endpoints](https://en.wikipedia.org/wiki/Web_Map_Service). It is however quite customisable and has relatively small performance overhead. Unless you're plotting 3D building data, it's advised to use this mapping provider.
 
-* CesiumJS can handle 2D data as well as 3D data. 2D data must be provided via a WMS endpoint and can only be styled on the server hosting it (rather than the client-side styling Mapbox provides). This provider also has a large performance overhead, a decent GPU is required for a smooth visualisation.
+* CesiumJS can handle 2D raster data as well as 3D data. 2D data must be provided via a WMS endpoint and can only be styled on the server hosting it (rather than the client-side styling Mapbox provides); at the time of writing we have not implemented functionality to support 2D vector data. This provider also has a large performance overhead, a decent GPU is required for a smooth visualisation; we recommend only using it if 3D data is required.
 
 To use the DTVF, developers just need to provide a `index.html` file that imports the remote DTVF library, adds some required HTML elements, then calls the startup routine. Template HTML files can be found within the visualisation examples (listed below).
 
