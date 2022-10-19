@@ -8,12 +8,9 @@ The default position of the map can be specified via the `start` field of the se
 
 <table width="100%">
     <tr>
-        <td width="50%"></td>
-        <td width="50%"></td>
-    <tr>
-</table>
-
-```json
+        <td width="50%">
+            <pre>
+                ```json
 "start": {
     "center": [7.621435, 49.180285, 50],
     "heading": 90,
@@ -21,6 +18,11 @@ The default position of the map can be specified via the `start` field of the se
     "roll": 0.0
 }
 ``` 
+            </pre>
+        </td>
+        <td width="50%"></td>
+    <tr>
+</table>
 
 # Map Imagery
 
