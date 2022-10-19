@@ -31,9 +31,22 @@ The following snippet specifies the starting location of the camera within Cesiu
     "roll": 0.0
 }
 ``` 
-
-
 # Map Imagery
+
+By default, a number of base imagery layers are provided by the framework; these are the Light, Dark, Outdoors, and Satellite styles provided by Mapbox, and can be used within Mapbox and Cesium visualisations. However, these options can be overridden by adding an `imagery` node to the settings file. When present, this node should contained a list of key-value pairs in which the key is the user displayed name of the imagery layer, and the value its full URL (including any required access tokens). Additionally, a `default` entry can be added to set the pre-selected imagery when loading the map.
+
+An example of a custom `imagery` node is shown below.
+
+```json
+"imagery": {
+    "Light": "https://api.mapbox.com/styles/v1/cmclinnovations/cl6p66equ000314pj8v0p60ub/tiles/256/{z}/{x}/{y}?access_token=TOKEN",
+    "Dark": "https://api.mapbox.com/styles/v1/cmclinnovations/cl6owj7v2000415q1oj9aq5zq/tiles/256/{z}/{x}/{y}?access_token=TOKEN",
+    "Outdoors": "https://api.mapbox.com/styles/v1/cmclinnovations/cl6p69s56000t14p47gpfhg1o/tiles/256/{z}/{x}/{y}?access_token=TOKEN",
+    "Satellite (Raw)": "https://api.mapbox.com/styles/v1/mapbox/satellite-v9/tiles/256/{z}/{x}/{y}?access_token=TOKEN",
+    "Satellite (Labelled)": "https://api.mapbox.com/styles/v1/mapbox/satellite-streets-v11/tiles/256/{z}/{x}/{y}?access_token=TOKEN",
+    "default": "Dark"
+},
+```
 
 # Feature Fields
 
