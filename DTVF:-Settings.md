@@ -6,10 +6,23 @@ Each of these features/configuration options should be specified within a `setti
 
 The default position of the map can be specified via the `start` field of the settings file. The specific fields within this node differ depending on the map provider; an example for each is detailed below.
 
-<table width="100%">
-    <tr>
-        <td width="50%">
-            <pre>
+## Mapbox
+
+The following snippet specifies the starting location of the map within Mapbox.
+
+```json
+"start": {
+    "center": [60, 37],
+    "zoom": 2,
+    "bearing": 0,
+    "pitch": 45
+}
+``` 
+
+## Cesium
+
+The following snippet specifies the starting location of the camera within CesiumJS. Note that this is the position of the camera itself, not what it is looking at.
+
 ```json
 "start": {
     "center": [7.621435, 49.180285, 50],
@@ -18,11 +31,7 @@ The default position of the map can be specified via the `start` field of the se
     "roll": 0.0
 }
 ``` 
-            </pre>
-        </td>
-        <td width="50%"></td>
-    <tr>
-</table>
+
 
 # Map Imagery
 
