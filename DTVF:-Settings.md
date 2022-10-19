@@ -50,6 +50,15 @@ An example of a custom `imagery` node is shown below.
 
 # Feature Fields
 
+Some features within the framework require each location to have an in-built name and description (such as the box shown when mousing over a location). by default, these fields within the data need to be named `name` and `description`; however, if the data uses fields with other names then you can remap these by using a `fields` node within the settings. An example of using different fields in place of the name and description is shown below.
+
+```json
+"fields": {
+    "name": "full_id",
+    "description": "operator"
+}
+```
+
 # Feature Searching
 
 _TODO_
