@@ -6,7 +6,7 @@ Each of these features/configuration options should be specified within a `setti
 
 The default position of the map can be specified via the `start` field of the settings file. The specific fields within this node differ depending on the map provider; an example for each is detailed below.
 
-<table>
+<table width="100%">
     <tr>
         <td width="50%"></td>
         <td width="50%"></td>
