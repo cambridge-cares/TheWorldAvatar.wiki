@@ -10,7 +10,7 @@ The default position of the map can be specified via the `start` field of the se
     <tr>
         <td width="50%">
             <pre>
-                ```json
+```json
 "start": {
     "center": [7.621435, 49.180285, 50],
     "heading": 90,
