@@ -19,7 +19,7 @@ The following snippet specifies the starting location of the map within Mapbox.
 }
 ``` 
 
-## Cesium
+## CesiumJS
 
 The following snippet specifies the starting location of the camera within CesiumJS. Note that this is the position of the camera itself, not what it is looking at.
 
