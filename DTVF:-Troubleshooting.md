@@ -15,6 +15,10 @@ This section is relevant to all uses of the DTVF, regardless of the selected map
 
 # Mapbox
 
+| Issue/Question       | Solution/Answer    |
+| ----------- | ----------- |
+| | |
+
 # Cesium JS
 
 This section is relevant to issues/questions that only arise when developing Cesium JS visualisation with the framework.
