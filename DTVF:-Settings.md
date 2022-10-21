@@ -2,38 +2,6 @@ This page details how to set up and configure global parameters and some of the 
 
 Each of these features/configuration options should be specified within a `settings.json` file within the hosted directory of the visualisation (i.e. next to the `index.html` file). The file should be a standard JSON object with one (or more) of the following fields.
 
-# Map Position
-
-The default position of the map can be specified via the `start` field of the settings file. The specific fields within this node differ depending on the map provider; an example for each is detailed below.
-
-## Mapbox
-
-The following snippet specifies the starting location of the map within Mapbox.
-
-```json
-"start": {
-    "center": [60, 37],
-    "zoom": 2,
-    "bearing": 0,
-    "pitch": 45
-}
-``` 
-
-## CesiumJS
-
-The following snippet specifies the starting location of the camera within CesiumJS. Note that this is the position of the camera itself, not what it is looking at.
-
-In this case, the translucency of the globe itself can also be set.
-
-```json
-"start": {
-    "center": [7.621435, 49.180285, 50],
-    "heading": 90,
-    "pitch": -45,
-    "roll": 0.0,
-    "translucency": 0.5
-}
-``` 
 # Map Imagery
 
 By default, a number of base imagery layers are provided by the framework; these are the Light, Dark, Outdoors, and Satellite styles provided by Mapbox, and can be used within Mapbox and Cesium visualisations. However, these options can be overridden by adding an `imagery` node to the settings file. When present, this node should contained a list of key-value pairs in which the key is the user displayed name of the imagery layer, and the value its URL (your access token will be appended at runtime). Additionally, a `default` entry can be added to set the pre-selected imagery when loading the map.
