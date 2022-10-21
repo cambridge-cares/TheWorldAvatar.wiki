@@ -23,12 +23,15 @@ The following snippet specifies the starting location of the map within Mapbox.
 
 The following snippet specifies the starting location of the camera within CesiumJS. Note that this is the position of the camera itself, not what it is looking at.
 
+In this case, the translucency of the globe itself can also be set.
+
 ```json
 "start": {
     "center": [7.621435, 49.180285, 50],
     "heading": 90,
     "pitch": -45,
-    "roll": 0.0
+    "roll": 0.0,
+    "translucency": 0.5
 }
 ``` 
 # Map Imagery
@@ -62,3 +65,7 @@ Some features within the framework require each location to have an in-built nam
 # Feature Searching
 
 _TODO_
+
+# Attribution
+
+If users wish, or are required, to show attributions for their visualisatied data, then a HTML string can be added to the `settings.json` file under the `attribution` variable name. When present, this will display a collapsable attributions box in the lower left of the visualisation. 
