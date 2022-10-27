@@ -18,6 +18,7 @@ This section is relevant to all uses of the DTVF, regardless of the selected map
 | Issue/Question       | Solution/Answer    |
 | ----------- | ----------- |
 | What URL do I use to load content from GeoServer? | TBD |
+| How do I setup data-driven styling? | TBD |
 
 # Cesium JS
 
