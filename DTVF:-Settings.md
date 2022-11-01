@@ -30,10 +30,6 @@ Some features within the framework require each location to have an in-built nam
 }
 ```
 
-# Feature Searching
-
-_TODO_
-
 # Attribution
 
 If users wish, or are required, to show attributions for their visualised data, then a HTML string can be added to the `settings.json` file under the `attribution` variable name. When present, this will display a collapsable attributions box in the lower left of the visualisation. 
