@@ -44,6 +44,6 @@ For instance, the branch `_73-dev-implement-input-validation-for-interpolation-a
 
 ## Commit messages
 
-A commit message should begin with the branch name e.g.
+A good commit message starts with the name of the branch on which the commit was made, followed by a concise description of the change that was made. For example
 
 <img src="https://github.com/cambridge-cares/TheWorldAvatar/blob/main/ExampleCommitMessage.PNG" width="1000">
