@@ -134,9 +134,9 @@ public class LoggingExample {
 
 # Logging in Python projects
 
-A Python package containing logging utilities can be found within the `Agents/utils/python-utils` directory.
+As of [`py4jps==1.0.29`](https://pypi.org/project/py4jps/1.0.29/), the logging utilities can be found within the `JPS_BASE_LIB/python_wrapper/py4jps/agentlogging` directory.
 
-Via the `logging` script within the `agentlogging` module, developers can acquire a logger configured for development (dev) or production (prod) environments. Calls to this logger can then follow the standard Python [logging framework](https://docs.python.org/3/library/logging.html). After importing the module, initialisation of the logging library will automatically take place, so developers only need to import it then uses its loggers.
+Via the `logging` script within the `py4jps.agentlogging` module, developers can acquire a logger configured for development (dev) or production (prod) environments. Calls to this logger can then follow the standard Python [logging framework](https://docs.python.org/3/library/logging.html). After importing the module, initialisation of the logging library will automatically take place, so developers only need to import it then uses its loggers.
 
 The configurations for each logger:
 
@@ -148,29 +148,24 @@ The configurations for each logger:
 
 Log files will be written to `~/.jps/logs`; the standard out stream will also be redirected to the logging system, developers can call the `print()` function as normal and the contents should get redirected to the logger (and to the console and log file in turn).
 
-## Setting up new code bases
-If you're starting a new Python code base, it's highly suggested that you take a copy of the [example Python agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/python_agent). This has already been configured to include the `agentlogging` package, and contains example logging statements. Comments are provided within the source code, and Docker configuration of this example agent; it's worth taking the time to read and understand what's going on before adding your own changes.
-
-## Updating existing code bases
+## Adding to your code bases
 If adding logging to (or updating logging in) an existing code base, simply follow the below steps.
 
-1. Install the `agentlogging` package directly from the GitHub repository
-    * This can be done with the following command (or by adding the URL to your project's `requirements.txt` file).
-    * The branch the package is built from can also be changed by updating the URL.
-    * **Note:** this does create a temporary clone of the repository before building and installing the package, so may take up to 3 minutes.
+1. Install the `py4jps` package directly from PyPI
+    * This can be done with the following command (or by adding `py4jps~=1.0.29` to your project's `requirements.txt` file).
 
 ```
-pip install git+https://github.com/cambridge-cares/TheWorldAvatar@main#subdirectory=Agents/utils/python-utils
+pip install py4jps~=1.0.29
 ```
 
-2. Import the `agentlogging` module with `import agentlogging`.
+2. Import the `agentlogging` module with `from py4jps import agentlogging`.
 3. Create a logger using the `agentlogging.get_logger()` function, passing either `dev` or `prod`.
 4. Log statements as usual.
 
 An example of a Python script using the logging is provided below.
 
 ```python
-import agentlogging
+from py4jps import agentlogging
 
 def demo():
     """
