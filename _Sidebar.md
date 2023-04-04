@@ -12,7 +12,7 @@
     * [Access Agent](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Access-Agent)
     * Deployment with Docker
         * [Setting up an Environment](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Environment)
-        * [Access to the Docker Image Registry](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Image-registry)
+        * [Access to the Docker Image Registries](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Image-registries)
         * [Deployment Workflow](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-The-Deployment-workflow)
         * [The Docker Stacks](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker:-Stacks)
         * [Best Practices](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Best-practices)
