@@ -2,6 +2,10 @@
 Most TWA Docker images, for agents, etc., should be pushed to and pulled from the Cambridge CARES GitHub Docker image registry `ghcr.io/cambridge-cares/`.
 Instructions for how to do this can be found [here](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry#authenticating-with-a-personal-access-token-classic).
 
+Some utility docker images can be found at:
+- [`ghcr.io/cambridge-cares/blazegraph:1.1.0`](https://github.com/orgs/cambridge-cares/packages/container/package/blazegraph)
+- [`ghcr.io/cambridge-cares/fileserver:1.1.0`](https://github.com/orgs/cambridge-cares/packages/container/package/fileserver)
+
 # The CMCL Docker image registry
 Some of the older agent images, but also the stack-manager and stack-data-uploader images, are stored on a private registry at `docker.cmclinnovations.com`.
 You can request login details by emailing support\<at\>cmclinnovations.com with the subject 'Docker registry access'.
