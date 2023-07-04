@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/cambridge-cares/TheWorldAvatar/wiki)
 * [FAQ](https://github.com/cambridge-cares/TheWorldAvatar/wiki/FAQ)
+* [How to contribute](https://github.com/cambridge-cares/TheWorldAvatar/wiki/How-to-Contribute)
 * Development guidelines:
   * [Branching model](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Branching-Model)
   * [Packages](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Packages)
