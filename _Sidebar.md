@@ -9,7 +9,7 @@
   * [Automated Testing](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Automated-Testing)
 * Containerisation:
   * [Setting up Docker](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Setting-up-Docker)
-  * [Access to the Docker Image Registries](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Using-Docker-images)
+  * [Using Docker images](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Using-Docker-images)
   * [Deployment Workflow](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-The-Deployment-workflow)
   * [The Docker Stacks](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker:-Stacks)
   * [Best Practices](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Best-practices)
