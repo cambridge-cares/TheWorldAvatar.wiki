@@ -1,9 +1,7 @@
 ### Contents
 
 * [Home](https://github.com/cambridge-cares/TheWorldAvatar/wiki)
-* Background
-    * [SPARQL tips and tricks](https://github.com/cambridge-cares/TheWorldAvatar/wiki/SPARQL-tips-and-tricks)
-* Developer Guidelines
+* Development Guidelines:
     * [Branching Model](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Branching-Model)
     * [Packages](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Packages)
     * [Versioning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Versioning)
@@ -21,10 +19,11 @@
             * [Maven: Deploying dependencies](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/maven_dependency/deploy/README.md)
             * [Maven: Using dependencies](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/maven_dependency/use/README.md)
             * [Python Agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/python_agent/README.md)
-* Data guides
+* Handling data:
     * [Elevation data](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Elevation%20data)
     * [Reasoning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Reasoning)
-* Visualisations
+    * [SPARQL tips and tricks](https://github.com/cambridge-cares/TheWorldAvatar/wiki/SPARQL-tips-and-tricks)
+* Visualisations:
     * [Digital Twin Visualisation Framework](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Digital-Twin-Visualisations)
     * [Advanced Features](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Settings)
     * [Troubleshooting](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Troubleshooting)
