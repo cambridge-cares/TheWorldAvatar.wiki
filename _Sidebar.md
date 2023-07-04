@@ -13,9 +13,9 @@
   * [Best practices](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Best-practices)
 * Examples
   * [Java Agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/java_agent/README.md)
-  * [Maven: Deploying dependencies](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/maven_dependency/deploy/README.md)
-  * [Maven: Using dependencies](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/maven_dependency/use/README.md)
   * [Python Agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/python_agent/README.md)
+  * [Deploying dependencies](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/maven_dependency/deploy/README.md)
+  * [Using dependencies](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/maven_dependency/use/README.md)
 * Handling data:
     * [Elevation data](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Elevation%20data)
     * [Reasoning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Reasoning)
