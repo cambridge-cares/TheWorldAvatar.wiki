@@ -1,18 +1,18 @@
 ### Contents
 
 * [Home](https://github.com/cambridge-cares/TheWorldAvatar/wiki)
-* Development Guidelines:
-  * [Branching Model](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Branching-Model)
+* Development guidelines:
+  * [Branching model](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Branching-Model)
   * [Packages](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Packages)
   * [Versioning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Versioning)
   * [Logging](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Logging)
-  * [Automated Testing](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Automated-Testing)
+  * [Automated testing](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Automated-Testing)
 * Containerisation:
   * [Setting up Docker](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Setting-up-Docker)
   * [Using Docker images](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Using-Docker-images)
-  * [Deployment Workflow](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-The-Deployment-workflow)
+  * [Deployment workflow](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-The-Deployment-workflow)
   * [The Docker Stacks](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker:-Stacks)
-  * [Best Practices](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Best-practices)
+  * [Best practices](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Best-practices)
 * Examples
   * [Java Agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/java_agent/README.md)
   * [Maven: Deploying dependencies](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/maven_dependency/deploy/README.md)
