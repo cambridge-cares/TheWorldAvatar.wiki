@@ -8,3 +8,9 @@ A number of Wiki pages have been produced to detail the envisioned development p
 
 ## Documentation ##
 
+Documentation for specific codebases within The World Avatar project is captured through the use of committed README files, rather than on the global wiki. You can find these README files within the root directory of the appropriate codebase; however, some links to commonly used documentation are show below.
+
+* [Data hosting and upload stack]()
+* [Visualisation framework]()
+
+
