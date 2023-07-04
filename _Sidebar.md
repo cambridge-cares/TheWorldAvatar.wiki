@@ -7,7 +7,6 @@
     * [Versioning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Versioning)
     * [Logging](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Logging)
     * [Automated Testing](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Automated-Testing)
-    * [Access Agent](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Access-Agent)
     * Deployment with Docker
         * [Setting up an Environment](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Environment)
         * [Access to the Docker Image Registries](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Image-registries)
