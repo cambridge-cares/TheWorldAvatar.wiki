@@ -1,6 +1,7 @@
 ### Contents
 
 * [Home](https://github.com/cambridge-cares/TheWorldAvatar/wiki)
+* [FAQ](https://github.com/cambridge-cares/TheWorldAvatar/wiki/FAQ)
 * Development guidelines:
   * [Branching model](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Branching-Model)
   * [Packages](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Packages)
@@ -24,5 +25,3 @@
     * [Digital Twin Visualisation Framework](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Digital-Twin-Visualisations)
     * [Advanced Features](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Settings)
     * [Troubleshooting](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Troubleshooting)
-* [FAQ](https://github.com/cambridge-cares/TheWorldAvatar/wiki/FAQ)
-
