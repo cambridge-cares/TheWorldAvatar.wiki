@@ -4,6 +4,7 @@ The World Avatar represents information in a dynamic knowledge graph using techn
 
 ## Developer guidelines ##
 
+A number of Wiki pages have been produced to detail the envisioned development pipeline of The World Avatar project. Use the `Contents` widget to the right of this panel to explore the development guidelines.
 
 ## Documentation ##
 
