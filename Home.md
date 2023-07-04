@@ -2,3 +2,8 @@ The World Avatar project aims to create a digital ‘avatar’ of the real world
 
 The World Avatar represents information in a dynamic knowledge graph using technologies from the Semantic Web stack. Unlike a traditional database, the World Avatar contains an ecosystem of autonomous computational agents that continuously update it. The agents are described ontologically as part of the knowledge graph, and are able to perform actions on both concepts and instances. This design enables agents to update and restructure the knowledge graph, and allows them to discover and compose other agents simply by reading from and writing to the knowledge graph.
 
+## Developer guidelines ##
+
+
+## Documentation ##
+
