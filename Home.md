@@ -12,7 +12,8 @@ Please be aware that these developer resources are a work in progress and may be
 
 Documentation for specific codebases within The World Avatar project is captured through the use of committed README files, rather than on the global wiki. You can find these README files within the root directory of the appropriate codebase; however, some links to commonly used documentation are show below.
 
-* [Data hosting and upload stack]()
-* [Visualisation framework]()
+* [Spinning up a stack of connected containers](https://github.com/cambridge-cares/TheWorldAvatar/blob/main/Deploy/stacks/dynamic/stack-manager/README.md)
+* [Uploading data](https://github.com/cambridge-cares/TheWorldAvatar/blob/main/Deploy/stacks/dynamic/stack-data-uploader/README.md)
+* [Using the visualisation framework](https://github.com/cambridge-cares/TheWorldAvatar/blob/main/web/digital-twin-vis-framework/README.md)
 
 
