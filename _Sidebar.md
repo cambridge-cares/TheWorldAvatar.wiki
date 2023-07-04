@@ -10,8 +10,6 @@
 * Containerisation:
   * [Setting up Docker](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Setting-up-Docker)
   * [Using Docker images](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Using-Docker-images)
-  * [Deployment workflow](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-The-Deployment-workflow)
-  * [The Docker Stacks](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker:-Stacks)
   * [Best practices](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Docker%3A-Best-practices)
 * Examples
   * [Java Agent](https://github.com/cambridge-cares/TheWorldAvatar/tree/develop/Deploy/examples/java_agent/README.md)
