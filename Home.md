@@ -6,6 +6,8 @@ The World Avatar represents information in a dynamic knowledge graph using techn
 
 A number of Wiki pages have been produced to detail the envisioned development pipeline of The World Avatar project. Use the `Contents` widget to the right of this panel to explore the development guidelines.
 
+Please be aware that these developer resources are a work in progress and may be updated at any time.
+
 ## Documentation ##
 
 Documentation for specific codebases within The World Avatar project is captured through the use of committed README files, rather than on the global wiki. You can find these README files within the root directory of the appropriate codebase; however, some links to commonly used documentation are show below.
