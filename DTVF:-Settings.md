@@ -6,7 +6,7 @@ Each of these features/configuration options should be specified within a `setti
 
 By default, a number of base imagery layers are provided by the framework; these are the Light, Dark, Outdoors, and Satellite styles provided by Mapbox, and can be used within Mapbox and Cesium visualisations. However, these options can be overridden by adding an `imagery` node to the settings file. When present, this node should contained a list of key-value pairs in which the key is the user displayed name of the imagery layer, and the value its URL (your access token will be appended at runtime). Additionally, a `default` entry can be added to set the pre-selected imagery when loading the map.
 
-An example of a custom `imagery` node is shown below.
+An example of a custom `imagery` node for Cesium is shown below.
 
 ```json
 "imagery": {
@@ -17,6 +17,19 @@ An example of a custom `imagery` node is shown below.
     "Satellite (Labelled)": "https://api.mapbox.com/styles/v1/mapbox/satellite-streets-v11/tiles/256/{z}/{x}/{y}?access_token=",
     "default": "Dark"
 },
+```
+
+For Mapbox:
+
+```json
+"imagery": {
+        "Light": "mapbox://styles/mapbox/light-v10?optimize=true",
+        "Dark": "mapbox://styles/mapbox/dark-v10?optimize=true",
+        "Outdoors": "mapbox://styles/mapbox/outdoors-v11?optimize=true",
+        "Satellite (Raw)": "mapbox://styles/mapbox/satellite-v9?optimize=true",
+        "Satellite (Labelled)": "mapbox://styles/mapbox/satellite-streets-v11?optimize=true",
+        "default": "Dark"
+    },
 ```
 
 # Feature Fields
