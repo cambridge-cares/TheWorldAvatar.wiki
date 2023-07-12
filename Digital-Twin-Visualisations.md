@@ -4,8 +4,6 @@ A central framework for Digital Twin Visualisations (the Digital Twin Visualisat
 
 Please note that the DTVF can only plot data that is provided in the accepted formats (more on this below), restricts some features if the data isn't organised (again, more on this below), and only produces a basic visualisation. Developers that want to display non-standard data, or create more complex map interactions are free to use the DTVF as a base, but will likely need to handle these additions themselves.
 
-The current, working version of the DTVF is **3.3.2**.
-
 # Technical Overview
 
 The DTVF is written in [TypeScript](https://www.typescriptlang.org/) and compiled into a single minified JS file (and a single minified CSS file). These files are then hosted on a CMCL server that allows remote imports. These are then included within each visualisation's `index.html` file as client-side libraries. A number of abstract base classes exist within the DTVF library, with concrete implementations for each Mapping Provider.
