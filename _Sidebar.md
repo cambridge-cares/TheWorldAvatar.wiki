@@ -23,6 +23,4 @@
     * [Reasoning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Reasoning)
     * [SPARQL tips and tricks](https://github.com/cambridge-cares/TheWorldAvatar/wiki/SPARQL-tips-and-tricks)
 * Visualisations:
-    * [Digital Twin Visualisation Framework](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Digital-Twin-Visualisations)
-    * [Advanced Features](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Settings)
-    * [Troubleshooting](https://github.com/cambridge-cares/TheWorldAvatar/wiki/DTVF:-Troubleshooting)
+    * [Visualisation Framework](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Digital-Twin-Visualisations)
