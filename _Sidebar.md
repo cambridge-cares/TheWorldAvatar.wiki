@@ -23,4 +23,4 @@
     * [Reasoning](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Reasoning)
     * [SPARQL tips and tricks](https://github.com/cambridge-cares/TheWorldAvatar/wiki/SPARQL-tips-and-tricks)
 * Visualisations:
-    * [Visualisation Framework](https://github.com/cambridge-cares/TheWorldAvatar/wiki/Digital-Twin-Visualisations)
+    * [Visualisation Framework](https://github.com/cambridge-cares/TheWorldAvatar/wiki/TWA-Visualisations)
