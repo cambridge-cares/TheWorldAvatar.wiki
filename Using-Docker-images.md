@@ -24,5 +24,5 @@ docker pull ghcr.io/cambridge-cares/blazegraph_for_tests:1.0.0
 
 # The CMCL image registry
 
-Some of the older images, are stored on a private registry at `docker.cmclinnovations.com`. These images should no longer be used within codebases committed to The World Avatar repository. If you require access to one, please contact the CMCL team to get the image migrated to the GitHub image registry.
+Some of the older images, are stored on a private registry at `docker.cmclinnovations.com`. These images should no longer be used within codebases committed to The World Avatar repository. If you are sure that you require access to one, please contact the CMCL team to get the image migrated to the GitHub image registry.
 
